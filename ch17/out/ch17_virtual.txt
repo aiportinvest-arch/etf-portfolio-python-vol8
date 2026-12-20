@@ -1,0 +1,26 @@
+겹침 검증표 (월 수익, 연 수치)
+  TIPS virtual(TIP KRW) vs 468370 (clpr only)            36개월 상관  0.951 추적  3.18% 대역  4.42% 실제  0.87% 차 +3.54%p
+  TIPS virtual(TIP KRW) vs 468370 (+TIP dist share)      36개월 상관  0.953 추적  3.00% 대역  4.42% 실제  4.28% 차 +0.14%p
+  TIP KRW vs 430500 KIS TIPS ETF (information)           52개월 상관 -0.012 추적 11.01% 대역  2.68% 실제  3.50% 차 -0.82%p
+  KTB10 live series vs 430500 (information)              52개월 상관  0.838 추적  4.34% 대역  2.59% 실제  3.50% 차 -0.92%p
+  430500 ETF vs its own index KIS TIPS TR (information   52개월 상관  0.954 추적  1.35% 대역  3.50% 실제  4.73% 차 -1.23%p
+  WTI virtual(USO+hedge carry) vs 261220                 81개월 상관  0.973 추적 13.28% 대역  9.92% 실제  7.69% 차 +2.23%p
+  Cu virtual(HG=F KRW) vs 160580                         81개월 상관  0.863 추적 10.45% 대역 17.02% 실제 14.28% 차 +2.74%p
+  Cu virtual(HG=F KRW) vs CPER KRW (information)        179개월 상관  0.982 추적  3.48% 대역  5.19% 실제  4.08% 차 +1.11%p
+  Cu CPER KRW vs 160580 (information)                    81개월 상관  0.855 추적 10.68% 대역 16.38% 실제 14.28% 차 +2.10%p
+  CMDTY virtual blend vs real blend                      81개월 상관  0.958 추적  8.95% 대역 16.75% 실제 14.63% 차 +2.12%p
+  DBC KRW (stand-in) vs real blend (information)         81개월 상관  0.806 추적 18.86% 대역 17.59% 실제 14.63% 차 +2.97%p
+  DBC KRW vs virtual blend 2007-01..2026-10 (informati  238개월 상관  0.796 추적 15.94% 대역  4.64% 실제  2.93% 차 +1.71%p
+상장 후 실제로 바꾼 날: 2023-10-19 (물가채), 2020-01-02 (원유·구리 자료 시작)
+468370 종가만 쓸 때 대역과의 연 차이: 3.36%p → 분배 몫 보정 True
+  책 값 대조 TIPS virtual(TIP KRW) vs 468370 (+TIP di 상관 0.953 차 0.14%p → 같음
+  책 값 대조 CMDTY virtual blend vs real blend        상관 0.958 차 2.12%p → 같음
+  책 값 대조 DBC KRW (stand-in) vs real blend (inform 상관 0.806 차 2.97%p → 같음
+
+구간별 연수익(원화) · 상장 후 실제 자료 비율
+  TIPS  설계   연결 계열   7.38%  전 구간 대역   7.38%  실제 비율   0.0%
+  TIPS  보류   연결 계열   3.61%  전 구간 대역   3.61%  실제 비율   0.0%
+  TIPS  실거래  연결 계열   4.45%  전 구간 대역   4.44%  실제 비율  44.3%
+  CMDTY 설계   연결 계열  -1.72%  전 구간 대역  -0.86%  실제 비율   0.0%
+  CMDTY 보류   연결 계열  -2.25%  전 구간 대역  -1.25%  실제 비율   0.0%
+  CMDTY 실거래  연결 계열  12.84%  전 구간 대역  16.29%  실제 비율  99.9%

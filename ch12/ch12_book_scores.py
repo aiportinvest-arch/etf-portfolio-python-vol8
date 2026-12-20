@@ -1,0 +1,65 @@
+"""12장: 처방 C 의 세 구간 채점, 2020년 3월 회복, 계좌별 세후를 결과 파일에서 다시 읽는다.
+
+읽는 파일(책 시험 폴더 기준): results/v2/v2_scores.csv, results/v2/v2_navs.parquet,
+results/tax_v2c/after_tax_v2.csv, spec/fees_1114b.json. 환경변수 ETF_BOOK 이 필요하다.
+"""
+import json, os, sys
+from pathlib import Path
+import pandas as pd
+
+if "ETF_BOOK" not in os.environ:
+    print("ETF_BOOK 이 없다. 책 시험 폴더가 없으면 ch12/out/ 의 출력 파일을 읽으면 된다.")
+    sys.exit(2)
+RES = Path(os.environ["ETF_BOOK"]) / "results"
+W = ["design", "holdout", "live"]
+CANDS = {"CREV-O0-S0": "전천후 + 현금 15", "CREV-OV-S0": "같은 구성 + 변동성 목표", "C50-O0-S0": "주식 50% 정적"}
+BUDGET = -0.12
+
+sc = pd.read_csv(RES / "v2/v2_scores.csv").drop_duplicates(["profile", "cand"])
+sc = sc[sc.profile == "C"].set_index("cand")
+print("== 1. 세 구간 연수익 / 일 최대낙폭 / 연 변동성 (원화, 비용 후, 세전)")
+for c, name in CANDS.items():
+    r = sc.loc[c]
+    print(f"{name:<16} 연수익 " + " / ".join(f"{r[f'{w}_ann']:.1%}" for w in W)
+          + "  일MDD " + " / ".join(f"{r[f'{w}_mdd_d']:.1%}" for w in W)
+          + "  변동성 " + " / ".join(f"{r[f'{w}_vol']:.1%}" for w in W)
+          + f"  CER {r.full_cer:.1%}  회전율 {r.turnover_ann:.2f}")
+c = sc.loc["CREV-O0-S0"]
+print(f"{'같은 주식 비중 40% 정적':<16} 연수익 " + " / ".join(f"{c[f'{w}_static_ann']:.1%}" for w in W)
+      + "  일MDD " + " / ".join(f"{c[f'{w}_static_mdd_d']:.1%}" for w in W))
+print(f"평균 주식 비중 {c.design_avg_eq}/{c.holdout_avg_eq}/{c.live_avg_eq}%,"
+      f" 실거래 CER {c.live_cer:.2%} 대 정적 40% {c.live_static_cer:.2%}")
+print(f"전천후의 정적 40% 대비 연수익 초과(%p): " + " / ".join(f"{100 * (c[f'{w}_ann'] - c[f'{w}_static_ann']):+.2f}" for w in W))
+print(f"실거래 가장 긴 고점 아래 기간 {c.live_underwater_d}거래일, 월말 MDD {c.live_mdd_m:.1%}")
+print("예산 -12% 를 넘은 구간:", [w for w in W if c[f"{w}_mdd_d"] < BUDGET],
+      " 기준 ①②③:", "".join("O" if c[k] else "X" for k in ("c1", "c2", "c3")), " 채택:", bool(c["pass"]))
+
+print("\n== 2. 2020년 3월: 하락과 회복 (일 경로)")
+nav = pd.read_parquet(RES / "v2/v2_navs.parquet")
+for k in ("CREV-O0-S0", "CREV-OV-S0", "C50-O0-S0"):
+    v = nav[f"C:{k}"]
+    low_day = v["2020-02-01":"2020-04-30"].idxmin()
+    peak_day = v["2020-01-01":low_day].idxmax()          # 저점 앞의 가장 높은 날
+    peak = v[peak_day]
+    after = v[low_day:].iloc[1:]
+    back = after[after >= peak].index[0]
+    print(f"{CANDS[k]:<16} 고점 {peak_day.date()} -> 저점 {low_day.date()} {v[low_day] / peak - 1:.1%},"
+          f" 회복 {back.date()} ({len(v[low_day:back]) - 1}거래일)")
+
+print("\n== 3. 계좌별 세후 연수익과 끝 금액 (1,000만 원 일시 투자)")
+tx = pd.read_csv(RES / "tax_v2c/after_tax_v2.csv")
+tx = tx[(tx.profile == "C") & (tx.rule == "CREV-O0-S0")]
+for acc, g in tx.groupby("account", sort=False):
+    g = g.set_index("window")
+    print(f"{acc:<18} {g.loc['2015~2019', 'ann']:.2%} / {g.loc['2020~2026.10', 'ann']:.2%}"
+          f"  끝 {g.loc['2020~2026.10', 'end_만원']}만 원, 세금 {g.loc['2020~2026.10', 'tax_만원']}만 원")
+
+print("\n== 4. 보수와 실부담비용 (spec/fees_1114b.json, 연 %)")
+fee = json.loads((RES.parent / "spec/fees_1114b.json").read_text(encoding="utf-8"))["kr_cost_pct"]
+PICKS = [("TIGERUS500", "360750", 20), ("TIGERDIV", "458730", 10), ("K200TR", "278530", 10),
+         ("KTB10", "148070", 20), ("UST30H", "453850", 10), ("GOLDKRX", "411060", 10),
+         ("REITKR", "329200", 5), ("CD91", "357870", 10), ("KTB3", "114260", 5)]
+for a, c, w in PICKS:
+    print(f"{a:<11}{w:>4}%  보수 {fee[c][0]:.4f}  실부담 {fee[c][2] + fee[c][3]:.3f}")
+print(f"합계: 보수 연 {sum(w / 100 * fee[c][0] for _, c, w in PICKS):.3f}%,"
+      f" 실부담 연 {sum(w / 100 * (fee[c][2] + fee[c][3]) for _, c, w in PICKS):.3f}%")

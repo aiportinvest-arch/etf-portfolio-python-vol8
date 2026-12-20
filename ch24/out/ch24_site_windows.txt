@@ -1,0 +1,11 @@
+월 자료: 2020-02~2026-10 (81개월), 일 자료 기준일 2026-11-11
+  A: 6종목, 합 100%, 공통 기간 2022-01~2026-10 (58개월), 가장 늦게 시작한 종목 GOLDKRX(2022-01)
+  B: 7종목, 합 100%, 공통 기간 2023-07~2026-10 (40개월), 가장 늦게 시작한 종목 TIGERDIV(2023-07)
+  C: 9종목, 합 100%, 공통 기간 2023-07~2026-10 (40개월), 가장 늦게 시작한 종목 TIGERDIV(2023-07)
+  D: 6종목, 합 100%, 공통 기간 2022-01~2026-10 (58개월), 가장 늦게 시작한 종목 GOLDKRX(2022-01)
+
+이력이 짧은 종목(meta.short_history, 거래일): {'KODEXSEC2X': 114, 'KODEXHYNIX2X': 114}
+계절성 통계의 방법 문구(seasonality.json):
+  bootstrap of de-meaned returns, 10,000 draws, two-sided, seed 7; no multiple-testing correction applied — read p-values with caution
+자료 출처 문구(meta.attribution) 앞부분:
+  Derived statistics computed from daily ETF closing prices. Source: Financial Services Commission, Securities Product Price Information (data.go.kr), P

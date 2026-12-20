@@ -1,0 +1,44 @@
+== 1. 장부 줄(seq)마다 사건과 결과 열람 여부
+ 1 2026-11-13T22:59  seal                                    123  결과 보기 전
+ 2 2026-11-13T23:08  implementation_notes_before_run              결과 보기 전
+ 3 2026-11-13T23:10  design_run                                   
+ 4 2026-11-13T23:12  holdout_opened_once                          
+ 5 2026-11-13T23:16  live_kr_scored                               
+ 6 2026-11-13T23:17  pocket_spec_before_run                  129  결과 보기 전
+ 7 2026-11-13T23:19  withdrawal_impl_before_run                   결과 보기 전
+ 8 2026-11-13T23:21  pocket_and_withdraw_hist_done                
+ 9 2026-11-13T23:27  bootstrap30_server_run                       
+10 2026-11-13T23:45  after_tax_assumptions_before_run             
+11 2026-11-14T02:12  spec_v2_registered_before_run           200  
+12 2026-11-14T02:19  spec_v2_run_done                             
+13 2026-11-14T03:59  fees_and_tax_law_before_run                  
+14 2026-11-14T04:22  engine_v2_bugfix_before_rerun                
+15 2026-11-14T04:59  allin_costs_before_run                       
+16 2026-11-14T05:08  tax_rules_user_confirmed_before_run          
+17 2026-11-14T15:41  ko_data_added_before_spec                    결과 보기 전
+18 2026-11-14T15:41  spec_v5_ko_registered_before_run        239  
+19 2026-11-14T15:49  spec_v5_ko_results                      239  
+
+== 2. 장부 크기 N 의 흐름
+첫 봉인(seq 1)                N = 123
+단기 매매 주머니 추가(seq 6)        N = 129
+두 번째 설계 등록(seq 11)         N = 200
+제2부 추가 등록(seq 18)          N = 239
+spec_v2.json 의 trials: {'v1': 129, 'v2_added': 71, 'total_N': 200}
+설계 구간 채점 수(seq 3): 111 / 보류 구간 채점 수(seq 4): 12
+
+== 3. 봉인 지문 대조(파일 바이트의 sha256)
+spec_v1.json     장부 4fa144d0da1a4ef8  지금 4fa144d0da1a4ef8  같음
+spec_v2.json     장부 aac656e666fc16c0  지금 aac656e666fc16c0  같음
+fees_1114.json   장부 15acea9ba42925d0  지금 15acea9ba42925d0  같음
+fees_1114b.json  장부 f064ecda0e37d866  지금 f064ecda0e37d866  같음
+engine_v2.py     장부 5fae6fc71cc515b4  지금 5fae6fc71cc515b4  같음
+spec_v5_ko.json  장부 8fb8237403b1e439… 지금 f9b0f5e1bd1033ae…  다름
+  줄 끝 LF 로       장부 8fb8237403b1e439… 지금 8fb8237403b1e439…  같음
+  파일의 CRLF 줄 수: 178
+spec_v5_ko.sha256 파일: 8fb8237403b1e439…
+
+== 4. 지문은 한 글자에도 바뀐다
+원본       aac656e666fc16c0
+끝에 공백  65c733adfc1c3027
+0.001->0.002 e3f1045483cf7713
