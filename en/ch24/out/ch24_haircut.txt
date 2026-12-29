@@ -1,0 +1,23 @@
+1) Holdout and live annual return % (with fund expenses / trading costs only)
+  A    holdout 12.29 / 12.33   live 16.20 / 16.22   live vs same-stock static +1.81%p
+  B    holdout 10.55 / 10.59   live 14.32 / 14.34   live vs same-stock static +0.46%p
+  C    holdout  7.16 /  7.20   live  9.50 /  9.51   live vs same-stock static +1.31%p
+  D-2  holdout  9.85 / 10.01   live 12.40 / 12.43   live vs same-stock static +0.00%p
+
+2) KRW 100 million over 20 years: haircuts on the two-period average (unit: KRW 100 million)
+  A    avg 14.25%  no cut  14.4  -0.5%p  13.1  -1.0%p  12.0  -1.5%p  11.0
+  B    avg 12.43%  no cut  10.4  -0.5%p   9.5  -1.0%p   8.7  -1.5%p   8.0
+  C    avg  8.33%  no cut   5.0  -0.5%p   4.5  -1.0%p   4.1  -1.5%p   3.7
+  D-2  avg 11.13%  no cut   8.3  -0.5%p   7.5  -1.0%p   6.9  -1.5%p   6.3
+
+3) Worst calendar years (from year-end values of the daily account series)
+  A    2022: -16.0%, 2008: -7.4%  (year 2008 -7.4%, year 2022 -16.0%)
+  B    2022: -11.4%, 2008: -4.9%  (year 2008 -4.9%, year 2022 -11.4%)
+  C    2022: -10.6%, 2018: +0.3%  (year 2008 +2.8%, year 2022 -10.6%)
+  D-2  2022: -10.8%, 2026: -1.1%  (year 2008 +0.9%, year 2022 -10.8%)
+
+4) Number of trials N in the test ledger (spec/ledger.jsonl)
+  seq  1 seal                               N=123
+  seq  6 pocket_spec_before_run             N=129
+  seq 11 spec_v2_registered_before_run      N=200
+  seq 18 spec_v5_ko_registered_before_run   N=239 (new 39)

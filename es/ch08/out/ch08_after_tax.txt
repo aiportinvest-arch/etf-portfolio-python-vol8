@@ -1,0 +1,62 @@
+Con costos totales - sin ellos (rendimiento anual, %p)
+mez.  dise.  hold   real  CERtot | control de riesgo c1 (antes/después)
+A      -0.02  -0.04  -0.01  -0.02  | True/True
+B      -0.04  -0.04  -0.02  -0.03  | False/False
+C      -0.04  -0.04  -0.01  -0.03  | False/False
+D-2    -0.14  -0.16  -0.03  -0.10  | False/False
+D-1    -0.06  -0.06  -0.03  -0.04  | False/False
+
+Rendimiento anual después de impuestos (%): KRW 10 millones una vez, retiro total al final
+cuenta                        tramo                A       B       C     D-2
+Antes de impuestos            2015~2019        12.50   10.75    7.28   10.04
+Antes de impuestos            2020~2026.10     16.19   14.31    9.50   12.41
+General (ETF de Corea)        2015~2019        10.75    9.25    6.31    8.49
+General (ETF de Corea)        2020~2026.10     14.40   12.66    8.30   10.63
+General (acciones en EE. UU.) 2015~2019        11.86   10.17    6.76    9.34
+General (acciones en EE. UU.) 2020~2026.10     15.22   13.24    8.81   11.27
+ISA                           2015~2019        11.74   10.13    6.94    9.48
+ISA                           2020~2026.10     15.21   13.43    8.93   11.64
+Pensión (crédito 13.2%)       2015~2019        12.74   11.11    7.88   10.45
+Pensión (crédito 13.2%)       2020~2026.10     15.98   14.18    9.64   12.38
+Pensión (crédito 16.5%)       2015~2019        13.11   11.50    8.32   10.85
+Pensión (crédito 16.5%)       2020~2026.10     16.16   14.38    9.90   12.60
+Pensión (sin crédito)         2015~2019        11.94   10.26    6.92    9.58
+Pensión (sin crédito)         2020~2026.10     15.58   13.75    9.09   11.90
+
+Diferencia de rendimiento anual frente a antes de impuestos (%p), rango de cuatro mezclas y dos tramos
+  General (ETF de Corea)         -1.79 ~ -0.97
+  General (acciones en EE. UU.)  -1.14 ~ -0.52
+  ISA                            -0.98 ~ -0.33
+  Pensión (crédito 13.2%)        -0.21 ~ +0.61
+  Pensión (crédito 16.5%)        -0.03 ~ +1.04
+  Pensión (sin crédito)          -0.61 ~ -0.35
+
+Impuesto en la cuenta general (ETF de Corea) y valor final, en KRW 10,000
+  A   2015~2019      imp.  118  valor final  1666 (antes de imp. 1802)
+  A   2020~2026.10   imp.  216  valor final  2508 (antes de imp. 2788)
+  B   2015~2019      imp.   98  valor final  1556 (antes de imp. 1666)
+  B   2020~2026.10   imp.  194  valor final  2259 (antes de imp. 2494)
+  C   2015~2019      imp.   59  valor final  1358 (antes de imp. 1421)
+  C   2020~2026.10   imp.  115  valor final  1725 (antes de imp. 1859)
+  D-2 2015~2019      imp.   98  valor final  1503 (antes de imp. 1614)
+  D-2 2020~2026.10   imp.  197  valor final  1994 (antes de imp. 2224)
+
+Costos de ETF de Corea (% al año): código  comis.  otros   corret.  total  total/comis.
+  357870   0.0300   0.0166   0.0043   0.051     1.7x
+  423160   0.0500   0.0105   0.0022   0.063     1.3x
+  148070   0.0500   0.0250   0.0079   0.083     1.7x
+  360750   0.0068   0.0568   0.0339   0.098    14.3x
+  278530   0.0500   0.0310   0.0178   0.099     2.0x
+  458730   0.0100   0.0534   0.0458   0.109    10.9x
+  453850   0.0500   0.0715   0.0121   0.134     2.7x
+  329200   0.0800   0.0397   0.0190   0.139     1.7x
+  449180   0.0099   0.1063   0.0390   0.155    15.7x
+  379810   0.0062   0.0929   0.0580   0.157    25.3x
+  114260   0.1500   0.0184   0.0069   0.175     1.2x
+  292150   0.1500   0.0364   0.1462   0.333     2.2x
+  441640   0.1900   0.0646   0.1085   0.363     1.9x
+  251350   0.3000   0.0648   0.0052   0.370     1.2x
+  411060   0.1900   0.1191   0.1161   0.425     2.2x
+  284430   0.3500   0.0449   0.2196   0.614     1.8x
+  381180   0.4900   0.1109   0.1101   0.711     1.5x
+Comisiones de ETF listados en EE. UU. (% al año): SPY 0.0945, QQQ 0.2, SOXX 0.33, EFA 0.32, SCHD 0.06, GLD 0.4, TLT 0.15, IEF 0.15, VNQ 0.13

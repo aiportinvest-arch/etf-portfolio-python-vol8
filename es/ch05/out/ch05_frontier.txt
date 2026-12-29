@@ -1,0 +1,14 @@
+Nombres: KODEX200, TIGERUS500, KODEXGOLD, KODEXUSD | longitud de las series: {'KODEX200': 504, 'TIGERUS500': 504, 'KODEXGOLD': 504, 'KODEXUSD': 504}
+Menor riesgo (1 año): pesos 3% / 7% / 14% / 75%, rendimiento -0.3%, volatilidad 7.8%, ratio -0.04
+  Partes del riesgo 3% / 7% / 19% / 71%
+Mejor ratio (1 año): pesos 94% / 0% / 1% / 4%, rendimiento +54.4%, volatilidad 58.8%, ratio 0.93
+
+Nombres que cumplen la condición de 2 años (=504 días): ninguno -> con menos de dos, solo hay un aviso
+
+Al mover el final de la ventana (misma longitud de 252 días)
+  termina hace   0 días: menor riesgo 3% / 7% / 14% / 75% | mejor ratio 94% / 0% / 1% / 4% (ratio 0.93)
+  termina hace  21 días: menor riesgo 6% / 5% / 11% / 78% | mejor ratio 29% / 29% / 1% / 41% (ratio 1.54)
+  termina hace  63 días: menor riesgo 6% / 5% / 11% / 78% | mejor ratio 13% / 20% / 10% / 57% (ratio 2.34)
+  termina hace 126 días: menor riesgo 12% / 2% / 8% / 78% | mejor ratio 27% / 10% / 0% / 63% (ratio 4.73)
+  termina hace 189 días: menor riesgo 17% / 1% / 9% / 74% | mejor ratio 35% / 1% / 23% / 42% (ratio 4.80)
+  termina hace 251 días: menor riesgo 23% / 1% / 7% / 69% | mejor ratio 28% / 1% / 20% / 51% (ratio 3.92)

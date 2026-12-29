@@ -1,0 +1,13 @@
+== 1. node (engine.js) against the Python version
+quarterly node end 1.065570 turn 0.0549 trades  8 | python 1.065570 0.0549  8  same
+band      node end 1.059843 turn 0.0000 trades  0 | python 1.059843 0.0000  0  same
+monthly   node end 1.064934 turn 0.0998 trades 24 | python 1.064934 0.0998 24  same
+annual    node end 1.062460 turn 0.0245 trades  2 | python 1.062460 0.0245  2  same
+
+== 2. Calendar months traded by 'quarterly' (depends on the first month of the common window)
+2022-01 start (plans A, D) -> [3, 6, 9, 12]
+2023-07 start (plans B, C) -> [3, 6, 9, 12]
+2023-08 start (assumed) -> [1, 4, 7, 10]
+
+== 3. Turnover basis: the screen counts one side (half the sum of buys and sells), the book engine both sides
+synthetic quarterly: screen basis 5.5% a year -> two-sided 11.0% a year

@@ -1,0 +1,43 @@
+== 1. Three spans: annual return, daily max drawdown, full CER (KRW, after costs, pre-tax)
+Plan A      return 10.6 / 12.3 / 16.2  dMDD -15.8 / -14.4 / -20.7  CER 11.1  turnover 1.11  tests OOO  book match
+No-sat core return 10.8 / 11.1 / 16.6  dMDD -20.0 / -12.8 / -22.3  CER 11.1  turnover 0.22  tests OOX  book match
+Static 80%  return 9.1 / 9.7 / 15.5  dMDD -25.1 / -12.8 / -25.1  CER 9.6  turnover 0.22  tests XOX  book match
+Holdout CER: A 11.10% vs static with same stock share 8.56%
+Mean drawdown cut in crises 6.4%, upside capture in regime-on months 1.32x
+Annual volatility design/holdout/live 15.83% / 11.24% / 13.35%
+
+== 2. Short-term pocket rules (round 1): annual return (max drawdown)
+BRK                   -8.1( -49)    -1.5( -13)     9.2( -14)
+BRK+STOP              -7.7( -48)    -1.5( -13)     9.7( -11)
+REV                    7.4( -20)    -0.1(  -4)     7.2(  -7)
+REV+STOP               3.5( -23)    -0.1(  -4)     4.9( -11)
+LEV                  -21.7( -88)    -1.7( -27)    35.0( -44)
+LEV+STOP             -11.4( -65)     3.6( -23)     1.7( -49)
+HOLD(same assets)      6.4( -35)     9.4( -14)    17.8( -22)
+HOLD(leveraged)        8.8( -69)    20.6( -27)    27.1( -65)
+Rules that beat 'hold the same assets' in all three spans: none
+
+== 3. After-tax annual return by account (KRW 10 million lump sum)
+pretax             2015~2019 12.50%  2020~2026.10 16.19%  end KRW 27.88M / tax KRW 0.00M
+general            2015~2019 10.75%  2020~2026.10 14.40%  end KRW 25.08M / tax KRW 2.16M
+us_direct          2015~2019 11.86%  2020~2026.10 15.22%  end KRW 26.33M / tax KRW 1.37M
+ISA                2015~2019 11.74%  2020~2026.10 15.21%  end KRW 26.31M / tax KRW 1.57M
+pension_credit132  2015~2019 12.74%  2020~2026.10 15.98%  end KRW 27.54M / tax KRW 1.53M
+pension_credit165  2015~2019 13.11%  2020~2026.10 16.16%  end KRW 27.83M / tax KRW 1.53M
+pension_no_credit  2015~2019 11.94%  2020~2026.10 15.58%  end KRW 26.90M / tax KRW 0.98M
+
+== 4. Two falls on the daily path, and recovery
+Plan A      2020-02-19->03-23 -20.2%, recovered 2020-07-20 (82 days), 2026-06-22->10-26 -20.7%
+No-sat core 2020-02-19->03-23 -22.3%, recovered 2020-06-05 (52 days), 2026-06-22->10-26 -15.6%
+Static 80%  2020-02-19->03-23 -25.1%, recovered 2020-08-03 (92 days), 2026-06-22->10-26 -17.7%
+
+== 5. Fees and all-in cost (spec/fees_1114b.json, % a year)
+TIGERUS500  fee 0.0068  all-in (TER+trading) 0.098
+KODEXNQ100  fee 0.0062  all-in (TER+trading) 0.157
+K200TR      fee 0.0500  all-in (TER+trading) 0.099
+KTB10       fee 0.0500  all-in (TER+trading) 0.083
+GOLDKRX     fee 0.1900  all-in (TER+trading) 0.425
+TIGERSEMI   fee 0.4900  all-in (TER+trading) 0.711
+CD91        fee 0.0300  all-in (TER+trading) 0.051
+Core 80: fee part 0.030% a year, all-in part 0.112% a year
+Satellite 20: fee part 0.054% a year, all-in part 0.081% a year

@@ -1,0 +1,30 @@
+10 synthetic returns: arithmetic mean 4.4%, geometric mean 3.87% (any order)
+
+== 1. With no withdrawals, order does not change the result
+bad first  after 10 years  146.2
+bad last   after 10 years  146.2
+bad middle after 10 years  146.2
+
+== 2. With a 4% real withdrawal, order decides the result
+order     10 years     low total spent
+bad first     79.2    65.9      43.8
+bad last     101.7   100.0      43.8
+bad middle    88.5    77.1      43.8
+bad first vs bad last: 22.5 points
+
+== 3. Shallower first two years (-0.10, -0.04; last two years lowered to keep the mean)
+arithmetic mean 4.4%
+bad first 89.9, bad last 99.2, gap 9.3 points
+
+== 4. By withdrawal rate: balance after 10 years when bad years come first
+withdraw 3%: after 10 years  95.9, low  68.6
+withdraw 4%: after 10 years  79.2, low  65.9
+withdraw 5%: after 10 years  62.4, low  62.4
+withdraw 6%: after 10 years  45.6, low  45.6
+
+== 5. Size of the cash bucket (plan C: CD91 10 + KTB3 5)
+assets KRW 500M, yearly spending KRW 20M (withdrawal rate 4%)
+bucket KRW 75M = 3.75 years of spending
+holding 1 year(s) of spending takes 4% of assets
+holding 2 year(s) of spending takes 8% of assets
+holding 3 year(s) of spending takes 12% of assets

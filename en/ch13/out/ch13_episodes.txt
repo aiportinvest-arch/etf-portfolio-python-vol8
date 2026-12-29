@@ -1,0 +1,20 @@
+== 1. Live-span episodes beyond the -15% budget
+D-2        peak 2020-02-19 -> trough 2020-03-23  daily -16.9%  month-end -8.8%  recovered 2020-08-04
+D-2        peak 2026-06-22 -> trough 2026-10-26  daily -16.7%  month-end -15.6%  not recovered by 2026-10
+D-1        peak 2020-02-21 -> trough 2020-03-23  daily -16.1%  month-end -8.2%  recovered 2020-07-29
+static 70% peak 2020-02-19 -> trough 2020-03-23  daily -22.3%  month-end -11.9%  recovered 2020-07-29
+static 70% peak 2026-06-22 -> trough 2026-10-26  daily -15.4%  month-end -12.6%  not recovered by 2026-10
+
+== 2. From the 2020-03-23 trough back to the earlier peak
+D-2        trough 2020-03-23  recovered 2020-08-04  93 trading days
+D-1        trough 2020-03-23  recovered 2020-07-29  89 trading days
+static 70% trough 2020-03-23  recovered 2020-07-29  89 trading days
+
+== 3. Longest stretch below a peak (live span, trading days)
+D-2       372
+D-1       370
+static 70% 393
+
+== 4. Deepest D-1 drawdowns after 2020-03
+D-1 peak 2022-01-04 -> trough 2022-06-17  -11.7%
+D-1 peak 2025-02-14 -> trough 2025-04-07  -10.6%

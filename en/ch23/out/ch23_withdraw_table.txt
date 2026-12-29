@@ -1,0 +1,60 @@
+
+Withdrawal 4%  (ruin%, low p5, end median, end p5, leanest year p5, total drawn median)
+  fixed real  A              0.00%   77.6    1171    361  3.86   119
+  fixed real  B              0.00%   79.8     756    271  3.86   119
+  fixed real  D-2            0.00%   78.8     543    195  3.86   119
+  fixed real  C all-weather  0.04%   76.2     403    147  3.86   119
+  fixed real  50% stock      0.10%   65.0     254     82  3.86   119
+  guardrail   A              0.00%   77.6     742    271  3.54   293
+  guardrail   B              0.00%   79.9     496    218  3.81   239
+  guardrail   D-2            0.00%   78.8     373    169  3.53   205
+  guardrail   C all-weather  0.00%   76.5     292    138  3.51   180
+  guardrail   50% stock      0.00%   68.7     202     96  3.17   151
+  bucket+rail A              0.00%   79.0    1158    409  2.01    93
+  bucket+rail B              0.00%   81.2     750    310  2.17    96
+  bucket+rail D-2            0.00%   80.4     545    234  2.20    97
+  bucket+rail C all-weather  0.00%   77.9     385    173  2.26    99
+  bucket+rail 50% stock      0.00%   72.3     266    120  2.20    99
+
+Withdrawal 5%  (ruin%, low p5, end median, end p5, leanest year p5, total drawn median)
+  fixed real  A              0.12%   72.7     989    251  4.82   148
+  fixed real  B              0.12%   74.0     615    179  4.82   148
+  fixed real  D-2            0.24%   69.9     426    117  4.82   148
+  fixed real  C all-weather  0.60%   59.2     302     72  4.82   148
+  fixed real  50% stock      2.52%   21.3     172     21  4.81   148
+  guardrail   A              0.00%   73.0     565    198  4.38   318
+  guardrail   B              0.00%   74.7     376    157  4.38   258
+  guardrail   D-2            0.00%   71.9     282    120  4.28   222
+  guardrail   C all-weather  0.00%   66.6     218     97  3.93   196
+  guardrail   50% stock      0.00%   55.2     147     66  3.21   165
+  bucket+rail A              0.00%   74.9     981    320  2.50   116
+  bucket+rail B              0.00%   76.7     613    233  2.66   119
+  bucket+rail D-2            0.00%   74.9     432    169  2.67   120
+  bucket+rail C all-weather  0.00%   69.9     301    121  2.73   122
+  bucket+rail 50% stock      0.02%   58.8     195     76  2.60   121
+
+Cells with ruin above zero (30 years / 20 years):
+  C all-weather 4% fixed real  0.04% / 0.00%
+  50% stock     4% fixed real  0.10% / 0.00%
+  50% stock     5% bucket+rail 0.02% / 0.00%
+  A             5% fixed real  0.12% / 0.00%
+  B             5% fixed real  0.12% / 0.00%
+  D-2           5% fixed real  0.24% / 0.00%
+  C all-weather 5% fixed real  0.60% / 0.00%
+  50% stock     5% fixed real  2.52% / 0.04%
+
+Price of the bucket (4%): bucket with guardrail compared with fixed real
+  A             end p5  361 ->  409, leanest year 3.86 -> 2.01, total drawn 119 ->  93
+  B             end p5  271 ->  310, leanest year 3.86 -> 2.17, total drawn 119 ->  96
+  D-2           end p5  195 ->  234, leanest year 3.86 -> 2.20, total drawn 119 ->  97
+  C all-weather end p5  147 ->  173, leanest year 3.86 -> 2.26, total drawn 119 ->  99
+  50% stock     end p5   82 ->  120, leanest year 3.86 -> 2.20, total drawn 119 ->  99
+
+Check against the main book (ruin at 5% fixed real):
+  A             book 0.12% / file 0.12% -> same
+  B             book 0.12% / file 0.12% -> same
+  D-2           book 0.24% / file 0.24% -> same
+  C all-weather book 0.60% / file 0.60% -> same
+  50% stock     book 2.50% / file 2.52% -> same
+
+Note: the C all-weather bucket starts as the plan's 15% cash (CD 10 + 3-year bond 5); the others start with two years of first-year withdrawals.

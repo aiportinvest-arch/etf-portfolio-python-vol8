@@ -1,0 +1,43 @@
+== 1. Tres tramos: rend. anual, caída máxima diaria, CER total (KRW, tras costos, antes de impuestos)
+Receta A        rend. 10.6 / 12.3 / 16.2  caída -15.8 / -14.4 / -20.7  CER 11.1  rot. 1.11  crit. OOO  libro igual
+Núcleo sin sat. rend. 10.8 / 11.1 / 16.6  caída -20.0 / -12.8 / -22.3  CER 11.1  rot. 0.22  crit. OOX  libro igual
+Estático 80%    rend. 9.1 / 9.7 / 15.5  caída -25.1 / -12.8 / -25.1  CER 9.6  rot. 0.22  crit. XOX  libro igual
+CER en la reserva: A 11.10% frente a estático con igual parte en acciones 8.56%
+Reducción media de la caída en crisis 6.4%, captura al alza en meses encendidos 1.32x
+Volatilidad anual diseño/reserva/vivo 15.83% / 11.24% / 13.35%
+
+== 2. Reglas de corto plazo (primera ronda): rendimiento anual (caída máxima)
+BRK                   -8.1( -49)    -1.5( -13)     9.2( -14)
+BRK+STOP              -7.7( -48)    -1.5( -13)     9.7( -11)
+REV                    7.4( -20)    -0.1(  -4)     7.2(  -7)
+REV+STOP               3.5( -23)    -0.1(  -4)     4.9( -11)
+LEV                  -21.7( -88)    -1.7( -27)    35.0( -44)
+LEV+STOP             -11.4( -65)     3.6( -23)     1.7( -49)
+MANTENER mismos        6.4( -35)     9.4( -14)    17.8( -22)
+MANTENER apalanc.      8.8( -69)    20.6( -27)    27.1( -65)
+Reglas que superaron a 'mantener los mismos activos' en los tres tramos: ninguna
+
+== 3. Rendimiento anual después de impuestos por cuenta (KRW 10 millones de una vez)
+pretax             2015~2019 12.50%  2020~2026.10 16.19%  final KRW 27.88M / impuesto KRW 0.00M
+general            2015~2019 10.75%  2020~2026.10 14.40%  final KRW 25.08M / impuesto KRW 2.16M
+us_direct          2015~2019 11.86%  2020~2026.10 15.22%  final KRW 26.33M / impuesto KRW 1.37M
+ISA                2015~2019 11.74%  2020~2026.10 15.21%  final KRW 26.31M / impuesto KRW 1.57M
+pension_credit132  2015~2019 12.74%  2020~2026.10 15.98%  final KRW 27.54M / impuesto KRW 1.53M
+pension_credit165  2015~2019 13.11%  2020~2026.10 16.16%  final KRW 27.83M / impuesto KRW 1.53M
+pension_no_credit  2015~2019 11.94%  2020~2026.10 15.58%  final KRW 26.90M / impuesto KRW 0.98M
+
+== 4. Dos caídas en la trayectoria diaria y la recuperación
+Receta A        2020-02-19->03-23 -20.2%, recuperado 2020-07-20 (82 días), 2026-06-22->10-26 -20.7%
+Núcleo sin sat. 2020-02-19->03-23 -22.3%, recuperado 2020-06-05 (52 días), 2026-06-22->10-26 -15.6%
+Estático 80%    2020-02-19->03-23 -25.1%, recuperado 2020-08-03 (92 días), 2026-06-22->10-26 -17.7%
+
+== 5. Cuotas y costo total (spec/fees_1114b.json, % al año)
+TIGERUS500  cuota 0.0068  total (TER+operación) 0.098
+KODEXNQ100  cuota 0.0062  total (TER+operación) 0.157
+K200TR      cuota 0.0500  total (TER+operación) 0.099
+KTB10       cuota 0.0500  total (TER+operación) 0.083
+GOLDKRX     cuota 0.1900  total (TER+operación) 0.425
+TIGERSEMI   cuota 0.4900  total (TER+operación) 0.711
+CD91        cuota 0.0300  total (TER+operación) 0.051
+Núcleo 80: parte de cuotas 0.030% al año, parte de costo total 0.112% al año
+Satélite 20: parte de cuotas 0.054% al año, parte de costo total 0.081% al año

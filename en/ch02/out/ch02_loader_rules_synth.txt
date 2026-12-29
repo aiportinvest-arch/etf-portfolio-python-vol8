@@ -1,0 +1,14 @@
+Share of days with complete OHLC 67% -> has_ohlc = False
+Filled traded value: [100500, 0.0, 80560.0, 90000, 70600, 65800]
+Add 40 complete days: share 89.7% -> has_ohlc = False
+Add 60 complete days: share 92.3% -> has_ohlc = True
+
+Made-up ETF              median KRW 100m  USD (million)  tier  percentile
+Large index (made up)          15,840         1,218.5    A   100.0
+US index (made up)              1,980           152.3    B    75.0
+Sector (made up)                  396            30.5    C    50.0
+Bond (made up)                     89             6.9    D    25.0
+Small theme (made up)               6             0.5    D     0.0
+
+Tiers under won thresholds: {'Large index (made up)': 'A', 'US index (made up)': 'A', 'Sector (made up)': 'B', 'Bond (made up)': 'C', 'Small theme (made up)': 'D'}
+Percentile with ties: [0.0, 33.3, 33.3, 100.0]

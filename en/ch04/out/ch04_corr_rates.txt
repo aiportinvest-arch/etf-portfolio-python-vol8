@@ -1,0 +1,26 @@
+[63 days] 190 pairs, mean 0.20, lowest pair -0.38 (KODEXUSD-US500H)
+[252 days] 153 pairs, mean 0.18, lowest pair -0.45 (KODEXUSD-US500H)
+
+252-day correlation (63-day value)
+  TIGERUS500-KODEXNQ100: +0.89 (+0.86)
+  KODEX200-TIGER200: +1.00 (+1.00)
+  KODEX200-KODEXUSD: -0.38 (-0.13)
+  KODEX200-KODEXGOLD: +0.35 (+0.18)
+  KODEX200-KTB10: +0.19 (-0.23)
+  TIGERUS500-KODEXUSD: +0.24 (+0.22)
+
+Maturity | duration | +100bp | largest 63-day rise | price proxy then | date
+2Y | 1.9 | -1.9% | +165bp | -3.1% | 2022-06-17
+3Y | 2.8 | -2.8% | +152bp | -4.3% | 2022-06-17
+5Y | 4.5 | -4.5% | +138bp | -6.2% | 2022-10-21
+10Y | 8.3 | -8.3% | +139bp | -11.5% | 2022-10-21
+20Y | 14.2 | -14.2% | +134bp | -19.0% | 2022-10-21
+30Y | 18.4 | -18.4% | +125bp | -23.1% | 2022-10-21
+
+Portfolio defaults: ETF weight 5.0%, volatility 10.2%, ETF risk share 10%
+  Risk share KODEX200: 9%
+  Risk share TIGERUS500: 1%
+  Risk share KODEXNQ100: 0%
+  Risk share Stocks: 82%
+  Risk share Bonds: 8%
+  Stress (on KRW 100 million): -725,650 KRW, ETF volatility (252d) KODEX200 62%, TIGERUS500 14%, KODEXNQ100 20%

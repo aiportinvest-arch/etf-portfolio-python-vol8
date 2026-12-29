@@ -1,0 +1,6 @@
+(1) Captura al alza y a la baja frente a acciones mundiales
+  Fija 70%         alza 0.68 (132 meses)  baja 0.65 (108 meses)  razón 1.05
+  Tipo B (sat 15)  alza 0.73 (132 meses)  baja 0.65 (108 meses)  razón 1.12
+(2) Este libro: meses encendidos, frente a la fija con igual peso en acciones
+  Tipo B con 68% medio en acciones frente a fija 68%: captura 1.20 (130 meses)
+  La misma comparación en meses apagados: 0.73

@@ -1,0 +1,8 @@
+[desplome de 23 días] mantener: caída máx. -38.8%, rend. 13.7% | superposición: caída máx. -35.0%, rend. 10.1%, cambios de peso 17
+  la caída empieza el día 1013, 5 días hábiles tras el fin de mes 48; dura 23 días hábiles
+  peso en acciones: primer día de la caída 100%, último día 50%, días a la mitad durante la caída 7/23
+  prima (rendimiento cedido) +3.6pp, cobertura (menor caída) 10%
+[caída de 1.5 años] mantener: caída máx. -45.2%, rend. 9.8% | superposición: caída máx. -36.9%, rend. 9.1%, cambios de peso 15
+  la caída empieza el día 1013, 5 días hábiles tras el fin de mes 48; dura 378 días hábiles
+  peso en acciones: primer día de la caída 100%, último día 50%, días a la mitad durante la caída 278/378
+  prima (rendimiento cedido) +0.7pp, cobertura (menor caída) 18%

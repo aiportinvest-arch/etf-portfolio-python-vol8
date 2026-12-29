@@ -1,0 +1,13 @@
+Data 2024-10-17 to 2026-11-11 (504 trading days); buy every tdn(30) = 21 days
+
+[TIGERUS500] 24 start months. Screen default 2025-11-03: lump 12,371, spread 11,669, buys 12/12
+  All start months: spread ahead in 5/24 (21%); all 12 buys made in 14
+  Worst start for lump sum 2026-07-01: lump 10,402, spread 11,736 (buys 5)
+  Best start for lump sum 2024-11-01: lump 15,303, spread 14,323 (buys 12)
+  By start month, first 6 (lump/spread): 2024-10-17 15,046/14,222; 2024-11-01 15,303/14,323; 2024-12-02 14,290/14,069; 2025-01-02 13,894/13,825; 2025-02-03 13,897/13,602; 2025-03-04 14,073/13,404
+
+[KODEX200] 24 start months. Screen default 2025-11-03: lump 16,928, spread 11,908, buys 12/12
+  All start months: spread ahead in 5/24 (21%); all 12 buys made in 14
+  Worst start for lump sum 2026-06-01: lump 7,175, spread 10,484 (buys 6)
+  Best start for lump sum 2025-01-02: lump 31,712, spread 25,248 (buys 12)
+  By start month, first 6 (lump/spread): 2024-10-17 28,964/27,474; 2024-11-01 29,974/27,392; 2024-12-02 31,024/26,358; 2025-01-02 31,712/25,248; 2025-02-03 31,186/23,967; 2025-03-04 30,108/22,550

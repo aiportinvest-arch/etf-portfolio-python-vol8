@@ -1,0 +1,15 @@
+Data 2003-12-01 ~ 2026-11-13, 5744 days (days with both series)
+
+crisis  USD drawdown (peak→trough)        KRW drawdown (peak→trough)        cushion  KRW/USD meanwhile
+2008  -55.2% (2007-10-09→2009-03-09)   -27.9% (2008-05-15→2009-03-09)   27.2%p  917→1,548 (+69%)
+2020  -33.7% (2020-02-19→2020-03-23)   -30.2% (2020-02-19→2020-03-23)    3.6%p  1,190→1,254 (+5%)
+2022  -24.5% (2022-01-03→2022-10-12)   -17.6% (2022-01-04→2022-06-16)    6.9%p  1,188→1,431 (+20%)
+
+Each USD fall beyond -15% (won computed on the same peak and trough dates)
+  2007-10-09→2009-03-09  USD -55.2%  KRW -24.4%  KRW/USD +69%
+  2018-09-20→2018-12-24  USD -19.3%  KRW -19.0%  KRW/USD +0%
+  2020-02-19→2020-03-23  USD -33.7%  KRW -30.2%  KRW/USD +5%
+  2022-01-03→2022-10-12  USD -24.5%  KRW -9.0%  KRW/USD +20%
+  2025-02-19→2025-04-08  USD -18.8%  KRW -17.1%  KRW/USD +2%
+
+Yearly correlation (SPY return in USD vs change in KRW/USD): -0.51

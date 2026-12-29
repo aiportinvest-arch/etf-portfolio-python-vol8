@@ -1,0 +1,5 @@
+Ventana común: 2023-07 a 2026-10, 40 meses (la fija la última cotización)
+Traslape de 36 meses: sustituto 11.66% anual, real 7.67%, brecha +4.00 pp, error de seguimiento 1.91%, corr 0.994
+Acumulado en 126 meses previos (quitando 0.0 pp al año):   87.0%
+Acumulado en 126 meses previos (quitando 2.1 pp al año):   50.1%
+Acumulado verdadero en los mismos meses:   66.4%

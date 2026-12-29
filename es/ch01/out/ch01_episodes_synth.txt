@@ -1,0 +1,22 @@
+Caída máxima diaria -24.4%
+21 posiciones de fin de mes: fin de mes es menos hondo por mín. 2.1 pt, media 5.6 pt, máx. 9.7 pt
+núm.  prof. al piso  recuper.  bajo pico
+  1  -24.4%      24      145   169
+  2  -16.6%     132      590   722
+  3  -13.4%      50       46    96
+  4   -8.2%      47       32    79
+  5   -7.0%      85       17   102
+
+Según la duración del desplome (misma semilla), cuánto menos hondo es fin de mes: mín./media/máx. puntos
+desplome   5 días: diaria -31.7%   0.7 /  9.0 / 17.6
+desplome  23 días: diaria -24.4%   2.1 /  5.6 /  9.7
+desplome  60 días: diaria -31.4%   0.5 /  5.7 /  9.2
+desplome 120 días: diaria -44.9%   1.1 /  4.6 /  7.9
+
+Ganancia necesaria para recuperar una caída
+ -10% -> +11.1%
+ -20% -> +25.0%
+ -25% -> +33.3%
+ -36% -> +56.2%
+ -47% -> +88.7%
+ -50% -> +100.0%

@@ -1,0 +1,13 @@
+== 1. node (engine.js) contra la versión en Python
+quarterly node final 1.065570 rot 0.0549 ops  8 | python 1.065570 0.0549  8  igual
+band      node final 1.059843 rot 0.0000 ops  0 | python 1.059843 0.0000  0  igual
+monthly   node final 1.064934 rot 0.0998 ops 24 | python 1.064934 0.0998 24  igual
+annual    node final 1.062460 rot 0.0245 ops  2 | python 1.062460 0.0245  2  igual
+
+== 2. Meses en que opera 'quarterly' (depende del primer mes de la ventana común)
+inicio 2022-01 (recetas A, D) -> [3, 6, 9, 12]
+inicio 2023-07 (recetas B, C) -> [3, 6, 9, 12]
+inicio 2023-08 (supuesto)    -> [1, 4, 7, 10]
+
+== 3. Base de rotación: la pantalla cuenta un lado (media de compras más ventas), el motor del libro los dos
+trimestral sintético: base de pantalla 5.5% al año -> dos lados 11.0% al año

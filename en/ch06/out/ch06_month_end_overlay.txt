@@ -1,0 +1,8 @@
+[23-day crash] hold: max drawdown -38.8%, return 13.7% | overlay: max drawdown -35.0%, return 10.1%, weight changes 17
+  fall starts on day 1013, 5 trading days after month-end 48; length 23 trading days
+  overlay stock share: first day of fall 100%, last day 50%, days at half during the fall 7/23
+  premium (return gap) +3.6pp, cover (drawdown cut) 10%
+[1.5-year fall] hold: max drawdown -45.2%, return 9.8% | overlay: max drawdown -36.9%, return 9.1%, weight changes 15
+  fall starts on day 1013, 5 trading days after month-end 48; length 378 trading days
+  overlay stock share: first day of fall 100%, last day 50%, days at half during the fall 278/378
+  premium (return gap) +0.7pp, cover (drawdown cut) 18%

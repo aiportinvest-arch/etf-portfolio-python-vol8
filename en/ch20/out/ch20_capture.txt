@@ -1,0 +1,6 @@
+(1) Upside and downside capture against world stocks
+  Static 70%       up 0.68 (132 months)  down 0.65 (108 months)  ratio 1.05
+  B-type (sat 15)  up 0.73 (132 months)  down 0.65 (108 months)  ratio 1.12
+(2) This book: regime-on months, against static at the same stock weight
+  B-type average stocks 68% vs static 68%: capture 1.20 (130 months)
+  Same comparison in regime-off months: 0.73

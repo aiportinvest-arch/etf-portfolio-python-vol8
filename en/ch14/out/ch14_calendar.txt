@@ -1,0 +1,22 @@
+== 1. Made-up regime over 120 months (10 years), seed 14
+stay 95%:  4 switches, 40 quarter ends, 42 trading months (4.2 a year), 78 look-only
+stay 90%: 13 switches, 40 quarter ends, 48 trading months (4.8 a year), 72 look-only
+stay 80%: 20 switches, 40 quarter ends, 54 trading months (5.4 a year), 66 look-only
+stay 70%: 30 switches, 40 quarter ends, 59 trading months (5.9 a year), 61 look-only
+
+== 2. Average of 200 seeds (stay 90%)
+switches 12.1, quarter ends 40.0, trading months 48.1, look-only 71.9
+
+== 3. Monthly checklist: distance from target and the ±5%p band (example weights, cells of plan A)
+core stocks target 60%  now 66%  drift +6%p  outside -> record, reset at quarter end
+10y govt    target 12%  now 10%  drift -2%p  inside
+gold        target  8%  now  7%  drift -1%p  inside
+satellite   target 20%  now 17%  drift -3%p  inside
+two-sided trade = 12%p, one side (buys = sells) = 6.0%p
+
+== 4. Turnover in money (KRW 100 million account, two-sided test turnover)
+A    1.11 a year -> bought+sold KRW  111.0 million, one side KRW  55.5 million
+B    0.66 a year -> bought+sold KRW   66.0 million, one side KRW  33.0 million
+C    0.24 a year -> bought+sold KRW   24.0 million, one side KRW  12.0 million
+D-1  0.64 a year -> bought+sold KRW   64.0 million, one side KRW  32.0 million
+D-2  1.39 a year -> bought+sold KRW  139.0 million, one side KRW  69.5 million

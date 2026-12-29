@@ -1,0 +1,55 @@
+Profile A candidates: 18, budget (daily max drawdown) -0.25
+candidate      design  hold  live | desDD  holdDD  liveDD     | allCER  turn  capt  cut   | c1-3  pass
+AREV-O0-S0      10.8  11.1  16.6 | -20.0  -12.8   -22.3   |  11.1   0.22  1.18   8.9 | OOx  False
+AREV-O0-SR20    10.6  12.3  16.2 | -15.8  -14.4   -20.7   |  11.1   1.11  1.32   6.4 | OOO  True
+AREV-OV-S0       9.7  10.5  14.3 | -11.1  -12.3   -22.3   |  10.1   1.07  1.22  22.0 | OOx  False
+AREV-OV-SR20     9.8  11.9  14.4 | -12.8  -14.0   -20.2   |  10.3   1.78  1.36  33.1 | OOO  True
+AREV-OG-S0      10.2  10.6  14.3 | -18.9  -12.8   -22.3   |  10.2   0.74  1.21   5.5 | OOx  False
+AREV-OG-SR20    10.2  11.9  14.5 | -15.0  -14.4   -20.7   |  10.5   1.59  1.35   3.6 | OOO  True
+C80-O0-S0        9.1   9.7  15.5 | -25.1  -12.8   -25.1   |   9.6   0.22  1.00   0.0 | xOx  False
+C80-O0-SR20      9.3  11.2  15.3 | -20.0  -14.4   -22.5   |   9.9   1.11  1.17  -0.7 | OOO  True
+C80-OV-S0        9.0   9.4  12.4 | -14.2  -12.8   -25.1   |   9.0   0.95  1.06  21.6 | xOx  False
+C80-OV-SR20      9.2  10.9  12.9 | -15.1  -14.4   -22.5   |   9.4   1.68  1.22  17.6 | OOO  True
+C80-OG-S0        8.4   9.1  13.0 | -21.5  -12.8   -25.1   |   8.7   0.87  1.05  -1.4 | xOx  False
+C80-OG-SR20      8.6  10.7  13.4 | -17.9  -14.4   -22.5   |   9.1   1.66  1.22  -3.0 | OOO  True
+C100-O0-S0       9.6  11.3  19.0 | -31.9  -16.3   -30.6   |  10.6   0.19  1.00   0.0 | xOx  False
+C100-O0-SR20     9.8  12.5  18.1 | -25.6  -17.2   -26.9   |  10.7   1.09  1.15  -4.3 | xOO  False
+C100-OV-S0       8.5  10.1  13.7 | -15.9  -15.1   -28.9   |   9.1   1.57  1.04  19.0 | xOx  False
+C100-OV-SR20     8.8  11.5  13.8 | -16.9  -16.3   -25.5   |   9.5   2.14  1.20  14.0 | xOO  False
+C100-OG-S0       8.6   9.8  16.0 | -28.8  -16.3   -30.6   |   9.3   1.37  1.07  -3.5 | xOx  False
+C100-OG-SR20     8.9  11.3  15.9 | -22.1  -17.2   -26.9   |   9.7   1.94  1.20  -3.4 | xOO  False
+
+Pass all three criteria: 6 -> AREV-O0-SR20, AREV-OG-SR20, AREV-OV-SR20, C80-O0-SR20, C80-OV-SR20, C80-OG-SR20
+Highest full-period CER (the book's mix): AREV-O0-SR20
+
+Same core and overlay: satellite (SR20) - no satellite (S0)
+core-ovl.  holdout return  design daily DD  turnover   capture
+AREV-O0           +1.20%p        +4.20%p      +0.89    +0.14
+AREV-OV           +1.33%p        -1.66%p      +0.71    +0.14
+AREV-OG           +1.30%p        +3.91%p      +0.85    +0.14
+C80-O0           +1.47%p        +5.09%p      +0.89    +0.17
+C80-OV           +1.54%p        -0.89%p      +0.73    +0.16
+C80-OG           +1.58%p        +3.57%p      +0.79    +0.17
+C100-O0           +1.16%p        +6.22%p      +0.89    +0.15
+C100-OV           +1.40%p        -0.98%p      +0.57    +0.15
+C100-OG           +1.43%p        +6.74%p      +0.58    +0.13
+
+Check against the main book table (rounded to one decimal)
+AREV-O0-SR20   match (10.6, 12.3, 16.2, 11.1, -15.8, -14.4, -20.7, 1.11)
+AREV-O0-S0     match (10.8, 11.1, 16.6, 11.1, -20.0, -12.8, -22.3, 0.22)
+C80-O0-S0      match (9.1, 9.7, 15.5, 9.6, -25.1, -12.8, -25.1, 0.22)
+
+A mix, crisis windows (where the static baseline fell more than 15%):
+   2008-05-15~2008-11-20(-23%)
+   2020-02-19~2020-03-23(-23%)
+   2026-06-22~2026-10-26(-16%)
+Longest design-window days below a peak: satellite 336, no satellite 386, 80% equity 473
+
+First-round design window (2007-2014), 111 candidates
+  S0: 51 candidates, mean CER 7.42%, mean turnover 0.60, share of months on 0%
+  SM: 51 candidates, mean CER 7.31%, mean turnover 1.50, share of months on 59%
+  SD: 9 candidates, mean CER 7.30%, mean turnover 1.54, share of months on 59%
+  A first place: C100-OV-S0
+  B first place: C80-OT-S0
+  C first place: C50-O0-S0
+  D first place: CDC-OT-S0

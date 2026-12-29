@@ -1,0 +1,25 @@
+== (1) Mezclas fijas: caída máxima diaria contra fin de mes (%)
+mezcla  diseño D  diseño M reserva D reserva M    vivo D    vivo M
+C50        -15.5     -10.4      -7.4      -5.4     -16.5     -11.4
+C60        -18.8     -13.8      -9.2      -6.9     -19.4     -12.5
+C70        -21.9     -17.1     -11.0      -8.4     -22.3     -13.7
+C75        -23.5     -18.7     -11.9      -9.1     -23.7     -14.3
+C80        -25.1     -20.3     -12.8      -9.8     -25.1     -14.9
+C100       -31.9     -26.6     -16.3     -12.7     -30.6     -18.4
+Ventana en vivo: la diaria es más honda en 5.1 a 12.2 puntos
+
+== (2) Sustituta contra ETF real de Corea (correlación mensual, error de seguimiento anual)
+Dividendo sumado, acciones de Corea: 0.00406 al mes, 4.87% al año (ajustado en 82 meses comunes)
+KTB3_vs_114260     corr 0.64  error de seg. 2.0%  brecha media +0.3%  79 meses (desde 2020-02-29)
+KTB10_vs_148070    corr 0.54  error de seg. 6.1%  brecha media +1.9%  79 meses (desde 2020-02-29)
+CASH_vs_357870     corr 0.96  error de seg. 0.1%  brecha media -0.1%  73 meses (desde 2020-08-31)
+KR_EQ_vs_069500    corr 0.99  error de seg. 5.4%  brecha media +2.1%  82 meses (desde 2020-02-29)
+US_EQ_vs_360750    corr 0.93  error de seg. 5.2%  brecha media +1.8%  75 meses (desde 2020-09-30)
+GOLD_vs_411060     corr 0.81  error de seg. 12.8%  brecha media -0.9%  59 meses (desde 2022-01-31)
+
+== (3) Sensibilidad al dividendo sumado (primera prueba, periodo de diseño, 111 combinaciones)
+A: 1.º a 4.87% C100-OV-S0   a 1.8% C80-OV-S0    difiere  cambio rend. anual -1.00 a -0.50 pts
+B: 1.º a 4.87% C80-OT-S0    a 1.8% C80-OT-S0    igual  cambio rend. anual -0.79 a -0.34 pts
+C: 1.º a 4.87% C50-O0-S0    a 1.8% CPP-O0-SM    difiere  cambio rend. anual -0.52 a -0.11 pts
+D: 1.º a 4.87% CDC-OT-S0    a 1.8% CDC-OT-S0    igual  cambio rend. anual -0.69 a -0.35 pts
+Todas las combinaciones: cambio medio -0.52 pts, rango -1.00 a -0.11 pts

@@ -1,0 +1,24 @@
+Objetivo 12%: máximo de ETF 8.7%, volatilidad sin ETF 10.1%, parte del riesgo del ETF 30%, volatilidad mínima 10.13%
+Peso del ETF | volatilidad del portafolio | parte del riesgo del ETF
+0% | 10.1% | 0%
+1% | 10.2% | 2%
+2% | 10.4% | 5%
+3% | 10.5% | 8%
+5% | 10.9% | 15%
+10% | 12.4% (sobre el objetivo) | 36%
+20% | 16.7% (sobre el objetivo) | 66%
+
+Al cambiar el objetivo
+  objetivo 8%: imposible (volatilidad mínima 10.1%)
+  objetivo 10%: imposible (volatilidad mínima 10.1%)
+  objetivo 11%: máximo 5.2%
+  objetivo 12%: máximo 8.7%
+  objetivo 14%: máximo 14.0%
+  objetivo 16%: máximo 18.5%
+
+Al cambiar la volatilidad supuesta del ETF (objetivo 12%)
+  volatilidad del ETF 20%: máximo 45.9%, parte del riesgo 69%
+  volatilidad del ETF 30%: máximo 24.0%, parte del riesgo 47%
+  volatilidad del ETF 45%: máximo 13.3%, parte del riesgo 36%
+  volatilidad del ETF 62%: máximo 8.7%, parte del riesgo 30%
+  volatilidad del ETF 80%: máximo 6.3%, parte del riesgo 28%

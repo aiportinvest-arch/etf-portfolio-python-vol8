@@ -1,0 +1,26 @@
+1) Control de sustitutos en el traslape (sin las filas solo informativas)
+  TIPS virtual(TIP KRW) vs 468370 (clpr only)       36 m  corr 0.951  TE  3.2%  rend. sust.  4.42% real  0.87%  brecha +3.54pp
+  TIPS virtual(TIP KRW) vs 468370 (+TIP dist share)  36 m  corr 0.953  TE  3.0%  rend. sust.  4.42% real  4.28%  brecha +0.14pp
+  WTI virtual(USO+hedge carry) vs 261220            81 m  corr 0.973  TE 13.3%  rend. sust.  9.92% real  7.69%  brecha +2.23pp
+  Cu virtual(HG=F KRW) vs 160580                    81 m  corr 0.863  TE 10.4%  rend. sust. 17.02% real 14.28%  brecha +2.74pp
+  CMDTY virtual blend vs real blend                 81 m  corr 0.958  TE  8.9%  rend. sust. 16.75% real 14.63%  brecha +2.12pp
+
+  Efecto de la brecha de 2.12 puntos del sustituto de materias primas (peso de casilla x brecha):
+    peso de la casilla  2.0% -> por año 0.042pp
+    peso de la casilla  5.0% -> por año 0.106pp
+    peso de la casilla  7.5% -> por año 0.159pp
+    peso de la casilla 10.0% -> por año 0.212pp
+
+2) Mezclas fijas: caída máxima diaria / fin de mes (%)
+  A C80  diseño  -25.1/ -20.3  reserva  -12.8/  -9.8  en vivo  -25.1/ -14.9
+  B C75  diseño  -23.5/ -18.7  reserva  -11.9/  -9.1  en vivo  -23.7/ -14.3
+  C C50  diseño  -15.5/ -10.4  reserva   -7.4/  -5.4  en vivo  -16.5/ -11.4
+  D C70  diseño  -21.9/ -17.1  reserva  -11.0/  -8.4  en vivo  -22.3/ -13.7
+  A C100 diseño  -31.9/ -26.6  reserva  -16.3/ -12.7  en vivo  -30.6/ -18.4
+  B C60  diseño  -18.8/ -13.8  reserva   -9.2/  -6.9  en vivo  -19.4/ -12.5
+  Fin de mes menos profunda que la diaria en: mín 1.9 puntos, máx 12.2 puntos
+
+3) Brecha por periodo (fin de mes menos diaria, puntos)
+  diseño 2007-14        media  5.0  mín  4.8  máx  5.2
+  reserva 2015-19       media  2.7  mín  1.9  máx  3.6
+  en vivo 2020-oct 2026 media  8.7  mín  5.1  máx 12.2

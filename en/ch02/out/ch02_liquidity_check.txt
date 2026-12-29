@@ -1,0 +1,19 @@
+Universe 28 ETFs, reference KODEX200, 1 year = 252 trading days, windows [5, 10, 21, 63, 126, 252], minimum rows 100
+same_session true: 12 / false: 16
+Short history flag (meta.short_history): {'KODEXSEC2X': 114, 'KODEXHYNIX2X': 114}
+
+Liquidity as of 2026-11-11, 28 assets, tier counts: {'A': 2, 'B': 4, 'C': 7, 'D': 15}
+  Tier A threshold: 30-day median traded value USD 1,000,000,000 = KRW 13,000 x 100 million or more
+  Tier B threshold: 30-day median traded value USD 100,000,000 = KRW 1,300 x 100 million or more
+  Tier C threshold: 30-day median traded value USD 10,000,000 = KRW 130 x 100 million or more
+
+Assets whose percentile and rank do not match: none
+Top 5 by traded-value rank: [('KODEX200', 'A', 100.0), ('TIGER200', 'A', 96.3), ('TIGERNQ100', 'B', 92.6), ('TIGERUS500', 'B', 88.9), ('KODEXNQ100', 'B', 85.2)]
+Top 5 price-impact percentile (higher = price moves more per amount traded): [('REITUSH', 100.0), ('UST10', 96.3), ('MSCIDM', 92.6), ('KTB30', 88.9), ('KODEXGOLD', 85.2)]
+Trade count and buy-ratio fields all empty: True
+
+Tracking file 28 assets, by reason: {'tracking error computed': 12, 'overseas_index_fx_time': 16}
+  KODEX200    same session True  premium mean -0.13% mean abs 0.17%  tracking error(252) 0.891  lag-adjusted -
+  KTB3        same session True  premium mean +0.00% mean abs 0.04%  tracking error(252) 1.304  lag-adjusted -
+  TIGERUS500  same session False premium mean +0.05% mean abs 0.30%  tracking error(252) -  lag-adjusted 12.275
+  KODEXGOLD   same session False premium mean +0.06% mean abs 0.45%  tracking error(252) -  lag-adjusted 18.863

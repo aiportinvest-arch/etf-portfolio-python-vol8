@@ -1,0 +1,5 @@
+Common window: 2023-07 to 2026-10, 40 months (set by the latest listing)
+Overlap 36 months: stand-in 11.66% a year, real 7.67%, gap +4.00 pts, tracking error 1.91%, corr 0.994
+Cumulative over 126 pre-listing months (0.0 pts a year removed):   87.0%
+Cumulative over 126 pre-listing months (2.1 pts a year removed):   50.1%
+True cumulative over the same months:   66.4%

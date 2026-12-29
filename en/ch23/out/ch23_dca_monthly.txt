@@ -1,0 +1,9 @@
+[TIGERUS500, 12 months] data 2020-09 to 2026-10: spread ahead in 16% of 63 start months
+  KRW median: lump 14,344,796, spread 13,243,182 | 10th pct: lump 12,151,715, spread 11,848,301 | worst: lump 10,064,146, spread 10,821,403
+  Start months where spreading was ahead: 2021-11, 2021-12, 2022-01, 2022-02, 2022-04, 2022-05, 2022-08, 2022-09, 2022-11, 2025-01
+[TIGERUS500, 36 months] data 2020-09 to 2026-10: spread ahead in 0% of 39 start months
+  KRW median: lump 18,964,847, spread 15,974,743 | 10th pct: lump 17,384,918, spread 14,430,247 | worst: lump 16,910,704, spread 13,264,680
+[KODEX200, 12 months] data 2020-02 to 2026-10: spread ahead in 37% of 70 start months
+  KRW median: lump 13,090,760, spread 12,594,783 | 10th pct: lump 10,062,034, spread 10,692,983 | worst: lump 8,440,664, spread 9,471,540
+
+node check (TIGERUS500, 12 months): 63 start months, spread win share 0.1587 / Python 0.1587, largest quantile gap 0.00e+00

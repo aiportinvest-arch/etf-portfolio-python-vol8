@@ -1,0 +1,32 @@
+Datos al: riesgo 2026-11-11, corr 2026-11-11
+
+[D (D-2)] etiqueta: riesgo 70% (dentro del tope), volatilidad 15.1%, estrés sobre KRW 100 M: KRW -9.86 M
+  TIGERUS500  peso  30%  vol365 13.7%  parte del riesgo 22.4%
+  MSCIDM      peso  15%  vol365 13.9%  parte del riesgo 11.4%
+  KODEXNQ100  peso  15%  vol365 19.5%  parte del riesgo 17.4%
+  GOLDKRX     peso  10%  vol365 30.9%  parte del riesgo 10.3%
+  MIX5050     peso  25%  vol365 28.1%  parte del riesgo 38.5%
+  CD91        peso   5%  vol365  0.2%  parte del riesgo  0.0%
+  casillas de acciones, parte total del riesgo 51.3%
+
+[D-1 (editada a mano)] etiqueta: riesgo 70% (dentro del tope), volatilidad 10.4%, estrés sobre KRW 100 M: KRW -8.73 M
+  TIGERUS500  peso  30%  vol365 13.7%  parte del riesgo 36.2%
+  MSCIDM      peso  15%  vol365 13.9%  parte del riesgo 18.1%
+  KODEXNQ100  peso  15%  vol365 19.5%  parte del riesgo 25.1%
+  GOLDKRX     peso  10%  vol365 30.9%  parte del riesgo 16.8%
+  KTB10       peso  20%  vol365  7.2%  parte del riesgo  3.9%
+  CD91        peso  10%  vol365  0.2%  parte del riesgo  0.0%
+  casillas de acciones, parte total del riesgo 79.4%
+
+[A] etiqueta: riesgo 88% (supera el tope de 70% en 18%), volatilidad 22.2%, estrés sobre KRW 100 M: KRW -11.87 M
+  TIGERUS500  peso  35%  vol365 13.7%  parte del riesgo 14.9%
+  KODEXNQ100  peso  15%  vol365 19.5%  parte del riesgo 11.4%
+  K200TR      peso  20%  vol365 61.2%  parte del riesgo 50.0%
+  KTB10       peso  12%  vol365  7.2%  parte del riesgo  0.8%
+  GOLDKRX     peso   8%  vol365 30.9%  parte del riesgo  4.8%
+  TIGERSEMI   peso  10%  vol365 44.9%  parte del riesgo 18.0%
+  casillas de acciones, parte total del riesgo 94.3%
+
+vol365 y correlaciones principales del ETF mixto y el bono a 10 años (m365; si falta, m90):
+  MIX5050  vol365 28.1%, corr TIGERUS500 +0.44, KODEXNQ100 +0.64, K200TR +0.96
+  KTB10    vol365 7.2%, corr TIGERUS500 +0.10, KODEXNQ100 +0.09, K200TR +0.19

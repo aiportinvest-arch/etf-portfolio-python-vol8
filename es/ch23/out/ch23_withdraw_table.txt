@@ -1,0 +1,60 @@
+
+Retiro 4%  (ruina%, mínimo p5, final mediano, final p5, año flaco p5, total retirado mediano)
+  real fijo    A              0.00%   77.6    1171    361  3.86   119
+  real fijo    B              0.00%   79.8     756    271  3.86   119
+  real fijo    D-2            0.00%   78.8     543    195  3.86   119
+  real fijo    C todo clima   0.04%   76.2     403    147  3.86   119
+  real fijo    50% acciones   0.10%   65.0     254     82  3.86   119
+  salvaguarda  A              0.00%   77.6     742    271  3.54   293
+  salvaguarda  B              0.00%   79.9     496    218  3.81   239
+  salvaguarda  D-2            0.00%   78.8     373    169  3.53   205
+  salvaguarda  C todo clima   0.00%   76.5     292    138  3.51   180
+  salvaguarda  50% acciones   0.00%   68.7     202     96  3.17   151
+  reserva+salv A              0.00%   79.0    1158    409  2.01    93
+  reserva+salv B              0.00%   81.2     750    310  2.17    96
+  reserva+salv D-2            0.00%   80.4     545    234  2.20    97
+  reserva+salv C todo clima   0.00%   77.9     385    173  2.26    99
+  reserva+salv 50% acciones   0.00%   72.3     266    120  2.20    99
+
+Retiro 5%  (ruina%, mínimo p5, final mediano, final p5, año flaco p5, total retirado mediano)
+  real fijo    A              0.12%   72.7     989    251  4.82   148
+  real fijo    B              0.12%   74.0     615    179  4.82   148
+  real fijo    D-2            0.24%   69.9     426    117  4.82   148
+  real fijo    C todo clima   0.60%   59.2     302     72  4.82   148
+  real fijo    50% acciones   2.52%   21.3     172     21  4.81   148
+  salvaguarda  A              0.00%   73.0     565    198  4.38   318
+  salvaguarda  B              0.00%   74.7     376    157  4.38   258
+  salvaguarda  D-2            0.00%   71.9     282    120  4.28   222
+  salvaguarda  C todo clima   0.00%   66.6     218     97  3.93   196
+  salvaguarda  50% acciones   0.00%   55.2     147     66  3.21   165
+  reserva+salv A              0.00%   74.9     981    320  2.50   116
+  reserva+salv B              0.00%   76.7     613    233  2.66   119
+  reserva+salv D-2            0.00%   74.9     432    169  2.67   120
+  reserva+salv C todo clima   0.00%   69.9     301    121  2.73   122
+  reserva+salv 50% acciones   0.02%   58.8     195     76  2.60   121
+
+Celdas con ruina mayor que cero (30 años / 20 años):
+  C todo clima  4% real fijo    0.04% / 0.00%
+  50% acciones  4% real fijo    0.10% / 0.00%
+  50% acciones  5% reserva+salv 0.02% / 0.00%
+  A             5% real fijo    0.12% / 0.00%
+  B             5% real fijo    0.12% / 0.00%
+  D-2           5% real fijo    0.24% / 0.00%
+  C todo clima  5% real fijo    0.60% / 0.00%
+  50% acciones  5% real fijo    2.52% / 0.04%
+
+Precio de la reserva (4%): salvaguarda con reserva frente a real fijo
+  A             final p5  361 ->  409, año flaco 3.86 -> 2.01, total retirado 119 ->  93
+  B             final p5  271 ->  310, año flaco 3.86 -> 2.17, total retirado 119 ->  96
+  D-2           final p5  195 ->  234, año flaco 3.86 -> 2.20, total retirado 119 ->  97
+  C todo clima  final p5  147 ->  173, año flaco 3.86 -> 2.26, total retirado 119 ->  99
+  50% acciones  final p5   82 ->  120, año flaco 3.86 -> 2.20, total retirado 119 ->  99
+
+Control con el libro principal (ruina con 5% real fijo):
+  A             libro 0.12% / archivo 0.12% -> igual
+  B             libro 0.12% / archivo 0.12% -> igual
+  D-2           libro 0.24% / archivo 0.24% -> igual
+  C todo clima  libro 0.60% / archivo 0.60% -> igual
+  50% acciones  libro 2.50% / archivo 2.52% -> igual
+
+Nota: la reserva de C todo clima empieza con el 15% en efectivo de la receta (CD 10 + bono 3 años 5); las demás empiezan con dos años del retiro del primer año.

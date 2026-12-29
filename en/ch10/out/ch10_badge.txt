@@ -1,0 +1,23 @@
+== 1. Preset A split by role (KRW 10 million)
+TIGERUS500   35%  KRW  3,500,000  core equity 35
+KODEXNQ100   15%  KRW  1,500,000  core equity 15
+K200TR       20%  KRW  2,000,000  core equity 10 + regime satellite 10
+KTB10        12%  KRW  1,200,000  rate defense 12
+GOLDKRX       8%  KRW    800,000  inflation/FX defense 8
+TIGERSEMI    10%  KRW  1,000,000  regime satellite 10
+Totals by role: core equity 60, regime satellite 20, rate defense 12, inflation/FX defense 8
+core 80% + satellite 20% = 100%
+
+== 2. Three badges
+satellite on (preset as is)  : risky assets 88% - 18% over the 70% limit
+satellite off (20 -> CD91)   : risky assets 68% / limit 70% - within limit
+  off-month mix: TIGERUS500 35, KODEXNQ100 15, K200TR 10, KTB10 12, GOLDKRX 8, CD91 20
+if gold counts as safe       : risky assets 80% - 10% over the 70% limit
+
+== 3. Weights that do not sum to 100 (judged as ratios)
+all weights halved (total 50): risky assets 88% - 18% over the 70% limit
+a mix at exactly 70%: risky assets 70% / limit 70% - within limit
+
+== 4. Loss a hard stop passes on to total assets
+-8% in a month       -> total assets -1.6%p  (on KRW 10 million: KRW -160,000)
+-20% from sat. peak  -> total assets -4.0%p  (on KRW 10 million: KRW -400,000)

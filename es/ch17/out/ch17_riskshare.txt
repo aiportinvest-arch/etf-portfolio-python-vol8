@@ -1,0 +1,14 @@
+Pesos por casilla -> aportes al riesgo (%, supuestos sintéticos)
+mezcla                  Acc  BonoL  BonoM  BonoI    Oro    Mat   Efec  vol
+Clásica 5 peso         30.0   40.0   15.0    0.0    7.5    7.5    0.0
+Clásica 5 riesgo       54.9   20.0    2.8    0.0    6.8   15.5    0.0   6.50%
+Clásica 7 peso         30.0   25.0   15.0   10.0    7.5    7.5    5.0
+Clásica 7 riesgo       59.6    8.6    2.2    5.5    6.9   17.2    0.0   6.43%
+Receta A (enc.) peso   80.0   12.0    0.0    0.0    8.0    0.0    0.0
+Receta A (enc.) riesgo   99.3   -0.8   -0.0    0.0    1.5    0.0    0.0  12.78%
+C (REIT=acc) peso      45.0   30.0    5.0    0.0   10.0    0.0   10.0
+C (REIT=acc) riesgo    87.3    5.9    0.4    0.0    6.3    0.0    0.0   7.48%
+Paridad peso           11.0   16.8   42.2   15.1    9.1    5.8    0.0
+Paridad riesgo         16.7   16.7   16.7   16.7   16.7   16.7    0.0   4.64%
+
+Clásica 5: acciones con peso 30% -> parte del riesgo 54.9%, bonos largos con peso 40% -> parte del riesgo 20.0%

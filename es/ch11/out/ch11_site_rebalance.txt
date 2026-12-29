@@ -1,0 +1,33 @@
+Datos: 2020-02 a 2026-10 (81 meses)
+
+== B: ventana común de datos 2023-07 a 2026-10 (40 meses)
+   primer mes por nombre: MSCIDM 2020-02, K200TR 2020-02, KTB10 2020-02, TIGERUS500 2020-09, KODEXNQ100 2021-05, GOLDKRX 2022-01, TIGERDIV 2023-07
+   Nunca       1.77x  anual +18.6%  vol 14%  caída máx. -16%  rotación 0%
+   Mensual     1.76x  anual +18.6%  vol 12%  caída máx. -12%  rotación 17%
+   Trimestral  1.78x  anual +18.9%  vol 12%  caída máx. -12%  rotación 10%
+   Anual       1.83x  anual +19.9%  vol 13%  caída máx. -12%  rotación 6%
+   Banda ±5pp  1.79x  anual +19.2%  vol 12%  caída máx. -13%  rotación 5%
+   banda frente a no rebalancear +2%
+
+== B (TIGERUS500 40, sin TIGERDIV): ventana común de datos 2022-01 a 2026-10 (58 meses)
+   primer mes por nombre: MSCIDM 2020-02, K200TR 2020-02, KTB10 2020-02, TIGERUS500 2020-09, KODEXNQ100 2021-05, GOLDKRX 2022-01
+   Nunca       1.80x  anual +12.9%  vol 14%  caída máx. -16%  rotación 0%
+   Mensual     1.80x  anual +13.0%  vol 13%  caída máx. -16%  rotación 15%
+   Trimestral  1.82x  anual +13.2%  vol 13%  caída máx. -16%  rotación 9%
+   Anual       1.83x  anual +13.4%  vol 14%  caída máx. -16%  rotación 5%
+   Banda ±5pp  1.87x  anual +13.8%  vol 13%  caída máx. -16%  rotación 5%
+   banda frente a no rebalancear +4%
+
+== A: ventana común de datos 2022-01 a 2026-10 (58 meses)
+   primer mes por nombre: K200TR 2020-02, KTB10 2020-02, TIGERUS500 2020-09, KODEXNQ100 2021-05, TIGERSEMI 2021-05, GOLDKRX 2022-01
+   Nunca       2.01x  anual +15.6%  vol 19%  caída máx. -22%  rotación 0%
+   Mensual     2.05x  anual +16.0%  vol 17%  caída máx. -19%  rotación 20%
+   Trimestral  2.08x  anual +16.3%  vol 18%  caída máx. -19%  rotación 13%
+   Anual       2.09x  anual +16.4%  vol 19%  caída máx. -21%  rotación 6%
+   Banda ±5pp  2.05x  anual +16.0%  vol 18%  caída máx. -19%  rotación 5%
+   banda frente a no rebalancear +2%
+
+== frente al motor node
+B: inicio 2023-07, mayor diferencia en el valor final 1.6e-15
+B (TIGERUS500 40, sin TIGERDIV): inicio 2022-01, mayor diferencia en el valor final 2.0e-15
+A: inicio 2022-01, mayor diferencia en el valor final 2.7e-15

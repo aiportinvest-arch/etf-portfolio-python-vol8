@@ -1,0 +1,35 @@
+== 1. Rend. anual / caída máxima diaria / volatilidad, tres tramos (KRW, tras costos, antes de impuestos)
+Todo clima + 15 efec.   rend. 8.8% / 7.2% / 9.5%  caída -10.1% / -5.4% / -14.1%  vol 10.3% / 5.7% / 7.9%  CER 8.0%  rotación 0.24
+Igual + obj. volat.     rend. 7.5% / 6.7% / 7.4%  caída -6.9% / -5.4% / -14.1%  vol 6.6% / 5.4% / 6.7%  CER 6.8%  rotación 0.97
+Estático 50% acc.       rend. 8.0% / 7.2% / 10.0%  caída -15.5% / -7.4% / -16.5%  vol 9.5% / 5.8% / 9.6%  CER 7.7%  rotación 0.22
+Estático 40% acciones   rend. 7.6% / 6.4% / 8.2%  caída -12.2% / -5.5% / -13.5%
+Parte media en acciones 40/40/40%, CER en vivo 8.47% frente a estático 40% 7.32%
+Rend. anual de todo clima sobre estático 40% (pp): +1.20 / +0.80 / +1.30
+En vivo, mayor tramo bajo un pico 493 días, caída máx. de fin de mes -10.6%
+Tramos sobre el tope de -12%: ['vivo']  criterios 1/2/3: XOX  adoptado: False
+
+== 2. Marzo de 2020: caída y recuperación (trayectoria diaria)
+Todo clima + 15 efec.   pico 2020-02-21 -> piso 2020-03-23 -14.1%, recuperado 2020-06-05 (52 días)
+Igual + obj. volat.     pico 2020-02-21 -> piso 2020-03-23 -14.1%, recuperado 2021-03-26 (255 días)
+Estático 50% acc.       pico 2020-02-19 -> piso 2020-03-23 -16.5%, recuperado 2020-07-15 (79 días)
+
+== 3. Rendimiento anual y valor final después de impuestos por cuenta (KRW 10 millones de una vez)
+pretax             7.28% / 9.50%  final KRW 18.59M, impuesto KRW 0.00M
+general            6.31% / 8.30%  final KRW 17.25M, impuesto KRW 1.15M
+us_direct          6.76% / 8.81%  final KRW 17.81M, impuesto KRW 0.65M
+ISA                6.94% / 8.93%  final KRW 17.94M, impuesto KRW 0.65M
+pension_credit132  7.88% / 9.64%  final KRW 18.76M, impuesto KRW 1.02M
+pension_credit165  8.32% / 9.90%  final KRW 19.06M, impuesto KRW 1.02M
+pension_no_credit  6.92% / 9.09%  final KRW 18.12M, impuesto KRW 0.47M
+
+== 4. Cuotas y costo total (spec/fees_1114b.json, % al año)
+TIGERUS500   20%  cuota 0.0068  total 0.098
+TIGERDIV     10%  cuota 0.0100  total 0.109
+K200TR       10%  cuota 0.0500  total 0.099
+KTB10        20%  cuota 0.0500  total 0.083
+UST30H       10%  cuota 0.0500  total 0.134
+GOLDKRX      10%  cuota 0.1900  total 0.425
+REITKR        5%  cuota 0.0800  total 0.139
+CD91         10%  cuota 0.0300  total 0.051
+KTB3          5%  cuota 0.1500  total 0.175
+Total: cuota 0.056% al año, costo total 0.134% al año

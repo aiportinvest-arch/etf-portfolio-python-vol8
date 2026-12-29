@@ -1,0 +1,24 @@
+Target 12%: largest ETF share 8.7%, volatility with no ETF 10.1%, ETF risk share then 30%, minimum volatility 10.13%
+ETF share | portfolio volatility | ETF risk share
+0% | 10.1% | 0%
+1% | 10.2% | 2%
+2% | 10.4% | 5%
+3% | 10.5% | 8%
+5% | 10.9% | 15%
+10% | 12.4% (over target) | 36%
+20% | 16.7% (over target) | 66%
+
+Changing the target
+  target 8%: not possible (minimum volatility 10.1%)
+  target 10%: not possible (minimum volatility 10.1%)
+  target 11%: max 5.2%
+  target 12%: max 8.7%
+  target 14%: max 14.0%
+  target 16%: max 18.5%
+
+Changing the assumed ETF volatility (target 12%)
+  ETF volatility 20%: max 45.9%, risk share then 69%
+  ETF volatility 30%: max 24.0%, risk share then 47%
+  ETF volatility 45%: max 13.3%, risk share then 36%
+  ETF volatility 62%: max 8.7%, risk share then 30%
+  ETF volatility 80%: max 6.3%, risk share then 28%

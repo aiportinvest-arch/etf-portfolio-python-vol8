@@ -1,0 +1,16 @@
+[trend strength rho = 0.0] market monthly mean +0.58%, monthly volatility 3.84%
+  satellite rule               | alone: return turn.  max DD  | core 80+sat. 20: return turn. max DD
+  equal (buy all 27, hold)     |   +5.2%   0.00  -25.4%    |   +6.7%   0.00  -27.6%
+  monthly top 3                |   +1.9%   4.12  -37.5%    |   +6.1%   0.82  -30.0%
+  quarterly top 2, regime on   |   -0.3%   1.92  -25.8%    |   +5.7%   0.38  -24.7%
+  (core only: the market index)                              |   +7.0%   0.00  -28.2%
+  months with regime on: 73/132 (55%)
+
+[trend strength rho = 0.3] market monthly mean +0.83%, monthly volatility 3.99%
+  satellite rule               | alone: return turn.  max DD  | core 80+sat. 20: return turn. max DD
+  equal (buy all 27, hold)     |   +7.8%   0.00  -28.7%    |   +9.8%   0.00  -31.4%
+  monthly top 3                |   +4.0%   4.09  -40.3%    |   +9.1%   0.82  -33.7%
+  quarterly top 2, regime on   |   +2.7%   1.74  -26.9%    |   +8.9%   0.35  -26.8%
+  (core only: the market index)                              |  +10.2%   0.00  -32.4%
+  months with regime on: 72/132 (55%)
+

@@ -1,0 +1,26 @@
+Validación en el traslape (rendimientos mensuales, cifras anuales)
+  TIPS virtual(TIP KRW) vs 468370 (clpr only)            36 m corr  0.951 TE  3.18% sust  4.42% real  0.87% brecha +3.54pp
+  TIPS virtual(TIP KRW) vs 468370 (+TIP dist share)      36 m corr  0.953 TE  3.00% sust  4.42% real  4.28% brecha +0.14pp
+  TIP KRW vs 430500 KIS TIPS ETF (information)           52 m corr -0.012 TE 11.01% sust  2.68% real  3.50% brecha -0.82pp
+  KTB10 live series vs 430500 (information)              52 m corr  0.838 TE  4.34% sust  2.59% real  3.50% brecha -0.92pp
+  430500 ETF vs its own index KIS TIPS TR (information   52 m corr  0.954 TE  1.35% sust  3.50% real  4.73% brecha -1.23pp
+  WTI virtual(USO+hedge carry) vs 261220                 81 m corr  0.973 TE 13.28% sust  9.92% real  7.69% brecha +2.23pp
+  Cu virtual(HG=F KRW) vs 160580                         81 m corr  0.863 TE 10.45% sust 17.02% real 14.28% brecha +2.74pp
+  Cu virtual(HG=F KRW) vs CPER KRW (information)        179 m corr  0.982 TE  3.48% sust  5.19% real  4.08% brecha +1.11pp
+  Cu CPER KRW vs 160580 (information)                    81 m corr  0.855 TE 10.68% sust 16.38% real 14.28% brecha +2.10pp
+  CMDTY virtual blend vs real blend                      81 m corr  0.958 TE  8.95% sust 16.75% real 14.63% brecha +2.12pp
+  DBC KRW (stand-in) vs real blend (information)         81 m corr  0.806 TE 18.86% sust 17.59% real 14.63% brecha +2.97pp
+  DBC KRW vs virtual blend 2007-01..2026-10 (informati  238 m corr  0.796 TE 15.94% sust  4.64% real  2.93% brecha +1.71pp
+Cambio a datos reales: 2023-10-19 (ligado a inflación), 2020-01-02 (inicio de datos petróleo/cobre)
+468370 solo precio de cierre, brecha anual con el sustituto: 3.36pp -> se suma la distribución True
+  libro TIPS virtual(TIP KRW) vs 468370 (+TIP di corr 0.953 brecha 0.14pp -> igual
+  libro CMDTY virtual blend vs real blend        corr 0.958 brecha 2.12pp -> igual
+  libro DBC KRW (stand-in) vs real blend (inform corr 0.806 brecha 2.97pp -> igual
+
+Rendimiento anual por tramo (KRW) y parte de datos reales
+  TIPS  diseño   empalmada   7.38%  solo sustituto   7.38%  parte real   0.0%
+  TIPS  reserva  empalmada   3.61%  solo sustituto   3.61%  parte real   0.0%
+  TIPS  en vivo  empalmada   4.45%  solo sustituto   4.44%  parte real  44.3%
+  CMDTY diseño   empalmada  -1.72%  solo sustituto  -0.86%  parte real   0.0%
+  CMDTY reserva  empalmada  -2.25%  solo sustituto  -1.25%  parte real   0.0%
+  CMDTY en vivo  empalmada  12.84%  solo sustituto  16.29%  parte real  99.9%

@@ -1,0 +1,41 @@
+1) By rule (96 start months, real, start 100): ruined, lowest, median end, worst end, leanest year
+  Stocks 50%  3% Bucket guard. n 96 ruin 0 low  84.3 end med  190 worst  152 lean 2.33
+  Stocks 50%  3% Guardrail     n 96 ruin 0 low  83.7 end med  187 worst  155 lean 2.91
+  Stocks 50%  3% Fixed real    n 96 ruin 0 low  83.7 end med  195 worst  157 lean 2.90
+  Stocks 50%  4% Bucket guard. n 96 ruin 0 low  83.3 end med  159 worst  132 lean 2.98
+  Stocks 50%  4% Guardrail     n 96 ruin 0 low  82.5 end med  161 worst  138 lean 3.87
+  Stocks 50%  4% Fixed real    n 96 ruin 0 low  82.5 end med  165 worst  139 lean 3.86
+  Stocks 50%  5% Bucket guard. n 96 ruin 0 low  82.0 end med  131 worst  113 lean 3.56
+  Stocks 50%  5% Guardrail     n 96 ruin 0 low  80.9 end med  137 worst  109 lean 4.83
+  Stocks 50%  5% Fixed real    n 96 ruin 0 low  80.9 end med  138 worst  109 lean 4.83
+  All-weather 3% Bucket guard. n 96 ruin 0 low  90.5 end med  203 worst  160 lean 2.34
+  All-weather 3% Guardrail     n 96 ruin 0 low  89.2 end med  215 worst  172 lean 2.91
+  All-weather 3% Fixed real    n 96 ruin 0 low  89.2 end med  230 worst  177 lean 2.90
+  All-weather 4% Bucket guard. n 96 ruin 0 low  89.2 end med  176 worst  142 lean 3.08
+  All-weather 4% Guardrail     n 96 ruin 0 low  87.9 end med  187 worst  155 lean 3.87
+  All-weather 4% Fixed real    n 96 ruin 0 low  87.9 end med  200 worst  158 lean 3.86
+  All-weather 5% Bucket guard. n 96 ruin 0 low  87.5 end med  151 worst  125 lean 3.76
+  All-weather 5% Guardrail     n 96 ruin 0 low  86.2 end med  161 worst  138 lean 4.84
+  All-weather 5% Fixed real    n 96 ruin 0 low  86.2 end med  169 worst  138 lean 4.83
+
+2) 4% fixed real: two start months
+  Stocks 50%  start 2007-11: 19.0 years, real low  82.5, real end   149
+  Stocks 50%  start 2009-03: 17.7 years, real low 100.0, real end   209
+  All-weather start 2007-11: 19.0 years, real low  87.9, real end   209
+  All-weather start 2009-03: 17.7 years, real low  98.8, real end   252
+
+3) 4% fixed real: median by start year (low / end)
+  2007: stocks 50%  83.9 /  154   all-weather  89.9 /  217
+  2008: stocks 50%  89.5 /  173   all-weather  91.2 /  222
+  2009: stocks 50%  99.7 /  194   all-weather  99.2 /  240
+  2010: stocks 50%  97.9 /  178   all-weather 100.0 /  212
+  2011: stocks 50%  95.0 /  168   all-weather  99.6 /  196
+  2012: stocks 50%  98.7 /  165   all-weather  97.3 /  177
+  2013: stocks 50%  98.9 /  155   all-weather  97.9 /  175
+  2014: stocks 50% 100.0 /  152   all-weather 100.0 /  174
+
+4) 4% fixed real: the five start months with the lowest real assets
+  Stocks 50%  2007-11(82.5), 2007-06(82.5), 2007-10(82.9), 2007-09(83.0), 2007-07(83.5)
+  All-weather 2007-11(87.9), 2007-06(87.9), 2008-05(88.4), 2008-06(88.5), 2007-10(88.8)
+
+5) Start months that fell below 90 real: stocks 50% 18, all-weather 8 (of 96)

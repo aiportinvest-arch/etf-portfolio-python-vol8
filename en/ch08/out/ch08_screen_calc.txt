@@ -1,0 +1,20 @@
+[Fees & dividends] KRW 10M initial, 6M a year, 20 years, gross 7%, TER 0.35%, div. 2%, div. tax 15.4%, TD 0.10%
+  net annual return 6.24%
+  end without costs KRW 301,887,905, with costs KRW 274,250,957, drag KRW 27,636,949 (9.2%)
+  TER only end value KRW 288,761,592, drag KRW 13,126,313
+  TD only  end value KRW 298,071,577, drag KRW 3,816,328
+  Div. tax end value KRW 290,302,959, drag KRW 11,584,947
+  sum of the three drags KRW 28,527,588 (minus the all-at-once drag: KRW 890,640)
+  dividend tax 0% (as inside a pension or ISA): net return 6.55%, drag KRW 16,759,927
+  dividend 4%, dividend tax 15.4%: net return 5.93%, drag KRW 38,054,993
+
+[ETF tax timing] defaults: KRW 10 million, 10 years, price 6%, dividend 2%
+  pre-tax end value KRW 21,589,250 = principal + price gain KRW 8,691,937 + dividends KRW 2,897,312
+  Pension (IRP / savings)   tax KRW 1,187,409  after KRW 20,401,841  credit KRW 1,485,000  incl. credit KRW 21,886,841
+  General: domestic equity  tax   KRW 446,186  after KRW 21,143,064  credit         KRW 0  incl. credit KRW 21,143,064
+  ISA (excess taxed apart)  tax   KRW 949,336  after KRW 20,639,914  credit         KRW 0  incl. credit KRW 20,639,914
+  General: other domestic   tax KRW 1,784,744  after KRW 19,804,505  credit         KRW 0  incl. credit KRW 19,804,505
+  General: foreign-listed   tax KRW 1,796,823  after KRW 19,792,427  credit         KRW 0  incl. credit KRW 19,792,427
+  tax-credit rate 13.2%: pension incl. credit KRW 21,589,841, largest account = Pension (IRP / savings)
+  tax-credit rate 0.0%: pension incl. credit KRW 20,401,841, largest account = General: domestic equity
+  at 30 years: pre-tax KRW 100,626,569, foreign-listed tax KRW 17,801,880, other domestic tax KRW 13,956,492

@@ -1,0 +1,14 @@
+Slot weights -> risk contributions (%, synthetic assumptions)
+mix                   Stock LongBd  MidBd  InfBd   Gold  Cmdty   Cash  vol
+Classic 5 wgt          30.0   40.0   15.0    0.0    7.5    7.5    0.0
+Classic 5 risk         54.9   20.0    2.8    0.0    6.8   15.5    0.0   6.50%
+Classic 7 wgt          30.0   25.0   15.0   10.0    7.5    7.5    5.0
+Classic 7 risk         59.6    8.6    2.2    5.5    6.9   17.2    0.0   6.43%
+A plan (on) wgt        80.0   12.0    0.0    0.0    8.0    0.0    0.0
+A plan (on) risk       99.3   -0.8   -0.0    0.0    1.5    0.0    0.0  12.78%
+C (REIT=stk) wgt       45.0   30.0    5.0    0.0   10.0    0.0   10.0
+C (REIT=stk) risk      87.3    5.9    0.4    0.0    6.3    0.0    0.0   7.48%
+Risk parity wgt        11.0   16.8   42.2   15.1    9.1    5.8    0.0
+Risk parity risk       16.7   16.7   16.7   16.7   16.7   16.7    0.0   4.64%
+
+Classic 5: stocks weight 30% -> risk share 54.9%, long bonds weight 40% -> risk share 20.0%

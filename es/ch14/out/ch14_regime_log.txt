@@ -1,0 +1,30 @@
+rec.  mes  enc  cam  opera f-trm  solo-c  rot(f-trm) rot(cam)  rot/a  arch
+A     238  170   30   101    79    21       0.62      0.44   1.11   1.11
+B     238  170   30   101    79    21       0.27      0.34   0.66   0.66
+C     238  170   30   101    79    21       0.16      0.03   0.24   0.24
+D-1   238  170   30   101    79    21       0.26      0.34   0.64   0.64
+D-2   238  170   30   101    79    21       0.48      0.86   1.39   1.39
+
+La compra inicial del primer mes (2007-01), rotación 1.00, está en rot/a (0.05 al año en 238 meses).
+
+== Meses de cambio de régimen de D-2 (en vivo, 2020-01 a 2026-10)
+2020-02-28 decidido -> apagado: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  rot 0.83
+2020-07-31 decidido -> encendido: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  rot 0.80
+2022-02-28 decidido -> apagado: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  rot 0.82
+2022-03-31 decidido -> encendido: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  rot 0.80
+2022-04-29 decidido -> apagado: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  rot 0.80
+2023-04-28 decidido -> encendido: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  rot 0.80
+2023-10-31 decidido -> apagado: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  rot 0.81
+2023-11-30 decidido -> encendido: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  rot 0.81
+2025-03-31 decidido -> apagado: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  rot 0.84
+2025-07-31 decidido -> encendido: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  rot 0.80
+2026-03-31 decidido -> apagado: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  rot 0.84
+2026-04-30 decidido -> encendido: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  rot 0.81
+
+== Últimas seis filas del registro mensual de D-2
+decidido 2026-04-30, hasta 2026-05-29  encendido=sí  acciones 0.700  rot 0.81
+decidido 2026-05-29, hasta 2026-06-30  encendido=sí  acciones 0.700  rot 0.00
+decidido 2026-06-30, hasta 2026-07-31  encendido=sí  acciones 0.700  rot 0.05
+decidido 2026-07-31, hasta 2026-08-31  encendido=sí  acciones 0.700  rot 0.00
+decidido 2026-08-31, hasta 2026-09-30  encendido=sí  acciones 0.700  rot 0.00
+decidido 2026-09-30, hasta 2026-10-30  encendido=sí  acciones 0.700  rot 0.04

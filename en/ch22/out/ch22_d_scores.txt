@@ -1,0 +1,31 @@
+1) Annual return % by period (after trading costs / also after total fund expenses)
+  D-2 plan             9.36/ 9.22  10.01/ 9.85  12.43/12.40
+  D-2 + trend overlay  8.85/ 8.71   9.74/ 9.59  11.23/11.20
+  D-2 + DD ladder      9.16/ 9.02   9.66/ 9.50  11.42/11.39
+  D-1                  8.98/ 8.92   9.41/ 9.35  11.34/11.31
+  Static 70% stock     8.77/ 8.72   8.88/ 8.84  13.68/13.67
+
+2) D-2 and D-1: risk figures (trading-cost file)
+  D-2 plan design 2007-14     vol  15.7%  daily MDD  -11.0%  month-end MDD   -6.7%  longest under water  318d  CER  8.55
+  D-2 plan holdout 2015-19    vol   9.8%  daily MDD  -11.6%  month-end MDD   -8.2%  longest under water  134d  CER  9.15
+  D-2 plan live 2020-Oct 2026 vol  10.2%  daily MDD  -16.9%  month-end MDD  -15.6%  longest under water  372d  CER 10.78
+  D-1      design 2007-14     vol  14.7%  daily MDD  -10.3%  month-end MDD   -5.8%  longest under water  318d  CER  8.22
+  D-1      holdout 2015-19    vol   9.2%  daily MDD  -10.5%  month-end MDD   -6.8%  longest under water  130d  CER  8.71
+  D-1      live 2020-Oct 2026 vol   9.3%  daily MDD  -16.1%  month-end MDD  -10.0%  longest under water  370d  CER 10.12
+
+3) Excess over the static mix with the same stock weight (points, expense file)
+  D-2 plan static return 8.44/8.42/12.40  excess +0.79/+1.44/+0.00
+  D-1      static return 8.17/7.75/11.13  excess +0.75/+1.60/+0.19
+
+4) Annual turnover and average stock weight
+  D-2 plan         turnover 1.39  avg stock weight: design 62% live 63%
+  D-1              turnover 0.64  avg stock weight: design 55% live 56%
+  Static 70% stock turnover 0.22  avg stock weight: design 70% live 70%
+
+5) Return taken by total fund expenses (points, expense file - trading-cost file)
+  D-2 plan design -0.14  holdout -0.16  live -0.03
+  D-1      design -0.06  holdout -0.06  live -0.03
+
+6) Crises where the static mix fell below -15% (its drawdown in brackets); average cut by the plan
+  D-2 plan 2008-05-15~2008-11-20(-20%);2020-02-19~2020-03-23(-20%)  on average 32% shallower
+  D-1      2008-05-15~2008-11-20(-17%);2020-02-19~2020-03-23(-18%)  on average 26% shallower

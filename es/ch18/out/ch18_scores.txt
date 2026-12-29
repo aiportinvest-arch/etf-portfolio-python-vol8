@@ -1,0 +1,80 @@
+[Diseño 2007-14]
+  mezcla                   anual    vol    CER  MDDdía vs. fija rotación  bajo máx
+  Receta A                 10.62  15.83   9.44  -15.79   +1.75     87%    336
+  Variante A               10.26  15.98   9.07  -16.74   +1.39     87%    379
+  Variante A (sustituto)   10.22  16.03   9.05  -16.03   +1.36     87%    381
+  Var. A sin sat           10.29  17.63   8.97  -21.15   +1.36     28%    403
+  Var. A sin sat (sustituto) 10.25  17.70   8.95  -20.28   +1.31     28%    403
+  Receta B                  9.81  15.98   8.81  -14.34   +1.04     50%    376
+  Variante B                9.37  16.16   8.38  -16.66   +0.61     50%    400
+  Variante B (sustituto)    9.32  16.23   8.34  -15.89   +0.56     50%    400
+  Receta D-2                9.36  15.67   8.55  -11.00   +0.87     85%    318
+  Variante D                8.68  14.60   7.94  -11.03   +0.45     48%    337
+  Variante D (sustituto)    8.64  14.66   7.91  -10.72   +0.41     48%    357
+  Receta C                  8.85  10.27   8.27  -10.09   +1.20     31%    306
+  Clásica 5                 8.85   7.45   8.35  -10.29   +1.63     31%    293
+  Clásica 5 (sustituto)     8.68   7.65   8.19   -8.87   +1.45     31%    277
+  Clásica 7                 8.37   8.64   7.88  -10.08   +1.15     31%    285
+  Clásica 7 (sustituto)     8.20   8.92   7.71   -9.46   +0.98     31%    306
+[Reserva 2015-19]
+  mezcla                   anual    vol    CER  MDDdía vs. fija rotación  bajo máx
+  Receta A                 12.33  11.24  11.10  -14.42   +2.96    139%    135
+  Variante A               12.01  11.45  10.76  -15.26   +2.64    139%    202
+  Variante A (sustituto)   12.02  11.45  10.77  -15.13   +2.65    139%    202
+  Var. A sin sat           10.74  10.87   9.68  -13.84   +1.45     14%    153
+  Var. A sin sat (sustituto) 10.75  10.85   9.70  -13.67   +1.47     14%    134
+  Receta B                 10.59   9.99   9.67  -12.32   +1.55     84%    130
+  Variante B               10.20  10.25   9.26  -13.38   +1.16     85%    134
+  Variante B (sustituto)   10.22  10.24   9.28  -13.22   +1.17     84%    134
+  Receta D-2               10.01   9.84   9.15  -11.58   +1.54    201%    134
+  Variante D                9.13   9.33   8.43  -11.21   +1.32     83%    133
+  Variante D (sustituto)    9.13   9.33   8.43  -11.10   +1.32     83%    133
+  Receta C                  7.20   5.70   6.86   -5.43   +0.80     15%    114
+  Clásica 5                 5.95   4.79   5.72   -4.67   +0.39     17%    211
+  Clásica 5 (sustituto)     5.97   4.82   5.74   -4.24   +0.41     16%    191
+  Clásica 7                 5.74   5.22   5.51   -5.18   +0.18     16%    211
+  Clásica 7 (sustituto)     5.76   5.27   5.53   -4.85   +0.20     16%    125
+[En vivo 2020-oct 26]
+  mezcla                   anual    vol    CER  MDDdía vs. fija rotación  bajo máx
+  Receta A                 16.22  13.35  13.19  -20.68   +1.81    118%    373
+  Variante A               16.10  13.27  13.11  -20.96   +1.69    119%    372
+  Variante A (sustituto)   16.15  13.34  13.14  -20.55   +1.74    118%    372
+  Var. A sin sat           16.51  13.13  13.72  -23.19   +1.92     21%    367
+  Var. A sin sat (sustituto) 16.57  13.16  13.77  -22.68   +1.98     21%    363
+  Receta B                 14.34  11.02  12.34  -20.36   +0.48     71%    372
+  Variante B               14.20  10.95  12.22  -21.30   +0.33     72%    372
+  Variante B (sustituto)   14.26  11.05  12.27  -20.79   +0.40     71%    372
+  Receta D-2               12.43  10.24  10.78  -16.89   +0.02    155%    372
+  Variante D               11.12   9.23   9.93  -16.67   -0.02     69%    371
+  Variante D (sustituto)   11.16   9.30   9.97  -16.31   +0.02     69%    370
+  Receta C                  9.51   7.86   8.47  -14.12   +1.30     24%    493
+  Clásica 5                 7.68   7.28   6.88  -14.08   +1.31     25%    547
+  Clásica 5 (sustituto)     7.84   7.02   7.05  -12.44   +1.46     25%    546
+  Clásica 7                 8.66   7.02   7.87  -12.45   +2.29     25%    491
+  Clásica 7 (sustituto)     8.80   6.83   8.01  -11.44   +2.43     24%    492
+
+Receta frente a variante de siete casillas: brecha de CER (receta - variante, puntos)
+  Receta A  0.37   0.34   0.08
+  Receta B  0.43   0.41   0.12
+  Receta D-2 0.60   0.73   0.84
+  celdas donde la variante tiene menor CER: 9 / 9
+Peso medio en acciones (diseño, reserva, en vivo): {'Receta A': [73, 76, 74], 'Variante A': [73, 76, 74], 'Receta B': [70, 72, 71], 'Variante B': [70, 72, 71]}
+
+Recetas repetidas (v5) frente a la segunda prueba (v2): mayor brecha anual
+  Receta A  0.00e+00
+  Receta B  0.00e+00
+  Receta C  0.00e+00
+  Receta D-2 0.00e+00
+
+Exceso sobre la mezcla fija con igual peso en acciones (v2, puntos)
+  A    +1.75   +2.96   +1.81
+  B    +1.04   +1.55   +0.48
+  C    +1.20   +0.80   +1.30
+  D-2  +0.87   +1.54   +0.02
+  D-1  +0.75   +1.60   +0.20
+  positivas a un decimal: 14 celdas, 0.0: 1 celdas (de 15)
+
+Episodio de caída máxima en vivo y aporte por casilla (puntos): clásicas y receta C
+  Clásica 5  2021-12-28->2022-10-21 acc -3.9 largos -11.8 medios -0.8 oro +0.5 mat +1.1 | NAV -14.1
+  Clásica 7  2020-02-21->2020-03-19 acc -8.8 largos -0.3 medios -0.1 infl -0.3 oro -0.6 mat -3.1 efec +0.0 | NAV -12.5
+  Receta C   2020-02-21->2020-03-23 acc -13.1 largos +0.7 medios -0.0 oro -0.2 efec +0.0 REIT -2.3 | NAV -14.1

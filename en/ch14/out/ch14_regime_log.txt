@@ -1,0 +1,30 @@
+plan mths   on   sw traded q-end sw-only turn(q-end) turn(sw) turn/y  file
+A     238  170   30   101    79    21       0.62      0.44   1.11   1.11
+B     238  170   30   101    79    21       0.27      0.34   0.66   0.66
+C     238  170   30   101    79    21       0.16      0.03   0.24   0.24
+D-1   238  170   30   101    79    21       0.26      0.34   0.64   0.64
+D-2   238  170   30   101    79    21       0.48      0.86   1.39   1.39
+
+The initial purchase of the first month (2007-01), turnover 1.00, is in turn/y (0.05 a year over 238 months).
+
+== Regime switch months of D-2 (live span 2020-01 to 2026-10)
+2020-02-28 decided -> off: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  turn 0.83
+2020-07-31 decided -> on: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  turn 0.80
+2022-02-28 decided -> off: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  turn 0.82
+2022-03-31 decided -> on: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  turn 0.80
+2022-04-29 decided -> off: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  turn 0.80
+2023-04-28 decided -> on: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  turn 0.80
+2023-10-31 decided -> off: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  turn 0.81
+2023-11-30 decided -> on: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  turn 0.81
+2025-03-31 decided -> off: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  turn 0.84
+2025-07-31 decided -> on: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  turn 0.80
+2026-03-31 decided -> off: NQ 0.00  MIX 0.00  KTB10 0.25  CASH 0.20  turn 0.84
+2026-04-30 decided -> on: NQ 0.15  MIX 0.25  KTB10 0.00  CASH 0.05  turn 0.81
+
+== Last six rows of the D-2 monthly log
+decided 2026-04-30, held to 2026-05-29  on=True  stocks 0.700  turn 0.81
+decided 2026-05-29, held to 2026-06-30  on=True  stocks 0.700  turn 0.00
+decided 2026-06-30, held to 2026-07-31  on=True  stocks 0.700  turn 0.05
+decided 2026-07-31, held to 2026-08-31  on=True  stocks 0.700  turn 0.00
+decided 2026-08-31, held to 2026-09-30  on=True  stocks 0.700  turn 0.00
+decided 2026-09-30, held to 2026-10-30  on=True  stocks 0.700  turn 0.04

@@ -1,0 +1,14 @@
+Input period: 2006-01 to 2026-10 (250 months)
+
+== 1. Which mix equals input columns G_CREV and K_CREV (largest difference)
+all nine slots (cash 15 in) G_CREV 1.3e-02   K_CREV 7.5e-02
+seven non-bucket, rescaled to 1 G_CREV 0.0e+00   K_CREV 8.9e-02
+bucket only (CASH 10 + KTB3 5) G_CREV 8.9e-02   K_CREV 0.0e+00
+Stock share of the seven non-bucket slots: 47.1%
+
+== 2. Three mixes on monthly returns 2007-01 to 2026-10 (monthly reset, no trading cost, KRW, pre-tax)
+G_CREV (used by fixed/guardrail)  ann 9.74%  vol 7.70%  month-end maxDD -12.3%
+all-weather, all nine slots       ann 8.69%  vol 6.57%  month-end maxDD -10.4%
+G_C50 (static 50% stocks)         ann 8.54%  vol 7.23%  month-end maxDD -11.3%
+
+Only the bucket rule (BKG) starts with 15 held apart (run_withdraw_v2.py line 12, wcore.py line 7).

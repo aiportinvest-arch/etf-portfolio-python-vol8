@@ -1,0 +1,22 @@
+Names counted as safe assets: CD91, KOFR, KTB10, KTB3, KTB30, MIX5050, STBOND, UST10, UST30H
+
+== 1. Badge and real exposure (stock share of the mixed ETF 40%)
+plan     badge  verdict       real exp.
+A          88%  over by 18%p     88.0%
+B          85%  over by 15%p     85.0%
+C          55%  within cap       55.0%
+D-2        70%  within cap       80.0%
+D-1        70%  within cap       70.0%
+D-2 off    55%  within cap       55.0%
+
+== 2. D-2 real exposure under different stock-share assumptions
+stock share 30%: 77.50%
+stock share 40%: 80.00%
+stock share 41%: 80.25%
+stock share 50%: 82.50%
+
+== 3. Changing the mixed-ETF weight in D-2 (the difference comes out of TIGERUS500)
+MIX5050  0%: badge 95% (over by 25%p), real exposure 95.0%
+MIX5050 10%: badge 85% (over by 15%p), real exposure 89.0%
+MIX5050 25%: badge 70% (within cap), real exposure 80.0%
+MIX5050 40%: badge 55% (within cap), real exposure 71.0%

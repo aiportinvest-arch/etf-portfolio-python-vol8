@@ -1,0 +1,14 @@
+Periodo de entrada: 2006-01 a 2026-10 (250 meses)
+
+== 1. Qué mezcla iguala las columnas G_CREV y K_CREV de la entrada (mayor diferencia)
+nueve casillas (15 adentro)  G_CREV 1.3e-02   K_CREV 7.5e-02
+siete sin reserva, a 1       G_CREV 0.0e+00   K_CREV 8.9e-02
+solo reserva (CASH10+KTB3 5) G_CREV 8.9e-02   K_CREV 0.0e+00
+Parte en acciones de las siete casillas sin reserva: 47.1%
+
+== 2. Tres mezclas con rendimientos mensuales 2007-01 a 2026-10 (reajuste mensual, sin costo de operación, KRW, antes de impuestos)
+G_CREV (usada en fijo/salvag.)    anual 9.74%  vol 7.70%  caída máx. fin de mes -12.3%
+todo clima, nueve casillas        anual 8.69%  vol 6.57%  caída máx. fin de mes -10.4%
+G_C50 (estático 50% acciones)     anual 8.54%  vol 7.23%  caída máx. fin de mes -11.3%
+
+Solo la regla de reserva (BKG) empieza con 15 apartados (run_withdraw_v2.py línea 12, wcore.py línea 7).

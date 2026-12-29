@@ -1,0 +1,31 @@
+1) Rendimiento anual % por periodo (tras costos de operación / también tras costos totales)
+  Receta D-2           9.36/ 9.22  10.01/ 9.85  12.43/12.40
+  D-2 + tendencia      8.85/ 8.71   9.74/ 9.59  11.23/11.20
+  D-2 + escalera       9.16/ 9.02   9.66/ 9.50  11.42/11.39
+  D-1                  8.98/ 8.92   9.41/ 9.35  11.34/11.31
+  Fija 70% acciones    8.77/ 8.72   8.88/ 8.84  13.68/13.67
+
+2) D-2 y D-1: cifras de riesgo (archivo con costos de operación)
+  Receta D-2 diseño 2007-14        vol  15.7%  MDD diaria  -11.0%  MDD mes   -6.7%  bajo máximo  318d  CER  8.55
+  Receta D-2 reserva 2015-19       vol   9.8%  MDD diaria  -11.6%  MDD mes   -8.2%  bajo máximo  134d  CER  9.15
+  Receta D-2 en vivo 2020-oct 2026 vol  10.2%  MDD diaria  -16.9%  MDD mes  -15.6%  bajo máximo  372d  CER 10.78
+  D-1        diseño 2007-14        vol  14.7%  MDD diaria  -10.3%  MDD mes   -5.8%  bajo máximo  318d  CER  8.22
+  D-1        reserva 2015-19       vol   9.2%  MDD diaria  -10.5%  MDD mes   -6.8%  bajo máximo  130d  CER  8.71
+  D-1        en vivo 2020-oct 2026 vol   9.3%  MDD diaria  -16.1%  MDD mes  -10.0%  bajo máximo  370d  CER 10.12
+
+3) Exceso sobre la mezcla fija con igual peso en acciones (puntos, archivo con costos totales)
+  Receta D-2 rend. fija 8.44/8.42/12.40  exceso +0.79/+1.44/+0.00
+  D-1        rend. fija 8.17/7.75/11.13  exceso +0.75/+1.60/+0.19
+
+4) Rotación anual y peso medio en acciones
+  Receta D-2        rotación 1.39  peso medio en acciones: diseño 62% en vivo 63%
+  D-1               rotación 0.64  peso medio en acciones: diseño 55% en vivo 56%
+  Fija 70% acciones rotación 0.22  peso medio en acciones: diseño 70% en vivo 70%
+
+5) Rendimiento que quitan los costos totales (puntos, archivo con costos totales - solo operación)
+  Receta D-2 diseño -0.14  reserva -0.16  en vivo -0.03
+  D-1        diseño -0.06  reserva -0.06  en vivo -0.03
+
+6) Crisis en que la fija cayó más de -15% (su caída entre paréntesis); recorte medio de la receta
+  Receta D-2 2008-05-15~2008-11-20(-20%);2020-02-19~2020-03-23(-20%)  en promedio 32% menos profunda
+  D-1        2008-05-15~2008-11-20(-17%);2020-02-19~2020-03-23(-18%)  en promedio 26% menos profunda

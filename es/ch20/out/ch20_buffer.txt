@@ -1,0 +1,12 @@
+2020: reparto al cierre de 2019, sin tocarlo después
+  receta B 100% + tasa corta   0%: caída máxima -20.36% (2020-02-19 → 2020-03-23)
+  receta B  90% + tasa corta  10%: caída máxima -18.43% (2020-02-19 → 2020-03-23)
+  receta B  80% + tasa corta  20%: caída máxima -16.48% (2020-02-19 → 2020-03-23)
+  receta B  70% + tasa corta  30%: caída máxima -14.50% (2020-02-19 → 2020-03-23)
+Multiplicación simple 0.8 × -20.4% = -16.29%
+Rendimiento acumulado de la tasa corta en 2020: 0.82%
+Frente al presupuesto de −18% de la receta B, la mezcla de 80% queda dentro
+
+Enero a octubre de 2026: reparto al cierre de 2025, sin tocarlo después
+  receta B 100% + tasa corta   0%: caída máxima -13.75% (2026-06-22 → 2026-10-26)
+  receta B  80% + tasa corta  20%: caída máxima -11.20% (2026-06-22 → 2026-10-26)

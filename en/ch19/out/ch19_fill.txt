@@ -1,0 +1,14 @@
+Start KRW 10M, KRW 0.5M a month, 36 months, never sell
+  Stock core  target  60%  after 36m  59.7%  KRW  17.04M
+  KTB 10y     target  12%  after 36m  12.3%  KRW   3.51M
+  Gold        target   8%  after 36m   8.0%  KRW   2.28M
+  Satellite   target  20%  after 36m  20.0%  KRW   5.70M
+  largest slot drift over 36 months 1.0 pp, months outside the 5 pp band: 0
+
+Start KRW 100M, KRW 0.5M a month, 36 months, never sell
+  Stock core  target  60%  after 36m  59.1%  KRW  69.43M
+  KTB 10y     target  12%  after 36m  12.7%  KRW  14.92M
+  Gold        target   8%  after 36m   7.9%  KRW   9.30M
+  Satellite   target  20%  after 36m  20.3%  KRW  23.83M
+  largest slot drift over 36 months 2.7 pp, months outside the 5 pp band: 0
+

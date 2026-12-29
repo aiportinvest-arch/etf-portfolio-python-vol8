@@ -1,0 +1,23 @@
+== 1. Preajuste A por función (KRW 10 millones)
+TIGERUS500   35%  KRW  3,500,000  acciones núcleo 35
+KODEXNQ100   15%  KRW  1,500,000  acciones núcleo 15
+K200TR       20%  KRW  2,000,000  acciones núcleo 10 + satélite de régimen 10
+KTB10        12%  KRW  1,200,000  defensa de tasas 12
+GOLDKRX       8%  KRW    800,000  defensa inflación/divisa 8
+TIGERSEMI    10%  KRW  1,000,000  satélite de régimen 10
+Totales por función: acciones núcleo 60, satélite de régimen 20, defensa de tasas 12, defensa inflación/divisa 8
+núcleo 80% + satélite 20% = 100%
+
+== 2. Tres etiquetas
+satélite encendido (preajuste): activos de riesgo 88% - 18% sobre el límite de 70%
+satélite apagado (20 -> CD91) : activos de riesgo 68% / límite 70% - dentro del límite
+  mezcla del mes apagado: TIGERUS500 35, KODEXNQ100 15, K200TR 10, KTB10 12, GOLDKRX 8, CD91 20
+si el oro cuenta como seguro  : activos de riesgo 80% - 10% sobre el límite de 70%
+
+== 3. Pesos que no suman 100 (se juzgan como proporciones)
+todos los pesos a la mitad (total 50): activos de riesgo 88% - 18% sobre el límite de 70%
+una mezcla justo en 70%: activos de riesgo 70% / límite 70% - dentro del límite
+
+== 4. Pérdida que un corte forzoso traslada al total de activos
+-8% en un mes        -> total de activos -1.6%p  (sobre KRW 10 millones: KRW -160,000)
+-20% desde el pico   -> total de activos -4.0%p  (sobre KRW 10 millones: KRW -400,000)

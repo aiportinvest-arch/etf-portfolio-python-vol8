@@ -1,0 +1,17 @@
+Crisis | USD drawdown | KRW drawdown | cushion | book (USD/KRW) | match
+2008 financial crisis | -55.2% | -27.9% | 27.2pp | -55.2/-27.9 | same
+2020 COVID crash | -33.7% | -30.2% | 3.6pp | -33.7/-30.2 | same
+2022 rate hikes | -24.5% | -17.6% | 6.9pp | -24.5/-17.6 | same
+
+Peak and trough dates and the USD/KRW move between them (USD drawdown span)
+2008 financial crisis: USD peak 2007-10-09 -> trough 2009-03-09, USD/KRW 917 -> 1,548 (+68.8%)
+    KRW peak 2008-05-15 -> trough 2009-03-09
+2020 COVID crash: USD peak 2020-02-19 -> trough 2020-03-23, USD/KRW 1,190 -> 1,254 (+5.4%)
+    KRW peak 2020-02-19 -> trough 2020-03-23
+2022 rate hikes: USD peak 2022-01-03 -> trough 2022-10-12, USD/KRW 1,188 -> 1,431 (+20.5%)
+    KRW peak 2022-01-04 -> trough 2022-06-16
+
+Won weakness needed if peak and trough fell on the same days = (1+KRW dd)/(1+USD dd)-1
+2008 financial crisis: +60.8%
+2020 COVID crash: +5.4%
+2022 rate hikes: +9.1%

@@ -1,0 +1,16 @@
+Trayectoria sintética: media geométrica 5.62% anual, primeros 3 años -22.3%
+
+[Mal orden (caídas primero)]
+  Real fijo  : ruina en el año 21, mínimo   0.0
+    gasto real 5.00 a 5.00, total 30 años  105.0, recortes 0, subidas 0
+  Salvaguarda: final real   44.1, mínimo  44.1
+    gasto real 2.66 a 5.00, total 30 años   94.6, recortes 6, subidas 0
+
+[Mismos rendimientos al revés (caídas al final)]
+  Real fijo  : final real   30.5, mínimo  30.5
+    gasto real 5.00 a 5.00, total 30 años  150.0, recortes 0, subidas 0
+  Salvaguarda: final real   44.9, mínimo  44.9
+    gasto real 3.65 a 5.00, total 30 años  136.4, recortes 3, subidas 0
+
+Mal orden con salvaguarda, gasto real por año (primeros 12):
+  5.00 4.50 4.05 3.65 3.65 3.28 3.28 3.28 3.28 3.28 3.28 3.28

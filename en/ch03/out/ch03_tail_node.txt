@@ -1,0 +1,16 @@
+KODEX200: sample of 252 values (2025-10-30 ~ 2026-11-10), 231 overlapping 21-day windows
+item        Python     engine2.js(node)
+  var        -23.14%    -23.14%
+  cvar       -27.78%    -27.78%
+  normalVar  -22.93%    -22.93%
+  worst      -36.76%    -36.76%
+  exceedances  12 / 231   12 / 231
+  ratio of actual VaR to normal-curve VaR 1.01
+
+Volatility cone, 21-day row: 5% 14%, 50% 27%, 95% 85%, now 64%, share of history below now 82%
+
+One-day measures (risk.json, whole listed history): VaR95 -2.51%, CVaR95 -4.75%, VaR99 -6.25%, worst day -12.46% (2026-03-04), worst week -16.88%
+   1-day VaR95   -6.4%  CVaR95   -8.6%  normal curve   -6.3%  worst  -12.5%
+   5-day VaR95  -13.1%  CVaR95  -16.2%  normal curve  -11.6%  worst  -22.6%
+  21-day VaR95  -23.1%  CVaR95  -27.8%  normal curve  -22.9%  worst  -36.8%
+  63-day VaR95  -24.7%  CVaR95  -25.9%  normal curve  -30.1%  worst  -27.8%

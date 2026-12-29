@@ -1,0 +1,21 @@
+== 1. Siete valores p sintéticos (uno vacío)
+ p crudo    node  python  ¿bajo 5%?
+   0.004   0.024   0.024  sí
+   0.011   0.055   0.055  no
+   0.020   0.080   0.080  no
+   0.030   0.090   0.090  no
+   0.045   0.090   0.090  no
+   0.200   0.200   0.200  no
+   vacío    null    None
+node y python coinciden: True
+
+== 2. Familia de la pantalla de investigación: días + meses (data/etf/seasonality.json)
+Método que el proceso escribe en el archivo público: no multiple-testing correction applied — read p-values with caution
+KODEX200: 5 pruebas con valor, menor p 0.277, menor p corregido 1.000, bajo 5%: 0
+TIGERUS500: 5 pruebas con valor, menor p 0.027, menor p corregido 0.135, bajo 5%: 0
+
+== 3. N pruebas sin efecto real, juzgadas al 5%
+N =   5: 'aciertos' por azar en promedio  0.25, probabilidad de al menos uno 0.2262, umbral de Bonferroni 0.010000
+N =  12: 'aciertos' por azar en promedio  0.60, probabilidad de al menos uno 0.4596, umbral de Bonferroni 0.004167
+N = 239: 'aciertos' por azar en promedio 11.95, probabilidad de al menos uno 1.0000, umbral de Bonferroni 0.000209
+Con N = 239, P(aciertos por azar <= k) supera 95% por primera vez en k = 18

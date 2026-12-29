@@ -1,0 +1,13 @@
+Datos 2024-10-17 a 2026-11-11 (504 días hábiles); compra cada tdn(30) = 21 días
+
+[TIGERUS500] 24 meses de inicio. Por defecto 2025-11-03: de golpe 12,371, escal. 11,669, compras 12/12
+  Todos los inicios: escalonada arriba en 5/24 (21%); las 12 compras en 14
+  Peor inicio de golpe 2026-07-01: de golpe 10,402, escal. 11,736 (compras 5)
+  Mejor inicio de golpe 2024-11-01: de golpe 15,303, escal. 14,323 (compras 12)
+  Por mes de inicio, primeros 6 (de golpe/escal.): 2024-10-17 15,046/14,222; 2024-11-01 15,303/14,323; 2024-12-02 14,290/14,069; 2025-01-02 13,894/13,825; 2025-02-03 13,897/13,602; 2025-03-04 14,073/13,404
+
+[KODEX200] 24 meses de inicio. Por defecto 2025-11-03: de golpe 16,928, escal. 11,908, compras 12/12
+  Todos los inicios: escalonada arriba en 5/24 (21%); las 12 compras en 14
+  Peor inicio de golpe 2026-06-01: de golpe 7,175, escal. 10,484 (compras 6)
+  Mejor inicio de golpe 2025-01-02: de golpe 31,712, escal. 25,248 (compras 12)
+  Por mes de inicio, primeros 6 (de golpe/escal.): 2024-10-17 28,964/27,474; 2024-11-01 29,974/27,392; 2024-12-02 31,024/26,358; 2025-01-02 31,712/25,248; 2025-02-03 31,186/23,967; 2025-03-04 30,108/22,550

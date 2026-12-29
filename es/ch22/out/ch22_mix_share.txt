@@ -1,0 +1,11 @@
+Datos: 2020-02 a 2026-10, 81 meses (datos al 2026-10)
+Periodo completo: acciones (K200TR) 0.395, Tesoro EE. UU. (UST10) 0.612, constante -0.059%/mes, R^2 0.983
+Primera mitad 2020-02 a 2023-05: acciones 0.393, Tesoro 0.623, R^2 0.972
+Segunda mitad 2023-06 a 2026-10: acciones 0.396, Tesoro 0.602, R^2 0.986
+Parte accionaria a 36 meses: mín 0.383, máx 0.408, última ventana (2026-10) 0.399
+Volatilidad anualizada de rendimientos mensuales: MIX5050 13.9%, K200TR 33.5%, UST10 8.9%
+
+Exposición efectiva de D-2 (70% de riesgo en libros + 25% mixto x parte accionaria):
+  Por nombre, 50%        ->  82.5%
+  Libro principal, ~40%  ->  80.0%
+  Este ajuste, 0.39      ->  79.9%

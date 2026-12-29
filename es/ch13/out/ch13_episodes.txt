@@ -1,0 +1,20 @@
+== 1. Episodios en vivo más allá del presupuesto de -15%
+D-2        pico 2020-02-19 -> fondo 2020-03-23  diaria -16.9%  fin de mes -8.8%  recuperado 2020-08-04
+D-2        pico 2026-06-22 -> fondo 2026-10-26  diaria -16.7%  fin de mes -15.6%  sin recuperar a 2026-10
+D-1        pico 2020-02-21 -> fondo 2020-03-23  diaria -16.1%  fin de mes -8.2%  recuperado 2020-07-29
+estát. 70% pico 2020-02-19 -> fondo 2020-03-23  diaria -22.3%  fin de mes -11.9%  recuperado 2020-07-29
+estát. 70% pico 2026-06-22 -> fondo 2026-10-26  diaria -15.4%  fin de mes -12.6%  sin recuperar a 2026-10
+
+== 2. Del fondo del 2020-03-23 de vuelta al pico anterior
+D-2        fondo 2020-03-23  recuperado 2020-08-04  93 días hábiles
+D-1        fondo 2020-03-23  recuperado 2020-07-29  89 días hábiles
+estát. 70% fondo 2020-03-23  recuperado 2020-07-29  89 días hábiles
+
+== 3. Tramo más largo bajo un pico (en vivo, días hábiles)
+D-2       372
+D-1       370
+estát. 70% 393
+
+== 4. Caídas más hondas de D-1 después de 2020-03
+D-1 pico 2022-01-04 -> fondo 2022-06-17  -11.7%
+D-1 pico 2025-02-14 -> fondo 2025-04-07  -10.6%

@@ -1,0 +1,17 @@
+== Screen default: 2021-05~2026-10 (66 months), 10bp per side, band ±10%p
+Rule | end per 1 | annual return | volatility | max drawdown (month-end) | turnover/yr | trades
+none | 2.22x | +15.6% | 22% | -25% | 0% | 0
+monthly | 2.35x | +16.8% | 23% | -24% | 19% | 66
+quarterly | 2.32x | +16.5% | 23% | -25% | 11% | 22
+annual | 2.43x | +17.5% | 24% | -25% | 7% | 5
+band | 2.49x | +18.0% | 23% | -25% | 9% | 4
+
+== Preset C: 2023-07~2026-10 (40 months), 10bp per side, band ±5%p
+Rule | end per 1 | annual return | volatility | max drawdown (month-end) | turnover/yr | trades
+none | 1.47x | +12.2% | 11% | -14% | 0% | 0
+monthly | 1.41x | +10.8% | 8% | -8% | 18% | 40
+quarterly | 1.42x | +11.2% | 8% | -8% | 12% | 13
+annual | 1.50x | +12.9% | 10% | -7% | 7% | 3
+band | 1.44x | +11.6% | 9% | -8% | 8% | 3
+
+node engine.js check: 10 end values, largest gap 1.3e-15

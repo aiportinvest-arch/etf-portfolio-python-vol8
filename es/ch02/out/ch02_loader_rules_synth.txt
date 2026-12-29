@@ -1,0 +1,14 @@
+Proporción de días con OHLC completo 67% -> has_ohlc = False
+Monto negociado rellenado: [100500, 0.0, 80560.0, 90000, 70600, 65800]
+Sumar 40 días completos: proporción 89.7% -> has_ohlc = False
+Sumar 60 días completos: proporción 92.3% -> has_ohlc = True
+
+ETF inventado            mediana KRW 100m  USD (millón) nivel  percentil
+Índice grande (inventado)         15,840         1,218.5    A   100.0
+Índice EE. UU. (inventado)          1,980           152.3    B    75.0
+Sector (inventado)                396            30.5    C    50.0
+Bonos (inventado)                  89             6.9    D    25.0
+Tema pequeño (inventado)              6             0.5    D     0.0
+
+Niveles con umbrales en wones: {'Índice grande (inventado)': 'A', 'Índice EE. UU. (inventado)': 'A', 'Sector (inventado)': 'B', 'Bonos (inventado)': 'C', 'Tema pequeño (inventado)': 'D'}
+Percentil con empates: [0.0, 33.3, 33.3, 100.0]

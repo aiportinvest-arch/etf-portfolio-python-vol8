@@ -1,0 +1,28 @@
+Receta y código  Tope    Caída diaria: diseño reserva vivo  Rend. anual: reserva vivo (con costo de fondos: reserva/vivo)
+A  AREV-O0-SR20   -25%    -15.8%    -14.4%     -20.7%     12.33%      16.22%  (12.29%/16.20%)
+   veredicto: dentro del tope en los tres periodos | c1 = True pass = True
+B  BREV-O0-S0     -18%    -14.3%    -12.3%     -20.4%     10.59%      14.34%  (10.55%/14.32%)
+   veredicto: en vivo excedido en 2.4 pt | c1 = False pass = False
+C  CREV-O0-S0     -12%    -10.1%     -5.4%     -14.1%      7.20%       9.51%  (7.16%/9.50%)
+   veredicto: en vivo excedido en 2.1 pt | c1 = False pass = False
+D  D2-O0-S0       -15%    -11.0%    -11.6%     -16.9%     10.01%      12.43%  (9.85%/12.40%)
+   veredicto: en vivo excedido en 1.9 pt | c1 = False pass = False
+
+Mezclas fijas: caída máxima diaria / caída máxima de fin de mes (brecha)
+  C50   diseño -15.5%/-10.4% (5.1 pt)  reserva -7.4%/-5.4% (1.9 pt)  en vivo -16.5%/-11.4% (5.1 pt)
+  C60   diseño -18.8%/-13.8% (5.0 pt)  reserva -9.2%/-6.9% (2.3 pt)  en vivo -19.4%/-12.5% (6.9 pt)
+  C70   diseño -21.9%/-17.1% (4.9 pt)  reserva -11.0%/-8.4% (2.6 pt)  en vivo -22.3%/-13.7% (8.6 pt)
+  C75   diseño -23.5%/-18.7% (4.8 pt)  reserva -11.9%/-9.1% (2.8 pt)  en vivo -23.7%/-14.3% (9.4 pt)
+  C80   diseño -25.1%/-20.3% (4.8 pt)  reserva -12.8%/-9.8% (3.0 pt)  en vivo -25.1%/-14.9% (10.2 pt)
+  C100  diseño -31.9%/-26.6% (5.2 pt)  reserva -16.3%/-12.7% (3.6 pt)  en vivo -30.6%/-18.4% (12.2 pt)
+
+80% acciones, en vivo: caída máxima diaria -25.1% (pico 2020-02-19 -> piso 2020-03-23, 23 días de negociación), fin de mes -14.9%
+  rendimiento anual del mismo periodo 15.5%
+  valor de fin de mes del mes del piso (2020-03) frente al pico diario -17.0%
+  Receta D, rend. anual de reserva: solo operación 10.0100%, con costo de fondos 9.8545%
+
+Tramos de caída en vivo que rompieron el tope con valores diarios
+  A tope -25%: ninguno
+  B tope -18%: piso 2020-03-23 -20.4%
+  C tope -12%: piso 2020-03-23 -14.1%
+  D tope -15%: piso 2020-03-23 -16.9%; piso 2026-10-26 -16.7%

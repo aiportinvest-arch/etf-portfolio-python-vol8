@@ -1,0 +1,34 @@
+Upside capture (regime-on months, vs static at the full-period average stock weight)
+  AREV-O0-SR20   static 74%  full 1.32(170)  design 1.18(64)  holdout 1.57(48)  live 1.30(58)
+  BREV-O0-S0     static 71%  full 1.20(170)  design 1.10(64)  holdout 1.28(48)  live 1.25(58)
+  CREV-O0-S0     static 40%  full 1.18(170)  design 1.09(64)  holdout 1.02(48)  live 1.41(58)
+  D2-O0-S0       static 63%  full 1.25(170)  design 1.09(64)  holdout 1.42(48)  live 1.30(58)
+  AAW-O0-SR20    static 74%  full 1.31(170)  design 1.14(64)  holdout 1.57(48)  live 1.32(58)
+  AAW-O0-S0      static 75%  full 1.17(170)  design 1.08(64)  holdout 1.29(48)  live 1.18(58)
+  BAW-O0-S0      static 71%  full 1.19(170)  design 1.06(64)  holdout 1.28(48)  live 1.28(58)
+  DAW-O0-S0      static 56%  full 1.22(170)  design 1.06(64)  holdout 1.42(48)  live 1.27(58)
+  AW5-O0-S0      static 30%  full 1.18(170)  design 1.10(64)  holdout 0.96(48)  live 1.51(58)
+  AW7-O0-S0      static 30%  full 1.25(170)  design 1.00(64)  holdout 1.05(48)  live 1.83(58)
+
+Plan B and variant, max-drawdown episode (pp)
+                       stock  long   mid linker gold commod cash
+  design  BREV-O0-S0   -17.9   1.1     —     —   3.4     —   0.5   NAV  -14.3
+  design  BAW-O0-S0    -18.2   0.6   0.4   1.1   1.9  -1.8   0.5   NAV  -16.7
+  holdout BREV-O0-S0   -14.0   0.5     —     —   0.6     —   0.0   NAV  -12.3
+  holdout BAW-O0-S0    -14.0   0.3   0.0  -0.0   0.3  -0.7   0.0   NAV  -13.4
+  live    BREV-O0-S0   -21.8  -0.3     —     —   0.2     —   0.0   NAV  -20.4
+  live    BAW-O0-S0    -21.9  -0.2  -0.0   0.2   0.1  -1.3   0.0   NAV  -21.3
+
+After-tax annual return (%): pretax general us_direct ISA pension13.2 pension16.5 no_credit (money in KRW)
+  2015~2019    BREV-O0-S0    10.75   9.25  10.17  10.13  11.11  11.50  10.26   taxable: end 15.56M, tax 0.98M
+  2015~2019    BAW-O0-S0     10.35   8.90   9.82   9.76  10.73  11.12   9.87   taxable: end 15.31M, tax 0.94M
+  2020~2026.10 BREV-O0-S0    14.31  12.66  13.24  13.43  14.18  14.38  13.75   taxable: end 22.59M, tax 1.94M
+  2020~2026.10 BAW-O0-S0     14.17  12.54  13.12  13.30  14.05  14.25  13.61   taxable: end 22.42M, tax 1.90M
+
+Withdrawal test (5,000 resampled 30-year paths, start 100)
+  A fixed real 4%: ruined within 30 years 0.00%  median real ending assets 1,171
+  A fixed real 5%: ruined within 30 years 0.12%  median real ending assets 989
+  B fixed real 4%: ruined within 30 years 0.00%  median real ending assets 756
+  B fixed real 5%: ruined within 30 years 0.12%  median real ending assets 615
+  D fixed real 4%: ruined within 30 years 0.00%  median real ending assets 543
+  D fixed real 5%: ruined within 30 years 0.24%  median real ending assets 426

@@ -1,0 +1,41 @@
+1) Por regla (96 inicios, real, inicio 100): ruina, mínimo, final mediano, peor final, año más flaco
+  Acciones 50% 3% Salv.+reserva n 96 ruina 0 mín  84.3 final med  190 peor  152 flaco 2.33
+  Acciones 50% 3% Salvaguarda   n 96 ruina 0 mín  83.7 final med  187 peor  155 flaco 2.91
+  Acciones 50% 3% Real fijo     n 96 ruina 0 mín  83.7 final med  195 peor  157 flaco 2.90
+  Acciones 50% 4% Salv.+reserva n 96 ruina 0 mín  83.3 final med  159 peor  132 flaco 2.98
+  Acciones 50% 4% Salvaguarda   n 96 ruina 0 mín  82.5 final med  161 peor  138 flaco 3.87
+  Acciones 50% 4% Real fijo     n 96 ruina 0 mín  82.5 final med  165 peor  139 flaco 3.86
+  Acciones 50% 5% Salv.+reserva n 96 ruina 0 mín  82.0 final med  131 peor  113 flaco 3.56
+  Acciones 50% 5% Salvaguarda   n 96 ruina 0 mín  80.9 final med  137 peor  109 flaco 4.83
+  Acciones 50% 5% Real fijo     n 96 ruina 0 mín  80.9 final med  138 peor  109 flaco 4.83
+  Todo clima   3% Salv.+reserva n 96 ruina 0 mín  90.5 final med  203 peor  160 flaco 2.34
+  Todo clima   3% Salvaguarda   n 96 ruina 0 mín  89.2 final med  215 peor  172 flaco 2.91
+  Todo clima   3% Real fijo     n 96 ruina 0 mín  89.2 final med  230 peor  177 flaco 2.90
+  Todo clima   4% Salv.+reserva n 96 ruina 0 mín  89.2 final med  176 peor  142 flaco 3.08
+  Todo clima   4% Salvaguarda   n 96 ruina 0 mín  87.9 final med  187 peor  155 flaco 3.87
+  Todo clima   4% Real fijo     n 96 ruina 0 mín  87.9 final med  200 peor  158 flaco 3.86
+  Todo clima   5% Salv.+reserva n 96 ruina 0 mín  87.5 final med  151 peor  125 flaco 3.76
+  Todo clima   5% Salvaguarda   n 96 ruina 0 mín  86.2 final med  161 peor  138 flaco 4.84
+  Todo clima   5% Real fijo     n 96 ruina 0 mín  86.2 final med  169 peor  138 flaco 4.83
+
+2) 4% real fijo: dos meses de inicio
+  Acciones 50% inicio 2007-11: 19.0 años, mínimo real  82.5, final real   149
+  Acciones 50% inicio 2009-03: 17.7 años, mínimo real 100.0, final real   209
+  Todo clima   inicio 2007-11: 19.0 años, mínimo real  87.9, final real   209
+  Todo clima   inicio 2009-03: 17.7 años, mínimo real  98.8, final real   252
+
+3) 4% real fijo: mediana por año de inicio (mínimo / final)
+  2007: acciones 50%  83.9 /  154   todo clima  89.9 /  217
+  2008: acciones 50%  89.5 /  173   todo clima  91.2 /  222
+  2009: acciones 50%  99.7 /  194   todo clima  99.2 /  240
+  2010: acciones 50%  97.9 /  178   todo clima 100.0 /  212
+  2011: acciones 50%  95.0 /  168   todo clima  99.6 /  196
+  2012: acciones 50%  98.7 /  165   todo clima  97.3 /  177
+  2013: acciones 50%  98.9 /  155   todo clima  97.9 /  175
+  2014: acciones 50% 100.0 /  152   todo clima 100.0 /  174
+
+4) 4% real fijo: los cinco inicios con menor patrimonio real
+  Acciones 50% 2007-11(82.5), 2007-06(82.5), 2007-10(82.9), 2007-09(83.0), 2007-07(83.5)
+  Todo clima   2007-11(87.9), 2007-06(87.9), 2008-05(88.4), 2008-06(88.5), 2007-10(88.8)
+
+5) Inicios que bajaron de 90 en términos reales: acciones 50% 18, todo clima 8 (de 96)

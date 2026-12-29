@@ -1,0 +1,80 @@
+[Design 2007-14]
+  mix                        ann    vol    CER  dayMDD vs.static turnover underwater
+  A plan                   10.62  15.83   9.44  -15.79   +1.75     87%    336
+  A variant                10.26  15.98   9.07  -16.74   +1.39     87%    379
+  A variant (stand-in)     10.22  16.03   9.05  -16.03   +1.36     87%    381
+  A var, no sat            10.29  17.63   8.97  -21.15   +1.36     28%    403
+  A var, no sat (stand-in) 10.25  17.70   8.95  -20.28   +1.31     28%    403
+  B plan                    9.81  15.98   8.81  -14.34   +1.04     50%    376
+  B variant                 9.37  16.16   8.38  -16.66   +0.61     50%    400
+  B variant (stand-in)      9.32  16.23   8.34  -15.89   +0.56     50%    400
+  D-2 plan                  9.36  15.67   8.55  -11.00   +0.87     85%    318
+  D variant                 8.68  14.60   7.94  -11.03   +0.45     48%    337
+  D variant (stand-in)      8.64  14.66   7.91  -10.72   +0.41     48%    357
+  C plan                    8.85  10.27   8.27  -10.09   +1.20     31%    306
+  Classic 5                 8.85   7.45   8.35  -10.29   +1.63     31%    293
+  Classic 5 (stand-in)      8.68   7.65   8.19   -8.87   +1.45     31%    277
+  Classic 7                 8.37   8.64   7.88  -10.08   +1.15     31%    285
+  Classic 7 (stand-in)      8.20   8.92   7.71   -9.46   +0.98     31%    306
+[Holdout 2015-19]
+  mix                        ann    vol    CER  dayMDD vs.static turnover underwater
+  A plan                   12.33  11.24  11.10  -14.42   +2.96    139%    135
+  A variant                12.01  11.45  10.76  -15.26   +2.64    139%    202
+  A variant (stand-in)     12.02  11.45  10.77  -15.13   +2.65    139%    202
+  A var, no sat            10.74  10.87   9.68  -13.84   +1.45     14%    153
+  A var, no sat (stand-in) 10.75  10.85   9.70  -13.67   +1.47     14%    134
+  B plan                   10.59   9.99   9.67  -12.32   +1.55     84%    130
+  B variant                10.20  10.25   9.26  -13.38   +1.16     85%    134
+  B variant (stand-in)     10.22  10.24   9.28  -13.22   +1.17     84%    134
+  D-2 plan                 10.01   9.84   9.15  -11.58   +1.54    201%    134
+  D variant                 9.13   9.33   8.43  -11.21   +1.32     83%    133
+  D variant (stand-in)      9.13   9.33   8.43  -11.10   +1.32     83%    133
+  C plan                    7.20   5.70   6.86   -5.43   +0.80     15%    114
+  Classic 5                 5.95   4.79   5.72   -4.67   +0.39     17%    211
+  Classic 5 (stand-in)      5.97   4.82   5.74   -4.24   +0.41     16%    191
+  Classic 7                 5.74   5.22   5.51   -5.18   +0.18     16%    211
+  Classic 7 (stand-in)      5.76   5.27   5.53   -4.85   +0.20     16%    125
+[Live 2020-Oct 26]
+  mix                        ann    vol    CER  dayMDD vs.static turnover underwater
+  A plan                   16.22  13.35  13.19  -20.68   +1.81    118%    373
+  A variant                16.10  13.27  13.11  -20.96   +1.69    119%    372
+  A variant (stand-in)     16.15  13.34  13.14  -20.55   +1.74    118%    372
+  A var, no sat            16.51  13.13  13.72  -23.19   +1.92     21%    367
+  A var, no sat (stand-in) 16.57  13.16  13.77  -22.68   +1.98     21%    363
+  B plan                   14.34  11.02  12.34  -20.36   +0.48     71%    372
+  B variant                14.20  10.95  12.22  -21.30   +0.33     72%    372
+  B variant (stand-in)     14.26  11.05  12.27  -20.79   +0.40     71%    372
+  D-2 plan                 12.43  10.24  10.78  -16.89   +0.02    155%    372
+  D variant                11.12   9.23   9.93  -16.67   -0.02     69%    371
+  D variant (stand-in)     11.16   9.30   9.97  -16.31   +0.02     69%    370
+  C plan                    9.51   7.86   8.47  -14.12   +1.30     24%    493
+  Classic 5                 7.68   7.28   6.88  -14.08   +1.31     25%    547
+  Classic 5 (stand-in)      7.84   7.02   7.05  -12.44   +1.46     25%    546
+  Classic 7                 8.66   7.02   7.87  -12.45   +2.29     25%    491
+  Classic 7 (stand-in)      8.80   6.83   8.01  -11.44   +2.43     24%    492
+
+Plan vs. seven-slot variant: CER gap (plan - variant, points)
+  A plan   0.37   0.34   0.08
+  B plan   0.43   0.41   0.12
+  D-2 plan 0.60   0.73   0.84
+  cells where the variant has the lower CER: 9 / 9
+Average stock weight (design, holdout, live): {'A plan': [73, 76, 74], 'A variant': [73, 76, 74], 'B plan': [70, 72, 71], 'B variant': [70, 72, 71]}
+
+Plans re-run (v5) vs. second test (v2): largest annual return gap
+  A plan   0.00e+00
+  B plan   0.00e+00
+  C plan   0.00e+00
+  D-2 plan 0.00e+00
+
+Excess over static mix with the same stock weight (v2, points)
+  A    +1.75   +2.96   +1.81
+  B    +1.04   +1.55   +0.48
+  C    +1.20   +0.80   +1.30
+  D-2  +0.87   +1.54   +0.02
+  D-1  +0.75   +1.60   +0.20
+  positive at one decimal: 14 cells, 0.0: 1 cells (of 15)
+
+Live window max drawdown episode and slot shares (points): classic all-weather and plan C
+  Classic 5  2021-12-28->2022-10-21 stocks -3.9 long -11.8 mid -0.8 gold +0.5 cmdty +1.1 | NAV -14.1
+  Classic 7  2020-02-21->2020-03-19 stocks -8.8 long -0.3 mid -0.1 infl -0.3 gold -0.6 cmdty -3.1 cash +0.0 | NAV -12.5
+  C plan     2020-02-21->2020-03-23 stocks -13.1 long +0.7 mid -0.0 gold -0.2 cash +0.0 REIT -2.3 | NAV -14.1

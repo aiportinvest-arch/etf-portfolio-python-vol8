@@ -1,0 +1,22 @@
+Nombres que cuentan como activos seguros: CD91, KOFR, KTB10, KTB3, KTB30, MIX5050, STBOND, UST10, UST30H
+
+== 1. Etiqueta y exposición real (acciones del ETF mixto: 40%)
+receta     etiq.  resultado      exp. real
+A            88%  excede 18%p        88.0%
+B            85%  excede 15%p        85.0%
+C            55%  dentro             55.0%
+D-2          70%  dentro             80.0%
+D-1          70%  dentro             70.0%
+D-2 apag.    55%  dentro             55.0%
+
+== 2. Exposición real de D-2 con otros supuestos de parte accionaria
+parte accionaria 30%: 77.50%
+parte accionaria 40%: 80.00%
+parte accionaria 41%: 80.25%
+parte accionaria 50%: 82.50%
+
+== 3. Cambiar el peso del ETF mixto en D-2 (la diferencia sale de TIGERUS500)
+MIX5050  0%: etiqueta 95% (excede 25%p), exposición real 95.0%
+MIX5050 10%: etiqueta 85% (excede 15%p), exposición real 89.0%
+MIX5050 25%: etiqueta 70% (dentro), exposición real 80.0%
+MIX5050 40%: etiqueta 55% (dentro), exposición real 71.0%

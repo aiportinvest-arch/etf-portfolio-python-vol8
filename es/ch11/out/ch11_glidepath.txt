@@ -1,0 +1,32 @@
+== 1. Etiqueta y parte en acciones
+satélite encendido: activos de riesgo 85% (15% sobre el límite de 70%), acciones 75%
+satélite apagado: activos de riesgo 70% (dentro del límite), acciones 60%
+
+== 2. Reserva: KRW 20M de KRW 100M en tasas cortas fuera del portafolio
+TIGERUS500   30%  KRW  24,000,000
+MSCIDM       10%  KRW   8,000,000
+K200TR       10%  KRW   8,000,000
+TIGERDIV     10%  KRW   8,000,000
+KODEXNQ100   15%  KRW  12,000,000
+KTB10        15%  KRW  12,000,000
+GOLDKRX      10%  KRW   8,000,000
+acciones dentro del portafolio 75% -> sobre los KRW 100M: 60%
+Una caída como la de marzo de 2020 (se supone que la reserva no se mueve): total -16.3% (solo portafolio -20.4%)
+  reserva KRW  0M -> acciones 75% del total, caída total de marzo 2020 -20.4%
+  reserva KRW 10M -> acciones 68% del total, caída total de marzo 2020 -18.4%
+  reserva KRW 20M -> acciones 60% del total, caída total de marzo 2020 -16.3%
+  reserva KRW 30M -> acciones 52% del total, caída total de marzo 2020 -14.3%
+
+== 3. Trayectoria: 75% -> 65% -> 50% en tres puntos, pasos iguales entre ellos
+faltan 10a  tope  75%  baja       a quitar desde hoy   0pp (KRW          0)
+faltan  9a  tope  73%  baja  2pp  a quitar desde hoy   2pp (KRW  1,600,000)
+faltan  8a  tope  71%  baja  2pp  a quitar desde hoy   4pp (KRW  3,200,000)
+faltan  7a  tope  69%  baja  2pp  a quitar desde hoy   6pp (KRW  4,800,000)
+faltan  6a  tope  67%  baja  2pp  a quitar desde hoy   8pp (KRW  6,400,000)
+faltan  5a  tope  65%  baja  2pp  a quitar desde hoy  10pp (KRW  8,000,000)
+faltan  4a  tope  62%  baja  3pp  a quitar desde hoy  13pp (KRW 10,400,000)
+faltan  3a  tope  59%  baja  3pp  a quitar desde hoy  16pp (KRW 12,800,000)
+faltan  2a  tope  56%  baja  3pp  a quitar desde hoy  19pp (KRW 15,200,000)
+faltan  1a  tope  53%  baja  3pp  a quitar desde hoy  22pp (KRW 17,600,000)
+faltan  0a  tope  50%  baja  3pp  a quitar desde hoy  25pp (KRW 20,000,000)
+En diez años 25pp en total, 2.5pp al año en promedio

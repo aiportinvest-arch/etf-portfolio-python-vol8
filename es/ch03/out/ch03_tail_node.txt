@@ -1,0 +1,16 @@
+KODEX200: muestra de 252 valores (2025-10-30 ~ 2026-11-10), 231 ventanas traslapadas de 21 días
+medida      Python     engine2.js(node)
+  var        -23.14%    -23.14%
+  cvar       -27.78%    -27.78%
+  normalVar  -22.93%    -22.93%
+  worst      -36.76%    -36.76%
+  excesos      12 / 231   12 / 231
+  razón del VaR real al VaR de la curva normal 1.01
+
+Cono de volatilidad, fila de 21 días: 5% 14%, 50% 27%, 95% 85%, hoy 64%, parte del historial por debajo de hoy 82%
+
+Medidas de un día (risk.json, todo el historial cotizado): VaR95 -2.51%, CVaR95 -4.75%, VaR99 -6.25%, peor día -12.46% (2026-03-04), peor semana -16.88%
+  VaR95  1 d   -6.4%  CVaR95   -8.6%  curva normal   -6.3%  peor  -12.5%
+  VaR95  5 d  -13.1%  CVaR95  -16.2%  curva normal  -11.6%  peor  -22.6%
+  VaR95 21 d  -23.1%  CVaR95  -27.8%  curva normal  -22.9%  peor  -36.8%
+  VaR95 63 d  -24.7%  CVaR95  -25.9%  curva normal  -30.1%  peor  -27.8%

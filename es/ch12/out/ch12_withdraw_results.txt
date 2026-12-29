@@ -1,0 +1,45 @@
+== 1. Trayectorias históricas: mes de inicio 2007-01 a 2014-12 (96), inicio 100, real
+mezcla       regla         tasa  ruina mín.(peor) fin med fin mín gasto año mín     años
+Acciones 50% Fijo real       3%   0/96        84     195     157        2.90 11.9~19.8
+Acciones 50% Fijo real       4%   0/96        82     165     139        3.86 11.9~19.8
+Acciones 50% Fijo real       5%   0/96        81     138     109        4.83 11.9~19.8
+Todo clima   Salv.+reserva   4%   0/96        89     176     142        3.08 11.9~19.8
+Todo clima   Salvaguarda     4%   0/96        88     187     155        3.87 11.9~19.8
+Todo clima   Fijo real       3%   0/96        89     230     177        2.90 11.9~19.8
+Todo clima   Fijo real       4%   0/96        88     200     158        3.86 11.9~19.8
+Todo clima   Fijo real       5%   0/96        86     169     138        4.83 11.9~19.8
+
+== 2. El mes de inicio decide el resultado (4% fijo real)
+Acciones 50%  inicio 2007-11: mínimo real 82.5, final real 149
+Acciones 50%  inicio 2009-03: mínimo real 100.0, final real 209
+              menor final desde 2014-12 (139), mayor desde 2009-03 (209)
+Todo clima    inicio 2007-11: mínimo real 87.9, final real 209
+Todo clima    inicio 2009-03: mínimo real 98.8, final real 252
+              menor final desde 2014-12 (158), mayor desde 2009-04 (257)
+
+== 3. Remuestreo de 30 años (5,000 trayectorias, inicio 100, real)
+mezcla       regla         tasa ruina30 mín p5 fin med fin p5 año p5 gasto med
+Todo clima   Fijo real       3%   0.00%     82     506    217   2.89        89
+Todo clima   Salvaguarda     3%   0.00%     82     382    190   2.89       155
+Todo clima   Salv.+reserva   3%   0.00%     83     466    229   1.73        75
+Todo clima   Fijo real       4%   0.04%     76     403    147   3.86       119
+Todo clima   Salvaguarda     4%   0.00%     77     292    138   3.51       180
+Todo clima   Salv.+reserva   4%   0.00%     78     385    173   2.26        99
+Todo clima   Fijo real       5%   0.60%     59     302     72   4.82       148
+Todo clima   Salvaguarda     5%   0.00%     67     218     97   3.93       196
+Todo clima   Salv.+reserva   5%   0.00%     70     301    121   2.73       122
+Acciones 50% Fijo real       3%   0.00%     77     336    142   2.89        89
+Acciones 50% Salvaguarda     3%   0.00%     77     269    135   2.64       130
+Acciones 50% Salv.+reserva   3%   0.00%     79     343    166   1.70        75
+Acciones 50% Fijo real       4%   0.10%     65     254     82   3.86       119
+Acciones 50% Salvaguarda     4%   0.00%     69     202     96   3.17       151
+Acciones 50% Salv.+reserva   4%   0.00%     72     266    120   2.20        99
+Acciones 50% Fijo real       5%   2.52%     21     172     21   4.81       148
+Acciones 50% Salvaguarda     5%   0.00%     55     147     66   3.21       165
+Acciones 50% Salv.+reserva   5%   0.02%     59     195     76   2.60       121
+Todo clima 4% fijo real, trayectorias en ruina: 2 / 5000
+Precio de la reserva: final p5 147 -> 173, gasto total mediano 119 -> 99, año flaco p5 3.86 -> 2.26
+
+== 4. Solo pagos de call cubierta frente a todo clima + reserva 4% (datos desde 2013-07)
+Solo pagos de call cubierta  historia (40 inicios): fin med 89, gasto med 94 | remuestreo: fin med 80, fin p5 36, gasto med 214, mín p5 31
+Todo clima + reserva 4%      historia (40 inicios): fin med 144, gasto med 44 | remuestreo: fin med 452, fin p5 190, gasto med 100, mín p5 76

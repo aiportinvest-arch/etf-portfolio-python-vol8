@@ -1,0 +1,55 @@
+Candidatos del perfil A: 18, presupuesto (caída máxima diaria) -0.25
+candidato      dise.   hold  real | cdDis  cdHold  cdReal     | CERtot  rot.  capt  recor | c1-3  pasa
+AREV-O0-S0      10.8  11.1  16.6 | -20.0  -12.8   -22.3   |  11.1   0.22  1.18   8.9 | OOx  False
+AREV-O0-SR20    10.6  12.3  16.2 | -15.8  -14.4   -20.7   |  11.1   1.11  1.32   6.4 | OOO  True
+AREV-OV-S0       9.7  10.5  14.3 | -11.1  -12.3   -22.3   |  10.1   1.07  1.22  22.0 | OOx  False
+AREV-OV-SR20     9.8  11.9  14.4 | -12.8  -14.0   -20.2   |  10.3   1.78  1.36  33.1 | OOO  True
+AREV-OG-S0      10.2  10.6  14.3 | -18.9  -12.8   -22.3   |  10.2   0.74  1.21   5.5 | OOx  False
+AREV-OG-SR20    10.2  11.9  14.5 | -15.0  -14.4   -20.7   |  10.5   1.59  1.35   3.6 | OOO  True
+C80-O0-S0        9.1   9.7  15.5 | -25.1  -12.8   -25.1   |   9.6   0.22  1.00   0.0 | xOx  False
+C80-O0-SR20      9.3  11.2  15.3 | -20.0  -14.4   -22.5   |   9.9   1.11  1.17  -0.7 | OOO  True
+C80-OV-S0        9.0   9.4  12.4 | -14.2  -12.8   -25.1   |   9.0   0.95  1.06  21.6 | xOx  False
+C80-OV-SR20      9.2  10.9  12.9 | -15.1  -14.4   -22.5   |   9.4   1.68  1.22  17.6 | OOO  True
+C80-OG-S0        8.4   9.1  13.0 | -21.5  -12.8   -25.1   |   8.7   0.87  1.05  -1.4 | xOx  False
+C80-OG-SR20      8.6  10.7  13.4 | -17.9  -14.4   -22.5   |   9.1   1.66  1.22  -3.0 | OOO  True
+C100-O0-S0       9.6  11.3  19.0 | -31.9  -16.3   -30.6   |  10.6   0.19  1.00   0.0 | xOx  False
+C100-O0-SR20     9.8  12.5  18.1 | -25.6  -17.2   -26.9   |  10.7   1.09  1.15  -4.3 | xOO  False
+C100-OV-S0       8.5  10.1  13.7 | -15.9  -15.1   -28.9   |   9.1   1.57  1.04  19.0 | xOx  False
+C100-OV-SR20     8.8  11.5  13.8 | -16.9  -16.3   -25.5   |   9.5   2.14  1.20  14.0 | xOO  False
+C100-OG-S0       8.6   9.8  16.0 | -28.8  -16.3   -30.6   |   9.3   1.37  1.07  -3.5 | xOx  False
+C100-OG-SR20     8.9  11.3  15.9 | -22.1  -17.2   -26.9   |   9.7   1.94  1.20  -3.4 | xOO  False
+
+Pasan los tres criterios: 6 -> AREV-O0-SR20, AREV-OG-SR20, AREV-OV-SR20, C80-O0-SR20, C80-OV-SR20, C80-OG-SR20
+Mayor CER del periodo completo (mezcla del libro): AREV-O0-SR20
+
+Igual núcleo y superposición: con satélite (SR20) - sin satélite (S0)
+núcl.-sup. rend. holdout  caída dis. diaria rotación  captura
+AREV-O0           +1.20%p        +4.20%p      +0.89    +0.14
+AREV-OV           +1.33%p        -1.66%p      +0.71    +0.14
+AREV-OG           +1.30%p        +3.91%p      +0.85    +0.14
+C80-O0           +1.47%p        +5.09%p      +0.89    +0.17
+C80-OV           +1.54%p        -0.89%p      +0.73    +0.16
+C80-OG           +1.58%p        +3.57%p      +0.79    +0.17
+C100-O0           +1.16%p        +6.22%p      +0.89    +0.15
+C100-OV           +1.40%p        -0.98%p      +0.57    +0.15
+C100-OG           +1.43%p        +6.74%p      +0.58    +0.13
+
+Cotejo con la tabla del libro principal (redondeo a un decimal)
+AREV-O0-SR20   igual (10.6, 12.3, 16.2, 11.1, -15.8, -14.4, -20.7, 1.11)
+AREV-O0-S0     igual (10.8, 11.1, 16.6, 11.1, -20.0, -12.8, -22.3, 0.22)
+C80-O0-S0      igual (9.1, 9.7, 15.5, 9.6, -25.1, -12.8, -25.1, 0.22)
+
+Receta A, ventanas de crisis (la base estática cayó más de 15%):
+   2008-05-15~2008-11-20(-23%)
+   2020-02-19~2020-03-23(-23%)
+   2026-06-22~2026-10-26(-16%)
+Más días bajo un pico en el diseño: satélite 336, sin satélite 386, 80% acciones 473
+
+Diseño de 1.ª ronda (2007-2014), 111 candidatos
+  S0: 51 candidatos, CER medio 7.42%, rotación media 0.60, meses encendido 0%
+  SM: 51 candidatos, CER medio 7.31%, rotación media 1.50, meses encendido 59%
+  SD: 9 candidatos, CER medio 7.30%, rotación media 1.54, meses encendido 59%
+  A primer lugar: C100-OV-S0
+  B primer lugar: C80-OT-S0
+  C primer lugar: C50-O0-S0
+  D primer lugar: CDC-OT-S0

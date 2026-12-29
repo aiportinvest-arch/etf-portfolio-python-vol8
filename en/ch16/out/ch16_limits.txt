@@ -1,0 +1,25 @@
+== (1) Static mixes: daily vs. month-end max drawdown (%)
+mix     design D  design M holdout D holdout M    live D    live M
+C50        -15.5     -10.4      -7.4      -5.4     -16.5     -11.4
+C60        -18.8     -13.8      -9.2      -6.9     -19.4     -12.5
+C70        -21.9     -17.1     -11.0      -8.4     -22.3     -13.7
+C75        -23.5     -18.7     -11.9      -9.1     -23.7     -14.3
+C80        -25.1     -20.3     -12.8      -9.8     -25.1     -14.9
+C100       -31.9     -26.6     -16.3     -12.7     -30.6     -18.4
+Live window: daily is deeper by 5.1 to 12.2 points
+
+== (2) Stand-in vs. real Korean ETF (monthly return correlation, annual tracking error)
+Korean equity dividend add-back: 0.00406 a month, 4.87% a year (fitted on 82 overlapping months)
+KTB3_vs_114260     corr 0.64  tracking error 2.0%  mean gap +0.3%  79 months (from 2020-02-29)
+KTB10_vs_148070    corr 0.54  tracking error 6.1%  mean gap +1.9%  79 months (from 2020-02-29)
+CASH_vs_357870     corr 0.96  tracking error 0.1%  mean gap -0.1%  73 months (from 2020-08-31)
+KR_EQ_vs_069500    corr 0.99  tracking error 5.4%  mean gap +2.1%  82 months (from 2020-02-29)
+US_EQ_vs_360750    corr 0.93  tracking error 5.2%  mean gap +1.8%  75 months (from 2020-09-30)
+GOLD_vs_411060     corr 0.81  tracking error 12.8%  mean gap -0.9%  59 months (from 2022-01-31)
+
+== (3) Dividend add-back sensitivity (first test, design window, 111 combinations)
+A: top at 4.87% C100-OV-S0   at 1.8% C80-OV-S0    differs  annual return change -1.00 to -0.50 pts
+B: top at 4.87% C80-OT-S0    at 1.8% C80-OT-S0    same  annual return change -0.79 to -0.34 pts
+C: top at 4.87% C50-O0-S0    at 1.8% CPP-O0-SM    differs  annual return change -0.52 to -0.11 pts
+D: top at 4.87% CDC-OT-S0    at 1.8% CDC-OT-S0    same  annual return change -0.69 to -0.35 pts
+All combinations: mean change -0.52 pts, range -1.00 to -0.11 pts

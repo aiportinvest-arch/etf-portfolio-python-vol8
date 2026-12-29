@@ -1,0 +1,33 @@
+Data: 2020-02 to 2026-10 (81 months)
+
+== B: common data window 2023-07 to 2026-10 (40 months)
+   first month by name: MSCIDM 2020-02, K200TR 2020-02, KTB10 2020-02, TIGERUS500 2020-09, KODEXNQ100 2021-05, GOLDKRX 2022-01, TIGERDIV 2023-07
+   Never      1.77x  ann +18.6%  vol 14%  maxDD -16%  turnover 0%
+   Monthly    1.76x  ann +18.6%  vol 12%  maxDD -12%  turnover 17%
+   Quarterly  1.78x  ann +18.9%  vol 12%  maxDD -12%  turnover 10%
+   Yearly     1.83x  ann +19.9%  vol 13%  maxDD -12%  turnover 6%
+   Band ±5%p  1.79x  ann +19.2%  vol 12%  maxDD -13%  turnover 5%
+   band vs never rebalancing +2%
+
+== B (TIGERUS500 40, no TIGERDIV): common data window 2022-01 to 2026-10 (58 months)
+   first month by name: MSCIDM 2020-02, K200TR 2020-02, KTB10 2020-02, TIGERUS500 2020-09, KODEXNQ100 2021-05, GOLDKRX 2022-01
+   Never      1.80x  ann +12.9%  vol 14%  maxDD -16%  turnover 0%
+   Monthly    1.80x  ann +13.0%  vol 13%  maxDD -16%  turnover 15%
+   Quarterly  1.82x  ann +13.2%  vol 13%  maxDD -16%  turnover 9%
+   Yearly     1.83x  ann +13.4%  vol 14%  maxDD -16%  turnover 5%
+   Band ±5%p  1.87x  ann +13.8%  vol 13%  maxDD -16%  turnover 5%
+   band vs never rebalancing +4%
+
+== A: common data window 2022-01 to 2026-10 (58 months)
+   first month by name: K200TR 2020-02, KTB10 2020-02, TIGERUS500 2020-09, KODEXNQ100 2021-05, TIGERSEMI 2021-05, GOLDKRX 2022-01
+   Never      2.01x  ann +15.6%  vol 19%  maxDD -22%  turnover 0%
+   Monthly    2.05x  ann +16.0%  vol 17%  maxDD -19%  turnover 20%
+   Quarterly  2.08x  ann +16.3%  vol 18%  maxDD -19%  turnover 13%
+   Yearly     2.09x  ann +16.4%  vol 19%  maxDD -21%  turnover 6%
+   Band ±5%p  2.05x  ann +16.0%  vol 18%  maxDD -19%  turnover 5%
+   band vs never rebalancing +2%
+
+== vs node engine
+B: start 2023-07, largest end-value difference 1.6e-15
+B (TIGERUS500 40, no TIGERDIV): start 2022-01, largest end-value difference 2.0e-15
+A: start 2022-01, largest end-value difference 2.7e-15

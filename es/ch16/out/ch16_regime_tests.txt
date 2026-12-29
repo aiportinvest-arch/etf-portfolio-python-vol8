@@ -1,0 +1,29 @@
+Datos al 2026-11-11 / claves de horizonte y días hábiles: {'7': 5, '30': 21, '90': 63} / horizonte walk-forward: 21 días hábiles
+
+== 1. Pruebas activo x horizonte x régimen y 'señales' |z| >= 1.96
+143 pruebas, 2 señales; sin efecto, el 5% da 7.2 en promedio
+  TIGERUS500  h= 5 mixed_stormy n= 171 neff= 34 sube 0.404 todo 0.595 z=-2.27 p=0.0231
+  KODEXGOLD   h= 5 mixed_stormy n= 106 neff= 21 sube 0.321 todo 0.543 z=-2.04 p=0.0412
+
+== 2. La misma familia tras la corrección de Holm
+Pruebas aún bajo 5%: 0 (menor p crudo 0.02313, corregido 1.0000)
+
+== 3. Resultados walk-forward (21 días hábiles)
+  KODEX200    n=1080 neff= 51 acierto 0.545 base 0.524 z=+0.30 señal=no
+  TIGERUS500  n= 916 neff= 43 acierto 0.624 base 0.622 z=+0.03 señal=no
+  KODEXNQ100  n= 774 neff= 36 acierto 0.625 base 0.667 z=-0.50 señal=no
+  TIGERNQ100  n= 988 neff= 47 acierto 0.567 base 0.641 z=-1.01 señal=no
+  TIGERDIV    n= 255 neff= 12 acierto 0.608 base 0.612 z=-0.03 señal=no
+  KODEXGOLD   n=1089 neff= 51 acierto 0.528 base 0.547 z=-0.28 señal=no
+  KODEXUSD    n=1079 neff= 51 acierto 0.615 base 0.624 z=-0.12 señal=no
+  TIGER200    n=1080 neff= 51 acierto 0.517 base 0.527 z=-0.15 señal=no
+
+== 4. Muestras solapadas: alzas 0.62 contra 0.55 general, n muestras como rendimientos de h días
+  n= 600 h= 1: n efectiva  600, z = 3.45  señal
+  n= 600 h= 5: n efectiva  120, z = 1.54  sin señal
+  n= 600 h=21: n efectiva   28, z = 0.74  sin señal
+  n= 600 h=63: n efectiva    9, z = 0.42  sin señal
+  n=6000 h= 1: n efectiva 6000, z = 10.90  señal
+  n=6000 h= 5: n efectiva 1200, z = 4.87  señal
+  n=6000 h=21: n efectiva  285, z = 2.38  señal
+  n=6000 h=63: n efectiva   95, z = 1.37  sin señal

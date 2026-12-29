@@ -1,0 +1,44 @@
+== 1. Evento y marca de vista de resultados en cada línea (seq)
+ 1 2026-11-13T22:59  seal                                    123  antes de resultados
+ 2 2026-11-13T23:08  implementation_notes_before_run              antes de resultados
+ 3 2026-11-13T23:10  design_run                                   
+ 4 2026-11-13T23:12  holdout_opened_once                          
+ 5 2026-11-13T23:16  live_kr_scored                               
+ 6 2026-11-13T23:17  pocket_spec_before_run                  129  antes de resultados
+ 7 2026-11-13T23:19  withdrawal_impl_before_run                   antes de resultados
+ 8 2026-11-13T23:21  pocket_and_withdraw_hist_done                
+ 9 2026-11-13T23:27  bootstrap30_server_run                       
+10 2026-11-13T23:45  after_tax_assumptions_before_run             
+11 2026-11-14T02:12  spec_v2_registered_before_run           200  
+12 2026-11-14T02:19  spec_v2_run_done                             
+13 2026-11-14T03:59  fees_and_tax_law_before_run                  
+14 2026-11-14T04:22  engine_v2_bugfix_before_rerun                
+15 2026-11-14T04:59  allin_costs_before_run                       
+16 2026-11-14T05:08  tax_rules_user_confirmed_before_run          
+17 2026-11-14T15:41  ko_data_added_before_spec                    antes de resultados
+18 2026-11-14T15:41  spec_v5_ko_registered_before_run        239  
+19 2026-11-14T15:49  spec_v5_ko_results                      239  
+
+== 2. Cómo creció el número de pruebas N
+primer sello (seq 1)                 N = 123
+bolsillo de corto plazo (seq 6)      N = 129
+segundo diseño registrado (seq 11)   N = 200
+adición de la Parte 2 (seq 18)       N = 239
+pruebas en spec_v2.json: {'v1': 129, 'v2_added': 71, 'total_N': 200}
+calificadas en diseño (seq 3): 111 / calificadas en reserva (seq 4): 12
+
+== 3. Huellas selladas (sha256 de los bytes del archivo)
+spec_v1.json     registro 4fa144d0da1a4ef8  hoy 4fa144d0da1a4ef8  igual
+spec_v2.json     registro aac656e666fc16c0  hoy aac656e666fc16c0  igual
+fees_1114.json   registro 15acea9ba42925d0  hoy 15acea9ba42925d0  igual
+fees_1114b.json  registro f064ecda0e37d866  hoy f064ecda0e37d866  igual
+engine_v2.py     registro 5fae6fc71cc515b4  hoy 5fae6fc71cc515b4  igual
+spec_v5_ko.json  registro 8fb8237403b1e439… hoy f9b0f5e1bd1033ae…  difiere
+  con fines LF   registro 8fb8237403b1e439… hoy 8fb8237403b1e439…  igual
+  líneas CRLF en el archivo: 178
+archivo spec_v5_ko.sha256: 8fb8237403b1e439…
+
+== 4. Un carácter cambia la huella
+original        aac656e666fc16c0
+espacio al final 65c733adfc1c3027
+0.001->0.002    e3f1045483cf7713

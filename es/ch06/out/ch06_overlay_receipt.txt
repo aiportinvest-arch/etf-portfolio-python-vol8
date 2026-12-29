@@ -1,0 +1,62 @@
+[1.ª ronda, diseño] superposición | rend. | CER | caída máx. | rotación/año | prima | cobertura
+Ninguna | 9.0% | 7.73% | -20.3% | 0.25 | - | -
+Tendencia | 9.1% | 8.13% | -12.9% | 1.02 | -0.1%p | 36%
+Obj. volatilidad | 9.4% | 8.32% | -14.0% | 0.59 | -0.4%p | 31%
+Escalones caída (r1) | 8.8% | 7.67% | -18.6% | 0.37 | +0.1%p | 8%
+CER medio por superposición (111 mezclas): Ninguna 7.30%, Escalones caída (r1) 7.26%, Tendencia 7.69%, Obj. volatilidad 7.16%
+
+[2.ª ronda C80] superposición | Diseño prima·cobertura | Reserva prima·cobertura | En vivo prima·cobertura | rotación
+Obj. volatilidad | +0.1%p·43% | +0.3%p·0% | +3.1%p·0% | 0.95
+Escalones caída (r2) | +0.6%p·14% | +0.6%p·0% | +2.5%p·0% | 0.87
+Tendencia | +0.8%p·12% | +0.7%p·27% | +2.0%p·0% | 1.30
+Doble señal | -0.4%p·23% | +0.0%p·0% | +0.7%p·0% | 0.36
+
+[2.ª ronda BREV] superposición | Diseño prima·cobertura | Reserva prima·cobertura | En vivo prima·cobertura | rotación
+Tendencia | +0.6%p·4% | +0.4%p·24% | +1.4%p·0% | 1.46
+Escalones caída (r2) | +0.0%p·1% | +0.4%p·0% | +1.7%p·0% | 0.99
+Doble señal | -0.3%p·14% | +0.0%p·0% | +0.5%p·0% | 0.76
+
+Filas con superposición en el archivo: 35; con igual caída máxima diaria real que sin ella: 31
+Distintas: A:AREV-OV-SR20 +0.5%p; A:C100-OV-S0 +1.8%p; A:C100-OV-SR20 +1.4%p; C:C50-OV-S0 +1.1%p
+
+Caída del 2020-02-19 al 03-23 (mínimo frente al primer día del tramo)
+  A:C80-O0-S0: -25.1%, mínimo el 2020-03-23
+  A:C80-OV-S0: -25.1%, mínimo el 2020-03-23
+  B:C80-OT-S0: -25.1%, mínimo el 2020-03-23
+  A:C80-OG-S0: -25.1%, mínimo el 2020-03-23
+  B:BREV-O0-S0: -20.4%, mínimo el 2020-03-23
+  B:BREV-OR2-S0: -20.4%, mínimo el 2020-03-23
+  A:C100-O0-S0: -30.6%, mínimo el 2020-03-23
+  A:C100-OV-S0: -28.9%, mínimo el 2020-03-23
+  C:C50-O0-S0: -16.5%, mínimo el 2020-03-23
+  C:C50-OV-S0: -15.4%, mínimo el 2020-03-23
+
+[1.ª ronda, Reserva 2015~2019] candidato | rend. | CER | caída máx. | estática (rend./caída) | prima | cobertura
+C100-OV-S0 | 11.4% | 9.84% | -12.8% | C100 11.4%/-12.8% | +0.0%p | +0%
+C100-OT-S0 | 10.6% | 9.28% | -9.9% | C95 11.0%/-12.0% | +0.4%p | +18%
+C80-OV-S0 | 9.8% | 8.76% | -9.8% | C80 9.8%/-9.8% | +0.0%p | +0%
+C80-OT-S0 | 9.1% | 8.23% | -7.6% | C76 9.5%/-9.2% | +0.4%p | +18%
+C70-OT-S0 | 8.4% | 7.66% | -6.4% | C67 8.7%/-7.9% | +0.4%p | +19%
+C80-OT-SM | 8.7% | 7.80% | -7.8% | C68 8.8%/-8.0% | +0.2%p | +3%
+C50-O0-S0 | 7.3% | 6.84% | -5.4% | C50 7.3%/-5.4% | +0.0%p | +0%
+C50-O0-SM | 7.2% | 6.76% | -5.6% | C48 7.1%/-5.1% | -0.1%p | -11%
+CPP-O0-S0 | 5.8% | 5.50% | -2.6% | C25 5.2%/-1.8% | -0.7%p | -42%
+CDC-OT-S0 | 8.4% | 7.66% | -6.4% | C67 8.7%/-7.9% | +0.4%p | +19%
+CDC-OT-SM | 8.0% | 7.30% | -6.4% | C61 8.2%/-7.0% | +0.3%p | +9%
+C60-OT-S0 | 7.6% | 7.06% | -5.2% | C57 7.9%/-6.4% | +0.3%p | +19%
+
+[1.ª ronda, En vivo 2020~2026.10] candidato | rend. | CER | caída máx. | estática (rend./caída) | prima | cobertura
+C80-OV-S0 | 13.8% | 10.88% | -15.2% | C77 15.0%/-14.6% | +1.2%p | -4%
+C100-OV-S0 | 16.5% | 12.47% | -16.9% | C93 17.8%/-17.1% | +1.3%p | +1%
+C80-OT-S0 | 13.5% | 10.84% | -14.6% | C73 14.3%/-14.2% | +0.8%p | -3%
+C70-OT-S0 | 12.0% | 9.91% | -12.6% | C64 12.7%/-13.1% | +0.7%p | +4%
+C50-O0-S0 | 10.2% | 8.71% | -11.5% | C50 10.2%/-11.5% | +0.0%p | +0%
+CPP-O0-S0 | 10.0% | 9.02% | -8.4% | C25 5.5%/-9.5% | -4.5%p | +11%
+CDC-OT-S0 | 12.0% | 9.91% | -12.6% | C64 12.7%/-13.1% | +0.7%p | +4%
+C60-OT-S0 | 10.5% | 8.87% | -11.1% | C55 11.1%/-12.1% | +0.6%p | +8%
+
+Mes | 80% acciones + tendencia (r2) | 80% acciones, sin superposición
+2008-08 | +2.1% | +3.8%
+2008-09 | +0.1% | -0.1%
+2008-10 | -10.8% | -10.8%
+2008-11 | +1.3% | +2.7%

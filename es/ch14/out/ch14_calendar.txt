@@ -1,0 +1,22 @@
+== 1. Régimen inventado en 120 meses (10 años), semilla 14
+permanencia 95%:  4 cambios, 40 fines de trim., 42 meses con operación (4.2 al año), 78 solo mirar
+permanencia 90%: 13 cambios, 40 fines de trim., 48 meses con operación (4.8 al año), 72 solo mirar
+permanencia 80%: 20 cambios, 40 fines de trim., 54 meses con operación (5.4 al año), 66 solo mirar
+permanencia 70%: 30 cambios, 40 fines de trim., 59 meses con operación (5.9 al año), 61 solo mirar
+
+== 2. Promedio de 200 semillas (permanencia 90%)
+cambios 12.1, fines de trim. 40.0, meses con operación 48.1, solo mirar 71.9
+
+== 3. Lista mensual: distancia a la meta y banda de ±5%p (pesos de ejemplo, casillas de la receta A)
+acc. núcleo meta 60%  hoy 66%  desvío +6%p  fuera -> anotar, volver al fin del trimestre
+bono 10a    meta 12%  hoy 10%  desvío -2%p  dentro
+oro         meta  8%  hoy  7%  desvío -1%p  dentro
+satélite    meta 20%  hoy 17%  desvío -3%p  dentro
+operación de dos lados = 12%p, un lado (compras = ventas) = 6.0%p
+
+== 4. Rotación en dinero (cuenta de KRW 100 millones, rotación de dos lados)
+A    1.11 al año -> compra+venta KRW  111.0 millones, un lado KRW  55.5 millones
+B    0.66 al año -> compra+venta KRW   66.0 millones, un lado KRW  33.0 millones
+C    0.24 al año -> compra+venta KRW   24.0 millones, un lado KRW  12.0 millones
+D-1  0.64 al año -> compra+venta KRW   64.0 millones, un lado KRW  32.0 millones
+D-2  1.39 al año -> compra+venta KRW  139.0 millones, un lado KRW  69.5 millones

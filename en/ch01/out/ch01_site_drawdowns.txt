@@ -1,0 +1,35 @@
+Data as of 2026-11-11 / number of assets 28
+
+[KODEX200] max drawdown -47.1%  from peak now -43.0%  longest under water 1136 days
+  2026-06-22 -> 2026-11-09 -47.1%  to low   94  low to recovery not yet  under water 96
+  2021-01-25 -> 2022-09-30 -36.1%  to low  416  low to recovery 720  under water 1136
+  2020-01-22 -> 2020-03-19 -34.8%  to low   39  low to recovery 96  under water 135
+  2026-02-26 -> 2026-03-31 -20.6%  to low   22  low to recovery 15  under water 37
+  2026-06-02 -> 2026-06-08 -15.6%  to low    3  low to recovery 7  under water 10
+
+[TIGERUS500] max drawdown -19.3%  from peak now -13.4%  longest under water 366 days
+  2024-12-26 -> 2025-04-07 -19.3%  to low   65  low to recovery 75  under water 140
+  2022-01-04 -> 2022-06-17 -17.2%  to low  110  low to recovery 256  under water 366
+  2026-07-02 -> 2026-11-09 -14.3%  to low   86  low to recovery not yet  under water 88
+  2020-09-03 -> 2020-10-30 -13.5%  to low   37  low to recovery 56  under water 93
+  2024-07-16 -> 2024-08-05  -9.4%  to low   14  low to recovery 43  under water 57
+
+[KODEXNQ100] max drawdown -31.0%  from peak now -20.2%  longest under water 366 days
+  2022-01-04 -> 2022-12-29 -31.0%  to low  244  low to recovery 122  under water 366
+  2025-02-18 -> 2025-04-07 -24.3%  to low   33  low to recovery 69  under water 102
+  2026-07-01 -> 2026-11-09 -22.7%  to low   87  low to recovery not yet  under water 89
+  2024-07-11 -> 2024-08-05 -15.9%  to low   17  low to recovery 55  under water 72
+  2026-01-13 -> 2026-03-30  -7.6%  to low   50  low to recovery 12  under water 62
+
+29 episodes of -30% or deeper, not recovered 48%, median of recovered 122 trading days
+    < 3m [   1,   62) trading days:   3%
+    3-6m [  62,  124) trading days:  24%
+   6-12m [ 124,  252) trading days:  10%
+    1-2y [ 252,  504) trading days:   0%
+    2-4y [ 504, 1008) trading days:  14%
+    > 4y [1008,  end) trading days:   0%
+
+Assets whose weekly curve looks shallower than the daily max drawdown (0.5 pt or more)
+  TIGERUS500     daily -19.3%  weekly -17.2%  gap 2.1 pt
+  KODEXGOLD      daily -32.0%  weekly -30.6%  gap 1.5 pt
+  2 of 12, weekly dates 359

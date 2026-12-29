@@ -1,0 +1,35 @@
+
+[diseño 2007-01~2014-12] anual   CER  MDDdía  MDDmes bajo(días) CVaR95día
+  Acc. 100%     9.6%   7.9%  -31.9%  -26.6%      612     -2.78%
+  Acc. 80%      9.1%   7.9%  -25.1%  -20.3%      473     -2.20%
+  Acc. 70%      8.8%   7.8%  -21.9%  -17.1%      460     -1.91%
+  Acc. 50%      8.0%   7.5%  -15.5%  -10.4%      336     -1.35%
+  Núcleo A     10.8%   9.4%  -20.0%  -16.7%      386     -2.48%
+  Receta A     10.6%   9.4%  -15.8%  -13.0%      336     -2.24%
+  Receta C      8.8%   8.3%  -10.1%   -6.4%      306     -1.46%
+
+[reserva 2015-01~2019-12] anual   CER  MDDdía  MDDmes bajo(días) CVaR95día
+  Acc. 100%    11.3%   9.9%  -16.3%  -12.7%      192     -1.72%
+  Acc. 80%      9.7%   8.8%  -12.8%   -9.8%      132     -1.37%
+  Acc. 70%      8.9%   8.2%  -11.0%   -8.4%      130     -1.19%
+  Acc. 50%      7.2%   6.9%   -7.4%   -5.4%      112     -0.84%
+  Núcleo A     11.1%  10.1%  -12.8%   -9.2%      119     -1.48%
+  Receta A     12.3%  11.1%  -14.4%  -10.3%      135     -1.59%
+  Receta C      7.2%   6.9%   -5.4%   -3.3%      114     -0.77%
+
+[en vivo 2020-01~2026-10] anual   CER  MDDdía  MDDmes bajo(días) CVaR95día
+  Acc. 100%    19.0%  14.4%  -30.6%  -18.4%      390     -2.82%
+  Acc. 80%     15.5%  12.4%  -25.1%  -14.9%      393     -2.27%
+  Acc. 70%     13.7%  11.3%  -22.3%  -13.7%      393     -2.00%
+  Acc. 50%     10.0%   8.7%  -16.5%  -11.4%      484     -1.48%
+  Núcleo A     16.6%  13.8%  -22.3%  -15.5%      367     -1.93%
+  Receta A     16.2%  13.2%  -20.7%  -18.4%      373     -2.05%
+  Receta C      9.5%   8.5%  -14.1%  -10.6%      493     -1.18%
+
+Mayor diferencia con la tabla guardada: 9.71e-17
+CER de todo 2007-01~2026-10: {'Acc. 100%': '10.6%', 'Acc. 80%': '9.6%', 'Acc. 70%': '9.1%', 'Acc. 50%': '7.7%', 'Núcleo A': '11.1%', 'Receta A': '11.1%', 'Receta C': '8.0%'}
+A AREV-O0-S0    diseño MDDdía -20.0% reserva anual 11.1% rotación 0.22 | prima reserva -1.60 pt cobertura en crisis 8.9% captura al alza 1.18 | c1 True  c2 True  c3 False pass False
+A AREV-O0-SR20  diseño MDDdía -15.8% reserva anual 12.3% rotación 1.11 | prima reserva -2.54 pt cobertura en crisis 6.4% captura al alza 1.32 | c1 True  c2 True  c3 True  pass True
+B BREV-O0-S0    diseño MDDdía -14.3% reserva anual 10.6% rotación 0.66 | prima reserva -1.36 pt cobertura en crisis 19.6% captura al alza 1.20 | c1 False c2 True  c3 True  pass False
+C CREV-O0-S0    diseño MDDdía -10.1% reserva anual  7.2% rotación 0.24 | prima reserva -0.70 pt cobertura en crisis ninguna captura al alza 1.18 | c1 False c2 True  c3 False pass False
+D D2-O0-S0      diseño MDDdía -11.0% reserva anual 10.0% rotación 1.39 | prima reserva -1.28 pt cobertura en crisis 31.9% captura al alza 1.25 | c1 False c2 True  c3 True  pass False

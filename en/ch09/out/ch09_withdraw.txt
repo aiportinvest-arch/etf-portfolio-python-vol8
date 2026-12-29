@@ -1,0 +1,37 @@
+Historical paths: start months 2007-01~2014-12 (96), each running to 2026-10
+alloc rate rule  | ruin  real low (worst/med.)  real end (med.)  smallest year (worst) | test summary: low, end
+C50   4%   W   |  0     82.5 /  98.3         165.4         3.86       |   82.5   165.4
+C50   4%   GR  |  0     82.5 /  98.3         161.2         3.87       |   82.5   161.2
+C50   4%   BKG |  0     83.3 /  98.3         159.0         2.98       |   83.3   159.0
+C50   5%   W   |  0     80.9 /  97.4         138.4         4.83       |   80.9   138.4
+C50   5%   GR  |  0     80.9 /  97.4         137.1         4.83       |   80.9   137.1
+C50   5%   BKG |  0     82.0 /  95.3         130.9         3.56       |   82.0   130.9
+CREV  4%   W   |  0     87.9 /  98.2         200.4         3.86       |   87.9   200.4
+CREV  4%   GR  |  0     87.9 /  98.2         187.3         3.87       |   87.9   187.3
+CREV  4%   BKG |  0     89.2 /  98.2         176.3         3.08       |   89.2   176.3
+CREV  5%   W   |  0     86.2 /  97.5         169.1         4.83       |   86.2   169.1
+CREV  5%   GR  |  0     86.2 /  97.5         160.8         4.84       |   86.2   160.8
+CREV  5%   BKG |  0     87.5 /  97.5         150.8         3.76       |   87.5   150.8
+
+30-year bootstrap (test result file, 5,000 paths, 6-month average blocks)
+alloc rate rule  | 30y ruin  low p5    end med end p5  small yr p5  total med
+C50   3%   W   |   0.00%         77      336    142       2.89           89
+C50   3%   GR  |   0.00%         77      269    135       2.64          130
+C50   3%   BKG |   0.00%         79      343    166       1.70           75
+C50   4%   W   |   0.10%         65      254     82       3.86          119
+C50   4%   GR  |   0.00%         69      202     96       3.17          151
+C50   4%   BKG |   0.00%         72      266    120       2.20           99
+C50   5%   W   |   2.52%         21      172     21       4.81          148
+C50   5%   GR  |   0.00%         55      147     66       3.21          165
+C50   5%   BKG |   0.02%         59      195     76       2.60          121
+CREV  3%   W   |   0.00%         82      506    217       2.89           89
+CREV  3%   GR  |   0.00%         82      382    190       2.89          155
+CREV  3%   BKG |   0.00%         83      466    229       1.73           75
+CREV  4%   W   |   0.04%         76      403    147       3.86          119
+CREV  4%   GR  |   0.00%         77      292    138       3.51          180
+CREV  4%   BKG |   0.00%         78      385    173       2.26           99
+CREV  5%   W   |   0.60%         59      302     72       4.82          148
+CREV  5%   GR  |   0.00%         67      218     97       3.93          196
+CREV  5%   BKG |   0.00%         70      301    121       2.73          122
+[covered call, 2013~] XYLD_DIST  end med 80, end p5 36, real low p5 31, total med 214
+[covered call, 2013~] CREV_BKG4  end med 452, end p5 190, real low p5 76, total med 100

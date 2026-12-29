@@ -1,0 +1,39 @@
+== 1. Receta contra base por año (%, 2007 desde el 3 de enero, 2026 hasta fin de octubre)
+año      D-2 estat70    dif  caída año  excede
+2007    15.6    11.4    4.2       -6.3  
+2008     0.9   -12.3   13.3      -10.5  
+2009    10.5    20.1   -9.6       -5.9  
+2010    14.2    14.9   -0.7       -4.9  
+2011     3.8     2.9    0.9      -11.0  
+2012     0.8     7.5   -6.7       -9.4  
+2013    16.6    17.7   -1.1       -5.0  
+2014    12.7    11.2    1.5       -5.6  
+2015     6.9     7.3   -0.4       -6.3  
+2016    13.9     9.8    4.1       -3.7  
+2017     7.4     9.5   -2.1       -3.7  
+2018     0.2    -1.4    1.6      -11.6  
+2019    23.3    20.8    2.5       -2.7  
+2020    10.4    14.0   -3.6      -16.9  sí
+2021    24.6    19.5    5.1       -3.2  
+2022   -10.8   -13.7    2.9      -12.6  
+2023    18.6    21.9   -3.3       -4.3  
+2024    29.4    19.3   10.1       -7.7  
+2025    19.5    24.3   -4.8      -10.4  
+2026    -1.1    13.1  -14.2      -16.7  sí
+
+== 2. Resumen por receta: años arriba de la base y años con caída diaria sobre el presupuesto
+A    arriba en 11/20 años, sobre presupuesto: ninguno
+B    arriba en 12/20 años, sobre presupuesto: [2020]
+C    arriba en 12/20 años, sobre presupuesto: [2020]
+D-2  arriba en 10/20 años, sobre presupuesto: [2020, 2026]
+
+== 3. Punto de partida (reserva y en vivo, recuperación tras el fondo del 2020-03-23)
+         resvDD   vivoDD resv/a  vivo/a  recuperación
+A        -14.4%   -20.7%  12.3%   16.2%  82 días hábiles (2020-07-20)
+B        -12.3%   -20.4%  10.5%   14.3%  92 días hábiles (2020-08-03)
+C         -5.4%   -14.1%   7.2%    9.5%  52 días hábiles (2020-06-05)
+D-2      -11.6%   -16.9%   9.9%   12.4%  93 días hábiles (2020-08-04)
+D-1      -10.5%   -16.1%   9.4%   11.3%  89 días hábiles (2020-07-29)
+estat80  -12.8%   -25.1%   9.7%   15.5%  92 días hábiles (2020-08-03)
+estat70  -11.0%   -22.3%   8.8%   13.7%  89 días hábiles (2020-07-29)
+estat50   -7.4%   -16.5%   7.2%   10.0%  79 días hábiles (2020-07-15)

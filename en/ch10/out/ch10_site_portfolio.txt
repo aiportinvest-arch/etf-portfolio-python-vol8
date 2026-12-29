@@ -1,0 +1,25 @@
+Data as of: 2026-11-11
+
+== Preset A (satellite on)
+name         wgt    1y vol risk sh. worst wk
+TIGERUS500   35%     13.7%      15%   -11.8%
+KODEXNQ100   15%     19.5%      11%    -8.5%
+K200TR       20%     61.2%      50%   -17.2%
+KTB10        12%      7.2%       1%    -4.0%
+GOLDKRX       8%     30.9%       5%   -13.4%
+TIGERSEMI    10%     44.9%      18%   -14.8%
+portfolio volatility 22.2%, stress -11.87% (on KRW 100 million: -11,871,700 KRW)
+K200TR + TIGERSEMI: weight 30%, risk share 68%
+
+== Off month (satellite 20 -> CD91)
+name         wgt    1y vol risk sh. worst wk
+TIGERUS500   35%     13.7%      30%   -11.8%
+KODEXNQ100   15%     19.5%      20%    -8.5%
+K200TR       10%     61.2%      39%   -17.2%
+KTB10        12%      7.2%       2%    -4.0%
+GOLDKRX       8%     30.9%      10%   -13.4%
+CD91         20%      0.2%       0%    -0.1%
+portfolio volatility 12.9%, stress -8.68% (on KRW 100 million: -8,679,700 KRW)
+K200TR + TIGERSEMI: weight 10%, risk share 39%
+
+== vs node engine: volatility 22.1844%, largest difference 5.6e-17

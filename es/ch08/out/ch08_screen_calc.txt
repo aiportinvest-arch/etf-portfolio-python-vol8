@@ -1,0 +1,20 @@
+[Comisiones y div.] KRW 10M, 6M al año, 20 años, bruto 7%, TER 0.35%, div. 2%, imp. 15.4%, TD 0.10%
+  rendimiento anual neto 6.24%
+  final sin costos KRW 301,887,905, con costos KRW 274,250,957, lastre KRW 27,636,949 (9.2%)
+  Solo TER  valor final KRW 288,761,592, lastre KRW 13,126,313
+  Solo TD   valor final KRW 298,071,577, lastre KRW 3,816,328
+  Imp. div. valor final KRW 290,302,959, lastre KRW 11,584,947
+  suma de los tres lastres KRW 28,527,588 (menos el lastre conjunto: KRW 890,640)
+  impuesto a dividendos 0% (como en pensión o ISA): rend. neto 6.55%, lastre KRW 16,759,927
+  dividendo 4%, impuesto 15.4%: rend. neto 5.93%, lastre KRW 38,054,993
+
+[Impuestos del ETF] por defecto: KRW 10 millones, 10 años, precio 6%, dividendo 2%
+  valor antes de impuestos KRW 21,589,250 = principal + ganancia KRW 8,691,937 + dividendos KRW 2,897,312
+  Pensión (IRP / ahorro)     imp. KRW 1,187,409  neto KRW 20,401,841  crédito KRW 1,485,000  con crédito KRW 21,886,841
+  General: acciones de Corea imp.   KRW 446,186  neto KRW 21,143,064  crédito         KRW 0  con crédito KRW 21,143,064
+  ISA (exceso aparte)        imp.   KRW 949,336  neto KRW 20,639,914  crédito         KRW 0  con crédito KRW 20,639,914
+  General: otros de Corea    imp. KRW 1,784,744  neto KRW 19,804,505  crédito         KRW 0  con crédito KRW 19,804,505
+  General: listados fuera    imp. KRW 1,796,823  neto KRW 19,792,427  crédito         KRW 0  con crédito KRW 19,792,427
+  tasa de crédito 13.2%: pensión con crédito KRW 21,589,841, cuenta mayor = Pensión (IRP / ahorro)
+  tasa de crédito 0.0%: pensión con crédito KRW 20,401,841, cuenta mayor = General: acciones de Corea
+  a 30 años: antes de imp. KRW 100,626,569, imp. listados fuera KRW 17,801,880, otros de Corea KRW 13,956,492

@@ -1,0 +1,11 @@
+Data: 2020-02 to 2026-10, 81 months (data as of 2026-10)
+Full period: stock (K200TR) 0.395, US Treasury (UST10) 0.612, constant -0.059%/mo, R^2 0.983
+First half 2020-02 to 2023-05: stock 0.393, Treasury 0.623, R^2 0.972
+Second half 2023-06 to 2026-10: stock 0.396, Treasury 0.602, R^2 0.986
+36-month stock share: min 0.383, max 0.408, last window (2026-10) 0.399
+Annualised volatility of monthly returns: MIX5050 13.9%, K200TR 33.5%, UST10 8.9%
+
+D-2 effective risk exposure (70% booked risky assets + 25% bond-mixed x stock share):
+  By name, 50%           ->  82.5%
+  Main book, about 40%   ->  80.0%
+  This fit, 0.39         ->  79.9%

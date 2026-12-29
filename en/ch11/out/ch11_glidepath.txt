@@ -1,0 +1,32 @@
+== 1. Badge and stock share
+satellite on: risky assets 85% (15% over the 70% limit), stocks 75%
+satellite off: risky assets 70% (within limit), stocks 60%
+
+== 2. Buffer: KRW 20M of KRW 100M in short rates outside the portfolio
+TIGERUS500   30%  KRW  24,000,000
+MSCIDM       10%  KRW   8,000,000
+K200TR       10%  KRW   8,000,000
+TIGERDIV     10%  KRW   8,000,000
+KODEXNQ100   15%  KRW  12,000,000
+KTB10        15%  KRW  12,000,000
+GOLDKRX      10%  KRW   8,000,000
+stocks inside the portfolio 75% -> of all KRW 100M: 60%
+A fall like March 2020 (buffer assumed not to move): total -16.3% (portfolio only -20.4%)
+  buffer KRW  0M -> stocks 75% of total, March 2020 total fall -20.4%
+  buffer KRW 10M -> stocks 68% of total, March 2020 total fall -18.4%
+  buffer KRW 20M -> stocks 60% of total, March 2020 total fall -16.3%
+  buffer KRW 30M -> stocks 52% of total, March 2020 total fall -14.3%
+
+== 3. Glide path: 75% -> 65% -> 50% at three points, equal steps between
+10y left  cap  75%  cut       to cut from today   0%p (KRW          0)
+ 9y left  cap  73%  cut  2%p  to cut from today   2%p (KRW  1,600,000)
+ 8y left  cap  71%  cut  2%p  to cut from today   4%p (KRW  3,200,000)
+ 7y left  cap  69%  cut  2%p  to cut from today   6%p (KRW  4,800,000)
+ 6y left  cap  67%  cut  2%p  to cut from today   8%p (KRW  6,400,000)
+ 5y left  cap  65%  cut  2%p  to cut from today  10%p (KRW  8,000,000)
+ 4y left  cap  62%  cut  3%p  to cut from today  13%p (KRW 10,400,000)
+ 3y left  cap  59%  cut  3%p  to cut from today  16%p (KRW 12,800,000)
+ 2y left  cap  56%  cut  3%p  to cut from today  19%p (KRW 15,200,000)
+ 1y left  cap  53%  cut  3%p  to cut from today  22%p (KRW 17,600,000)
+ 0y left  cap  50%  cut  3%p  to cut from today  25%p (KRW 20,000,000)
+Over ten years 25%p in all, 2.5%p a year on average

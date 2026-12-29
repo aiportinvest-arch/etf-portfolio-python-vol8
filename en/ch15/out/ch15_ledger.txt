@@ -1,0 +1,44 @@
+== 1. Event and result-viewing flag for each ledger line (seq)
+ 1 2026-11-13T22:59  seal                                    123  before results
+ 2 2026-11-13T23:08  implementation_notes_before_run              before results
+ 3 2026-11-13T23:10  design_run                                   
+ 4 2026-11-13T23:12  holdout_opened_once                          
+ 5 2026-11-13T23:16  live_kr_scored                               
+ 6 2026-11-13T23:17  pocket_spec_before_run                  129  before results
+ 7 2026-11-13T23:19  withdrawal_impl_before_run                   before results
+ 8 2026-11-13T23:21  pocket_and_withdraw_hist_done                
+ 9 2026-11-13T23:27  bootstrap30_server_run                       
+10 2026-11-13T23:45  after_tax_assumptions_before_run             
+11 2026-11-14T02:12  spec_v2_registered_before_run           200  
+12 2026-11-14T02:19  spec_v2_run_done                             
+13 2026-11-14T03:59  fees_and_tax_law_before_run                  
+14 2026-11-14T04:22  engine_v2_bugfix_before_rerun                
+15 2026-11-14T04:59  allin_costs_before_run                       
+16 2026-11-14T05:08  tax_rules_user_confirmed_before_run          
+17 2026-11-14T15:41  ko_data_added_before_spec                    before results
+18 2026-11-14T15:41  spec_v5_ko_registered_before_run        239  
+19 2026-11-14T15:49  spec_v5_ko_results                      239  
+
+== 2. How the trial count N grew
+first seal (seq 1)                   N = 123
+short-term pocket added (seq 6)      N = 129
+second design registered (seq 11)    N = 200
+Part 2 addition registered (seq 18)  N = 239
+trials in spec_v2.json: {'v1': 129, 'v2_added': 71, 'total_N': 200}
+scored on design span (seq 3): 111 / scored on holdout span (seq 4): 12
+
+== 3. Sealed fingerprints (sha256 of the file bytes)
+spec_v1.json     ledger 4fa144d0da1a4ef8  now 4fa144d0da1a4ef8  same
+spec_v2.json     ledger aac656e666fc16c0  now aac656e666fc16c0  same
+fees_1114.json   ledger 15acea9ba42925d0  now 15acea9ba42925d0  same
+fees_1114b.json  ledger f064ecda0e37d866  now f064ecda0e37d866  same
+engine_v2.py     ledger 5fae6fc71cc515b4  now 5fae6fc71cc515b4  same
+spec_v5_ko.json  ledger 8fb8237403b1e439… now f9b0f5e1bd1033ae…  differs
+  with LF ends   ledger 8fb8237403b1e439… now 8fb8237403b1e439…  same
+  CRLF lines in the file: 178
+spec_v5_ko.sha256 file: 8fb8237403b1e439…
+
+== 4. One character changes the fingerprint
+original     aac656e666fc16c0
+space at end 65c733adfc1c3027
+0.001->0.002 e3f1045483cf7713

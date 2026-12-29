@@ -1,0 +1,30 @@
+10 rendimientos sintéticos: media aritmética 4.4%, media geométrica 3.87% (en cualquier orden)
+
+== 1. Sin retiros, el orden no cambia el resultado
+malos al inicio  tras 10 años  146.2
+malos al final   tras 10 años  146.2
+malos en medio   tras 10 años  146.2
+
+== 2. Con un retiro real de 4%, el orden decide el resultado
+orden            10 años  mínimo gasto total
+malos al inicio     79.2    65.9      43.8
+malos al final     101.7   100.0      43.8
+malos en medio      88.5    77.1      43.8
+malos al inicio frente a malos al final: 22.5 puntos
+
+== 3. Primeros dos años menos hondos (-0.10, -0.04; se bajan los dos últimos para conservar la media)
+media aritmética 4.4%
+malos al inicio 89.9, malos al final 99.2, brecha 9.3 puntos
+
+== 4. Según la tasa de retiro: saldo a los 10 años cuando los años malos llegan primero
+retiro 3%: a los 10 años  95.9, mínimo  68.6
+retiro 4%: a los 10 años  79.2, mínimo  65.9
+retiro 5%: a los 10 años  62.4, mínimo  62.4
+retiro 6%: a los 10 años  45.6, mínimo  45.6
+
+== 5. Tamaño de la reserva en efectivo (receta C: CD91 10 + KTB3 5)
+activos KRW 500M, gasto anual KRW 20M (tasa de retiro 4%)
+reserva KRW 75M = 3.75 años de gasto
+mantener 1 año(s) de gasto toma 4% de los activos
+mantener 2 año(s) de gasto toma 8% de los activos
+mantener 3 año(s) de gasto toma 12% de los activos

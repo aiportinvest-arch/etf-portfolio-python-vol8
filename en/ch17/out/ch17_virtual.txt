@@ -1,0 +1,26 @@
+Overlap validation (monthly returns, annual figures)
+  TIPS virtual(TIP KRW) vs 468370 (clpr only)            36 mo corr  0.951 TE  3.18% stand-in  4.42% real  0.87% gap +3.54pt
+  TIPS virtual(TIP KRW) vs 468370 (+TIP dist share)      36 mo corr  0.953 TE  3.00% stand-in  4.42% real  4.28% gap +0.14pt
+  TIP KRW vs 430500 KIS TIPS ETF (information)           52 mo corr -0.012 TE 11.01% stand-in  2.68% real  3.50% gap -0.82pt
+  KTB10 live series vs 430500 (information)              52 mo corr  0.838 TE  4.34% stand-in  2.59% real  3.50% gap -0.92pt
+  430500 ETF vs its own index KIS TIPS TR (information   52 mo corr  0.954 TE  1.35% stand-in  3.50% real  4.73% gap -1.23pt
+  WTI virtual(USO+hedge carry) vs 261220                 81 mo corr  0.973 TE 13.28% stand-in  9.92% real  7.69% gap +2.23pt
+  Cu virtual(HG=F KRW) vs 160580                         81 mo corr  0.863 TE 10.45% stand-in 17.02% real 14.28% gap +2.74pt
+  Cu virtual(HG=F KRW) vs CPER KRW (information)        179 mo corr  0.982 TE  3.48% stand-in  5.19% real  4.08% gap +1.11pt
+  Cu CPER KRW vs 160580 (information)                    81 mo corr  0.855 TE 10.68% stand-in 16.38% real 14.28% gap +2.10pt
+  CMDTY virtual blend vs real blend                      81 mo corr  0.958 TE  8.95% stand-in 16.75% real 14.63% gap +2.12pt
+  DBC KRW (stand-in) vs real blend (information)         81 mo corr  0.806 TE 18.86% stand-in 17.59% real 14.63% gap +2.97pt
+  DBC KRW vs virtual blend 2007-01..2026-10 (informati  238 mo corr  0.796 TE 15.94% stand-in  4.64% real  2.93% gap +1.71pt
+Switch to real data: 2023-10-19 (inflation-linked), 2020-01-02 (oil/copper data start)
+468370 closing price only, annual gap to stand-in: 3.36pt -> distribution add-back True
+  book check TIPS virtual(TIP KRW) vs 468370 (+TIP di corr 0.953 gap 0.14pt -> same
+  book check CMDTY virtual blend vs real blend        corr 0.958 gap 2.12pt -> same
+  book check DBC KRW (stand-in) vs real blend (inform corr 0.806 gap 2.97pt -> same
+
+Annual return by window (KRW) and share of real data
+  TIPS  design   spliced   7.38%  all stand-in   7.38%  real share   0.0%
+  TIPS  holdout  spliced   3.61%  all stand-in   3.61%  real share   0.0%
+  TIPS  live     spliced   4.45%  all stand-in   4.44%  real share  44.3%
+  CMDTY design   spliced  -1.72%  all stand-in  -0.86%  real share   0.0%
+  CMDTY holdout  spliced  -2.25%  all stand-in  -1.25%  real share   0.0%
+  CMDTY live     spliced  12.84%  all stand-in  16.29%  real share  99.9%

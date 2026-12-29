@@ -1,0 +1,12 @@
+2020: split at the end of 2019, then left alone
+  plan B 100% + short rate   0%: max drawdown -20.36% (2020-02-19 → 2020-03-23)
+  plan B  90% + short rate  10%: max drawdown -18.43% (2020-02-19 → 2020-03-23)
+  plan B  80% + short rate  20%: max drawdown -16.48% (2020-02-19 → 2020-03-23)
+  plan B  70% + short rate  30%: max drawdown -14.50% (2020-02-19 → 2020-03-23)
+Plain multiplication 0.8 × -20.4% = -16.29%
+Short-rate cumulative return in 2020: 0.82%
+Against plan B's −18% budget, the 80% blend is inside
+
+January to October 2026: split at the end of 2025, then left alone
+  plan B 100% + short rate   0%: max drawdown -13.75% (2026-06-22 → 2026-10-26)
+  plan B  80% + short rate  20%: max drawdown -11.20% (2026-06-22 → 2026-10-26)

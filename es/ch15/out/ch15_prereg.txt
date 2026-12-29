@@ -1,0 +1,34 @@
+== 1. Registro y estado en el archivo publicado
+datos al 2026-11-11 / registrado 2026-11-11 / periodo de evaluación 24 meses
+días fuera de muestra 0 / necesarios 504 -> estado recalculado: evaluation pending (el archivo dice: evaluation pending)
+  H1 KODEX200  voltarget max_drawdown           {'target': 0.1, 'lookback_days': 21, 'cap': 1.0, 'cost_bps': 5, 'rebalance': 'daily'}
+  H2 KODEX200  voltarget sharpe_rf0             {'target': 0.1, 'lookback_days': 21, 'cap': 1.0, 'cost_bps': 5, 'rebalance': 'daily'}
+  H3 top10     regime    avg_pairwise_corr_63d  {'vol_window': 63, 'terciles': 'expanding', 'trend_ma': 200}
+Lo exploratorio dentro de muestra va en una clave aparte (exploratory_in_sample)
+  KODEX200   t10: regla +6.6%/a cd -26.8% Sharpe 0.63 | mantener +17.4%/a cd -47.1% Sharpe 0.67  (2020-02-05~2026-11-11)
+  KODEX200   t15: regla +10.2%/a cd -34.0% Sharpe 0.68 | mantener +17.4%/a cd -47.1% Sharpe 0.67  (2020-02-05~2026-11-11)
+  TIGERUS500 t10: regla +12.1%/a cd -12.4% Sharpe 1.14 | mantener +16.0%/a cd -19.3% Sharpe 1.03  (2020-09-09~2026-11-11)
+  TIGERUS500 t15: regla +14.2%/a cd -16.4% Sharpe 1.06 | mantener +16.0%/a cd -19.3% Sharpe 1.03  (2020-09-09~2026-11-11)
+Claves de lo exploratorio: ['t10', 't15'] / research.html:35 agrega la fila de mantener para la clave t40 -> ausente
+
+== 2. Texto de pantalla y parámetros registrados
+res.h.H1: cifras en el texto [('40', '%')]
+res.h.H3: cifras en el texto [('90', ' días')]
+registrado: H1 target = 0.1 / H3 vol_window = 63
+
+== 3. Registro en el código (pipeline/registry_etf.json) y en el archivo publicado
+archivo fuente:    2026-09-15 ['SPY', 'SPY', 'top10']
+archivo publicado: 2026-11-11 ['KODEX200', 'KODEX200', 'top10']
+mismo registro: False
+
+== 4. Fuga 1, valores: la expresión de derive_etf.py:414 (último precio inventado 241.93)
+expresión: (?<![\d.])(241\.93|242\.0+)(?![\d])
+{"cur_dd":-0.432}    pasa
+{"x":241.93}         detectado como fuga
+{"x":242.0}          detectado como fuga
+{"x":1241.93}        pasa
+{"x":241.935}        pasa
+{"x":242}            pasa
+
+== 5. Fuga 2, nombres: claves vetadas de build.py:117 sobre los data/etf/*.json publicados
+16 archivos, 0 claves vetadas []

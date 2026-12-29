@@ -1,0 +1,21 @@
+== 1. Seven synthetic p-values (one missing)
+   raw p    node  python  below 5%?
+   0.004   0.024   0.024  yes
+   0.011   0.055   0.055  no
+   0.020   0.080   0.080  no
+   0.030   0.090   0.090  no
+   0.045   0.090   0.090  no
+   0.200   0.200   0.200  no
+    none    null    None
+node and python agree: True
+
+== 2. Research screen family: weekday + month tests (data/etf/seasonality.json)
+Method written by the batch in the public file: no multiple-testing correction applied — read p-values with caution
+KODEX200: 5 tests with a value, smallest p 0.277, smallest corrected p 1.000, below 5%: 0
+TIGERUS500: 5 tests with a value, smallest p 0.027, smallest corrected p 0.135, below 5%: 0
+
+== 3. N tests with no real effect, judged at 5%
+N =   5: chance 'passes' on average  0.25, probability of at least one 0.2262, Bonferroni threshold 0.010000
+N =  12: chance 'passes' on average  0.60, probability of at least one 0.4596, Bonferroni threshold 0.004167
+N = 239: chance 'passes' on average 11.95, probability of at least one 1.0000, Bonferroni threshold 0.000209
+At N = 239, P(chance passes <= k) first exceeds 95% at k = 18

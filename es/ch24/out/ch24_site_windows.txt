@@ -1,0 +1,11 @@
+Datos mensuales: 2020-02 a 2026-10 (81 meses); diarios al 2026-11-11
+  A: 6 ETF, total 100%, ventana 2022-01 a 2026-10 (58 m), último en cotizar GOLDKRX (2022-01)
+  B: 7 ETF, total 100%, ventana 2023-07 a 2026-10 (40 m), último en cotizar TIGERDIV (2023-07)
+  C: 9 ETF, total 100%, ventana 2023-07 a 2026-10 (40 m), último en cotizar TIGERDIV (2023-07)
+  D: 6 ETF, total 100%, ventana 2022-01 a 2026-10 (58 m), último en cotizar GOLDKRX (2022-01)
+
+ETF con historia corta (meta.short_history, días hábiles): {'KODEXSEC2X': 114, 'KODEXHYNIX2X': 114}
+Nota de método de la estacionalidad (seasonality.json):
+  bootstrap of de-meaned returns, 10,000 draws, two-sided, seed 7; no multiple-testing correction applied — read p-values with caution
+Inicio de la nota de fuente de datos (meta.attribution):
+  Derived statistics computed from daily ETF closing prices. Source: Financial Services Commission, Securities Product Price Information (data.go.kr), P

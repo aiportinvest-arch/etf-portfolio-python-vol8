@@ -1,0 +1,28 @@
+Plan and code    Budget  Daily MDD: design holdout live   Annual return: holdout live (with fund costs: holdout/live)
+A  AREV-O0-SR20   -25%    -15.8%    -14.4%     -20.7%     12.33%      16.22%  (12.29%/16.20%)
+   verdict: within budget in all three periods | c1 = True pass = True
+B  BREV-O0-S0     -18%    -14.3%    -12.3%     -20.4%     10.59%      14.34%  (10.55%/14.32%)
+   verdict: live over by 2.4 pt | c1 = False pass = False
+C  CREV-O0-S0     -12%    -10.1%     -5.4%     -14.1%      7.20%       9.51%  (7.16%/9.50%)
+   verdict: live over by 2.1 pt | c1 = False pass = False
+D  D2-O0-S0       -15%    -11.0%    -11.6%     -16.9%     10.01%      12.43%  (9.85%/12.40%)
+   verdict: live over by 1.9 pt | c1 = False pass = False
+
+Fixed mixes: daily max drawdown / month-end max drawdown (gap)
+  C50   design -15.5%/-10.4% (5.1 pt)  holdout -7.4%/-5.4% (1.9 pt)  live -16.5%/-11.4% (5.1 pt)
+  C60   design -18.8%/-13.8% (5.0 pt)  holdout -9.2%/-6.9% (2.3 pt)  live -19.4%/-12.5% (6.9 pt)
+  C70   design -21.9%/-17.1% (4.9 pt)  holdout -11.0%/-8.4% (2.6 pt)  live -22.3%/-13.7% (8.6 pt)
+  C75   design -23.5%/-18.7% (4.8 pt)  holdout -11.9%/-9.1% (2.8 pt)  live -23.7%/-14.3% (9.4 pt)
+  C80   design -25.1%/-20.3% (4.8 pt)  holdout -12.8%/-9.8% (3.0 pt)  live -25.1%/-14.9% (10.2 pt)
+  C100  design -31.9%/-26.6% (5.2 pt)  holdout -16.3%/-12.7% (3.6 pt)  live -30.6%/-18.4% (12.2 pt)
+
+80% stocks, live: daily max drawdown -25.1% (peak 2020-02-19 -> low 2020-03-23, 23 trading days), month-end -14.9%
+  annual return over the same period 15.5%
+  month-end value of the month with the low (2020-03) versus the daily peak -17.0%
+  Plan D holdout annual return: trading costs only 10.0100%, with fund costs 9.8545%
+
+Live-period drawdown spells that broke the budget on daily values
+  A budget -25%: none
+  B budget -18%: low 2020-03-23 -20.4%
+  C budget -12%: low 2020-03-23 -14.1%
+  D budget -15%: low 2020-03-23 -16.9%; low 2026-10-26 -16.7%

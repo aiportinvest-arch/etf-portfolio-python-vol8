@@ -1,0 +1,26 @@
+1) Proxy overlap check (information-only rows excluded)
+  TIPS virtual(TIP KRW) vs 468370 (clpr only)       36 mo  corr 0.951  TE  3.2%  return proxy  4.42% real  0.87%  gap +3.54%p
+  TIPS virtual(TIP KRW) vs 468370 (+TIP dist share)  36 mo  corr 0.953  TE  3.0%  return proxy  4.42% real  4.28%  gap +0.14%p
+  WTI virtual(USO+hedge carry) vs 261220            81 mo  corr 0.973  TE 13.3%  return proxy  9.92% real  7.69%  gap +2.23%p
+  Cu virtual(HG=F KRW) vs 160580                    81 mo  corr 0.863  TE 10.4%  return proxy 17.02% real 14.28%  gap +2.74%p
+  CMDTY virtual blend vs real blend                 81 mo  corr 0.958  TE  8.9%  return proxy 16.75% real 14.63%  gap +2.12%p
+
+  Effect of the commodity proxy gap of 2.12 points on a portfolio (slot weight x gap):
+    slot weight  2.0% -> per year 0.042%p
+    slot weight  5.0% -> per year 0.106%p
+    slot weight  7.5% -> per year 0.159%p
+    slot weight 10.0% -> per year 0.212%p
+
+2) Static mixes: max drawdown, daily / month-end (%)
+  A C80  design  -25.1/ -20.3  holdout  -12.8/  -9.8  live  -25.1/ -14.9
+  B C75  design  -23.5/ -18.7  holdout  -11.9/  -9.1  live  -23.7/ -14.3
+  C C50  design  -15.5/ -10.4  holdout   -7.4/  -5.4  live  -16.5/ -11.4
+  D C70  design  -21.9/ -17.1  holdout  -11.0/  -8.4  live  -22.3/ -13.7
+  A C100 design  -31.9/ -26.6  holdout  -16.3/ -12.7  live  -30.6/ -18.4
+  B C60  design  -18.8/ -13.8  holdout   -9.2/  -6.9  live  -19.4/ -12.5
+  Month-end shallower than daily by: min 1.9 points, max 12.2 points
+
+3) Gap by period (month-end minus daily, points)
+  design 2007-14      mean  5.0  min  4.8  max  5.2
+  holdout 2015-19     mean  2.7  min  1.9  max  3.6
+  live 2020-Oct 2026  mean  8.7  min  5.1  max 12.2

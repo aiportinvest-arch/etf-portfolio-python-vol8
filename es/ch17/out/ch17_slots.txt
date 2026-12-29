@@ -1,0 +1,28 @@
+Satélite encendido (%, pesos realmente mantenidos)
+mezcla         Acc  BonoL  BonoM  BonoI    Oro    Mat   Efec   REIT  Mixto  total llenas
+Receta A      80.0   12.0    0.0    0.0    8.0    0.0    0.0    0.0    0.0  100.0    3
+Variante A    80.0    6.4    4.0    3.2    4.0    2.4    0.0    0.0    0.0  100.0    6
+Receta B      75.0   15.0    0.0    0.0   10.0    0.0    0.0    0.0    0.0  100.0    3
+Variante B    75.0    8.0    5.0    4.0    5.0    3.0    0.0    0.0    0.0  100.0    6
+Receta C      40.0   30.0    5.0    0.0   10.0    0.0   10.0    5.0    0.0  100.0    5
+Receta D-2    60.0    0.0    0.0    0.0   10.0    0.0    5.0    0.0   25.0  100.0    3
+Variante D    60.0   14.0   10.0    2.0    6.0    2.0    6.0    0.0    0.0  100.0    7
+Clásica 5     30.0   40.0   15.0    0.0    7.5    7.5    0.0    0.0    0.0  100.0    5
+Clásica 7     30.0   25.0   15.0   10.0    7.5    7.5    5.0    0.0    0.0  100.0    7
+
+Satélite apagado (%, pesos realmente mantenidos)
+mezcla         Acc  BonoL  BonoM  BonoI    Oro    Mat   Efec   REIT  Mixto  total llenas
+Receta A      60.0   12.0    0.0    0.0    8.0    0.0   20.0    0.0    0.0  100.0    4
+Variante A    60.0    6.4    4.0    3.2    4.0    2.4   20.0    0.0    0.0  100.0    7
+Receta B      60.0   15.0    0.0    0.0   10.0    0.0   15.0    0.0    0.0  100.0    4
+Variante B    60.0    8.0    5.0    4.0    5.0    3.0   15.0    0.0    0.0  100.0    7
+Receta C      40.0   30.0    5.0    0.0   10.0    0.0   10.0    5.0    0.0  100.0    5
+Receta D-2    45.0   25.0    0.0    0.0   10.0    0.0   20.0    0.0    0.0  100.0    4
+Variante D    45.0   14.0   10.0    2.0    6.0    2.0   21.0    0.0    0.0  100.0    7
+Clásica 5     30.0   40.0   15.0    0.0    7.5    7.5    0.0    0.0    0.0  100.0    5
+Clásica 7     30.0   25.0   15.0   10.0    7.5    7.5    5.0    0.0    0.0  100.0    7
+
+Variante A, especificación: {'US_EQ': 43.75, 'NQ': 18.75, 'KR_EQ': 12.5, 'KTB10': 8.0, 'KTB3': 5.0, 'TIPS': 4.0, 'GOLD': 5.0, 'CMDTY': 3.0}
+Receta A, especificación: {'US_EQ': 43.75, 'NQ': 18.75, 'KR_EQ': 12.5, 'KTB10': 15.0, 'GOLD': 10.0}
+Acciones en la especificación: receta A 75.0, variante A 75.0
+Acciones mantenidas con satélite encendido: receta A 80.0, variante A 80.0

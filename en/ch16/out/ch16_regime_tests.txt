@@ -1,0 +1,29 @@
+Data as of 2026-11-11 / horizon keys and trading days: {'7': 5, '30': 21, '90': 63} / walk-forward horizon: 21 trading days
+
+== 1. Asset x horizon x regime tests and |z| >= 1.96 'signals'
+143 tests, 2 signals; with no effect, 5% gives 7.2 on average
+  TIGERUS500  h= 5 mixed_stormy n= 171 neff= 34 up 0.404 all 0.595 z=-2.27 p=0.0231
+  KODEXGOLD   h= 5 mixed_stormy n= 106 neff= 21 up 0.321 all 0.543 z=-2.04 p=0.0412
+
+== 2. The same family after Holm correction
+Tests still below 5%: 0 (smallest raw p 0.02313, corrected 1.0000)
+
+== 3. Walk-forward results (21 trading days)
+  KODEX200    n=1080 neff= 51 hit 0.545 baseline 0.524 z=+0.30 signal=False
+  TIGERUS500  n= 916 neff= 43 hit 0.624 baseline 0.622 z=+0.03 signal=False
+  KODEXNQ100  n= 774 neff= 36 hit 0.625 baseline 0.667 z=-0.50 signal=False
+  TIGERNQ100  n= 988 neff= 47 hit 0.567 baseline 0.641 z=-1.01 signal=False
+  TIGERDIV    n= 255 neff= 12 hit 0.608 baseline 0.612 z=-0.03 signal=False
+  KODEXGOLD   n=1089 neff= 51 hit 0.528 baseline 0.547 z=-0.28 signal=False
+  KODEXUSD    n=1079 neff= 51 hit 0.615 baseline 0.624 z=-0.12 signal=False
+  TIGER200    n=1080 neff= 51 hit 0.517 baseline 0.527 z=-0.15 signal=False
+
+== 4. Overlapping samples: up share 0.62 vs. 0.55 overall, n samples counted as h-day returns
+  n= 600 h= 1: effective n  600, z = 3.45  signal
+  n= 600 h= 5: effective n  120, z = 1.54  no signal
+  n= 600 h=21: effective n   28, z = 0.74  no signal
+  n= 600 h=63: effective n    9, z = 0.42  no signal
+  n=6000 h= 1: effective n 6000, z = 10.90  signal
+  n=6000 h= 5: effective n 1200, z = 4.87  signal
+  n=6000 h=21: effective n  285, z = 2.38  signal
+  n=6000 h=63: effective n   95, z = 1.37  no signal

@@ -1,0 +1,22 @@
+Daily maximum drawdown -24.4%
+21 month-end positions: month-end is shallower by min 2.1 pt, mean 5.6 pt, max 9.7 pt
+rank  depth  to low  recovery under water
+  1  -24.4%      24      145   169
+  2  -16.6%     132      590   722
+  3  -13.4%      50       46    96
+  4   -8.2%      47       32    79
+  5   -7.0%      85       17   102
+
+By crash length (same seed), how much shallower month-end is: min/mean/max points
+crash   5 days: daily -31.7%   0.7 /  9.0 / 17.6
+crash  23 days: daily -24.4%   2.1 /  5.6 /  9.7
+crash  60 days: daily -31.4%   0.5 /  5.7 /  9.2
+crash 120 days: daily -44.9%   1.1 /  4.6 /  7.9
+
+Gain needed to win back a drawdown
+ -10% -> +11.1%
+ -20% -> +25.0%
+ -25% -> +33.3%
+ -36% -> +56.2%
+ -47% -> +88.7%
+ -50% -> +100.0%

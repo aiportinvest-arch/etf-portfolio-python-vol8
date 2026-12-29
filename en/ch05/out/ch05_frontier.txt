@@ -1,0 +1,14 @@
+Names: KODEX200, TIGERUS500, KODEXGOLD, KODEXUSD | series length: {'KODEX200': 504, 'TIGERUS500': 504, 'KODEXGOLD': 504, 'KODEXUSD': 504}
+Lowest risk (1y): weights 3% / 7% / 14% / 75%, return -0.3%, volatility 7.8%, ratio -0.04
+  Risk shares 3% / 7% / 19% / 71%
+Best ratio (1y): weights 94% / 0% / 1% / 4%, return +54.4%, volatility 58.8%, ratio 0.93
+
+Names meeting the 2-year (=504 days) condition: none -> under two, the screen shows only a notice
+
+Moving the end of the window (same 252-day length)
+  ends   0 days ago: lowest risk 3% / 7% / 14% / 75% | best ratio 94% / 0% / 1% / 4% (ratio 0.93)
+  ends  21 days ago: lowest risk 6% / 5% / 11% / 78% | best ratio 29% / 29% / 1% / 41% (ratio 1.54)
+  ends  63 days ago: lowest risk 6% / 5% / 11% / 78% | best ratio 13% / 20% / 10% / 57% (ratio 2.34)
+  ends 126 days ago: lowest risk 12% / 2% / 8% / 78% | best ratio 27% / 10% / 0% / 63% (ratio 4.73)
+  ends 189 days ago: lowest risk 17% / 1% / 9% / 74% | best ratio 35% / 1% / 23% / 42% (ratio 4.80)
+  ends 251 days ago: lowest risk 23% / 1% / 7% / 69% | best ratio 28% / 1% / 20% / 51% (ratio 3.92)

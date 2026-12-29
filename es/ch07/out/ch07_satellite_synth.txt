@@ -1,0 +1,16 @@
+[fuerza de tendencia rho = 0.0] media mensual del mercado +0.58%, volatilidad mensual 3.84%
+  regla del satélite           | solo: rend.  rot.  caída máx | núcl. 80+sat. 20: rend. rot. caída
+  iguales (los 27, mantener)   |   +5.2%   0.00  -25.4%    |   +6.7%   0.00  -27.6%
+  3 mejores, mensual           |   +1.9%   4.12  -37.5%    |   +6.1%   0.82  -30.0%
+  2 mejores, trim., régimen    |   -0.3%   1.92  -25.8%    |   +5.7%   0.38  -24.7%
+  (solo núcleo: índice de mercado)                              |   +7.0%   0.00  -28.2%
+  meses con régimen encendido: 73/132 (55%)
+
+[fuerza de tendencia rho = 0.3] media mensual del mercado +0.83%, volatilidad mensual 3.99%
+  regla del satélite           | solo: rend.  rot.  caída máx | núcl. 80+sat. 20: rend. rot. caída
+  iguales (los 27, mantener)   |   +7.8%   0.00  -28.7%    |   +9.8%   0.00  -31.4%
+  3 mejores, mensual           |   +4.0%   4.09  -40.3%    |   +9.1%   0.82  -33.7%
+  2 mejores, trim., régimen    |   +2.7%   1.74  -26.9%    |   +8.9%   0.35  -26.8%
+  (solo núcleo: índice de mercado)                              |  +10.2%   0.00  -32.4%
+  meses con régimen encendido: 72/132 (55%)
+

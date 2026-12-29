@@ -1,0 +1,28 @@
+Satellite on (%, weights actually held)
+mix         Stock LongBd  MidBd  InfBd   Gold  Cmdty   Cash   REIT  Mixed  total filled
+A plan       80.0   12.0    0.0    0.0    8.0    0.0    0.0    0.0    0.0  100.0    3
+A variant    80.0    6.4    4.0    3.2    4.0    2.4    0.0    0.0    0.0  100.0    6
+B plan       75.0   15.0    0.0    0.0   10.0    0.0    0.0    0.0    0.0  100.0    3
+B variant    75.0    8.0    5.0    4.0    5.0    3.0    0.0    0.0    0.0  100.0    6
+C plan       40.0   30.0    5.0    0.0   10.0    0.0   10.0    5.0    0.0  100.0    5
+D-2 plan     60.0    0.0    0.0    0.0   10.0    0.0    5.0    0.0   25.0  100.0    3
+D variant    60.0   14.0   10.0    2.0    6.0    2.0    6.0    0.0    0.0  100.0    7
+Classic 5    30.0   40.0   15.0    0.0    7.5    7.5    0.0    0.0    0.0  100.0    5
+Classic 7    30.0   25.0   15.0   10.0    7.5    7.5    5.0    0.0    0.0  100.0    7
+
+Satellite off (%, weights actually held)
+mix         Stock LongBd  MidBd  InfBd   Gold  Cmdty   Cash   REIT  Mixed  total filled
+A plan       60.0   12.0    0.0    0.0    8.0    0.0   20.0    0.0    0.0  100.0    4
+A variant    60.0    6.4    4.0    3.2    4.0    2.4   20.0    0.0    0.0  100.0    7
+B plan       60.0   15.0    0.0    0.0   10.0    0.0   15.0    0.0    0.0  100.0    4
+B variant    60.0    8.0    5.0    4.0    5.0    3.0   15.0    0.0    0.0  100.0    7
+C plan       40.0   30.0    5.0    0.0   10.0    0.0   10.0    5.0    0.0  100.0    5
+D-2 plan     45.0   25.0    0.0    0.0   10.0    0.0   20.0    0.0    0.0  100.0    4
+D variant    45.0   14.0   10.0    2.0    6.0    2.0   21.0    0.0    0.0  100.0    7
+Classic 5    30.0   40.0   15.0    0.0    7.5    7.5    0.0    0.0    0.0  100.0    5
+Classic 7    30.0   25.0   15.0   10.0    7.5    7.5    5.0    0.0    0.0  100.0    7
+
+A variant, spec weights: {'US_EQ': 43.75, 'NQ': 18.75, 'KR_EQ': 12.5, 'KTB10': 8.0, 'KTB3': 5.0, 'TIPS': 4.0, 'GOLD': 5.0, 'CMDTY': 3.0}
+A plan, spec weights: {'US_EQ': 43.75, 'NQ': 18.75, 'KR_EQ': 12.5, 'KTB10': 15.0, 'GOLD': 10.0}
+Stock total in the spec: A plan 75.0, A variant 75.0
+Stock total held with satellite on: A plan 80.0, A variant 80.0

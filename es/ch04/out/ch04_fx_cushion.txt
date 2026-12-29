@@ -1,0 +1,17 @@
+Crisis | caída en USD | caída en KRW | colchón | libro (USD/KRW) | cotejo
+crisis financiera 2008 | -55.2% | -27.9% | 27.2 pp | -55.2/-27.9 | igual
+desplome COVID 2020 | -33.7% | -30.2% | 3.6 pp | -33.7/-30.2 | igual
+alzas de tasas 2022 | -24.5% | -17.6% | 6.9 pp | -24.5/-17.6 | igual
+
+Fechas de pico y piso y movimiento del USD/KRW entre ellas (tramo de la caída en USD)
+crisis financiera 2008: pico USD 2007-10-09 -> piso 2009-03-09, USD/KRW 917 -> 1,548 (+68.8%)
+    pico KRW 2008-05-15 -> piso 2009-03-09
+desplome COVID 2020: pico USD 2020-02-19 -> piso 2020-03-23, USD/KRW 1,190 -> 1,254 (+5.4%)
+    pico KRW 2020-02-19 -> piso 2020-03-23
+alzas de tasas 2022: pico USD 2022-01-03 -> piso 2022-10-12, USD/KRW 1,188 -> 1,431 (+20.5%)
+    pico KRW 2022-01-04 -> piso 2022-06-16
+
+Debilidad del won necesaria si pico y piso cayeran los mismos días = (1+caída KRW)/(1+caída USD)-1
+crisis financiera 2008: +60.8%
+desplome COVID 2020: +5.4%
+alzas de tasas 2022: +9.1%

@@ -1,0 +1,32 @@
+Meses evaluados: 238; meses en que el encendido difiere del motor de pruebas: 0
+Diseño 2007-2014   meses encendido  64/ 96 (67%)
+Reserva 2015-2019  meses encendido  48/ 60 (80%)
+En vivo 2020-2026.10 meses encendido  58/ 82 (71%)
+Todo               meses encendido 170/238 (71%)
+
+Por qué hubo meses apagados (meses que fallan cada condición, con traslapes)
+  bajo la media de 200 días 50, 12-1 negativo 39, volatilidad de 60 días 25% o más 28
+Rachas encendidas: 16 (media 10.6 meses), apagadas: 15 (media 4.5 meses)
+
+Los dos puestos elegidos cada trimestre (solo meses encendidos)
+  SOX+TECH     37 meses
+  KR_EQ+SOX    31 meses
+  NQ+SOX       29 meses
+  NQ+TECH      21 meses
+  KR_EQ+NQ     16 meses
+  KR_EQ+TECH   9 meses
+  GROW+SOX     9 meses
+  GROW+NQ      8 meses
+  GROW+KR_EQ   5 meses
+  GROW+TECH    5 meses
+
+Últimos seis meses
+  2026-05-29 on=True  condiciones(200d,12-1,vol)=True True  True   satélite=KR_EQ+SOX
+  2026-06-30 on=True  condiciones(200d,12-1,vol)=True True  True   satélite=KR_EQ+SOX
+  2026-07-31 on=True  condiciones(200d,12-1,vol)=True True  True   satélite=KR_EQ+SOX
+  2026-08-31 on=True  condiciones(200d,12-1,vol)=True True  True   satélite=KR_EQ+SOX
+  2026-09-30 on=True  condiciones(200d,12-1,vol)=True True  True   satélite=KR_EQ+SOX
+  2026-10-30 on=True  condiciones(200d,12-1,vol)=True True  True   satélite=KR_EQ+SOX
+
+Al cierre del 2026-10-30: on=True, puntajes KR_EQ +50.0%, SOX +44.3%, TECH +17.9%, NQ +6.4%, GROW -3.1%
+Dos puestos para el próximo trimestre: KR_EQ+SOX

@@ -1,0 +1,32 @@
+Months judged: 238; months where the on/off call differs from the test engine: 0
+Design 2007-2014   months on  64/ 96 (67%)
+Holdout 2015-2019  months on  48/ 60 (80%)
+Live 2020-2026.10  months on  58/ 82 (71%)
+All                months on 170/238 (71%)
+
+Why months were off (months failing each condition, overlaps included)
+  below 200-day average 50, 12-1 return negative 39, 60-day volatility 25% or more 28
+On spells: 16 (average 10.6 months), off spells: 15 (average 4.5 months)
+
+The two slots picked each quarter (months on only)
+  SOX+TECH     37 months
+  KR_EQ+SOX    31 months
+  NQ+SOX       29 months
+  NQ+TECH      21 months
+  KR_EQ+NQ     16 months
+  KR_EQ+TECH   9 months
+  GROW+SOX     9 months
+  GROW+NQ      8 months
+  GROW+KR_EQ   5 months
+  GROW+TECH    5 months
+
+Last six months
+  2026-05-29 on=True  conditions(200d,12-1,vol)=True True  True   satellite=KR_EQ+SOX
+  2026-06-30 on=True  conditions(200d,12-1,vol)=True True  True   satellite=KR_EQ+SOX
+  2026-07-31 on=True  conditions(200d,12-1,vol)=True True  True   satellite=KR_EQ+SOX
+  2026-08-31 on=True  conditions(200d,12-1,vol)=True True  True   satellite=KR_EQ+SOX
+  2026-09-30 on=True  conditions(200d,12-1,vol)=True True  True   satellite=KR_EQ+SOX
+  2026-10-30 on=True  conditions(200d,12-1,vol)=True True  True   satellite=KR_EQ+SOX
+
+At the 2026-10-30 close: on=True, scores KR_EQ +50.0%, SOX +44.3%, TECH +17.9%, NQ +6.4%, GROW -3.1%
+Two slots for the next quarter: KR_EQ+SOX

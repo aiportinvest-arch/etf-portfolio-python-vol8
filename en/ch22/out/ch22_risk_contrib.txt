@@ -1,0 +1,32 @@
+Data as of: risk 2026-11-11, corr 2026-11-11
+
+[D (D-2)] badge: risky 70% (within the cap), volatility 15.1%, stress on KRW 100m: KRW -9.86m
+  TIGERUS500  weight  30%  vol365 13.7%  risk share 22.4%
+  MSCIDM      weight  15%  vol365 13.9%  risk share 11.4%
+  KODEXNQ100  weight  15%  vol365 19.5%  risk share 17.4%
+  GOLDKRX     weight  10%  vol365 30.9%  risk share 10.3%
+  MIX5050     weight  25%  vol365 28.1%  risk share 38.5%
+  CD91        weight   5%  vol365  0.2%  risk share  0.0%
+  stock slots, total risk share 51.3%
+
+[D-1 (edited by hand)] badge: risky 70% (within the cap), volatility 10.4%, stress on KRW 100m: KRW -8.73m
+  TIGERUS500  weight  30%  vol365 13.7%  risk share 36.2%
+  MSCIDM      weight  15%  vol365 13.9%  risk share 18.1%
+  KODEXNQ100  weight  15%  vol365 19.5%  risk share 25.1%
+  GOLDKRX     weight  10%  vol365 30.9%  risk share 16.8%
+  KTB10       weight  20%  vol365  7.2%  risk share  3.9%
+  CD91        weight  10%  vol365  0.2%  risk share  0.0%
+  stock slots, total risk share 79.4%
+
+[A] badge: risky 88% (over the 70% cap by 18%), volatility 22.2%, stress on KRW 100m: KRW -11.87m
+  TIGERUS500  weight  35%  vol365 13.7%  risk share 14.9%
+  KODEXNQ100  weight  15%  vol365 19.5%  risk share 11.4%
+  K200TR      weight  20%  vol365 61.2%  risk share 50.0%
+  KTB10       weight  12%  vol365  7.2%  risk share  0.8%
+  GOLDKRX     weight   8%  vol365 30.9%  risk share  4.8%
+  TIGERSEMI   weight  10%  vol365 44.9%  risk share 18.0%
+  stock slots, total risk share 94.3%
+
+vol365 and main correlations of the bond-mixed ETF and the 10-year bond (m365, else m90):
+  MIX5050  vol365 28.1%, corr TIGERUS500 +0.44, KODEXNQ100 +0.64, K200TR +0.96
+  KTB10    vol365 7.2%, corr TIGERUS500 +0.10, KODEXNQ100 +0.09, K200TR +0.19

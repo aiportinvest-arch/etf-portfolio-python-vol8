@@ -1,0 +1,35 @@
+== 1. Annual return / daily max drawdown / volatility, three spans (KRW, after costs, pre-tax)
+All-weather + cash 15  ret 8.8% / 7.2% / 9.5%  dMDD -10.1% / -5.4% / -14.1%  vol 10.3% / 5.7% / 7.9%  CER 8.0%  turnover 0.24
+Same + vol target      ret 7.5% / 6.7% / 7.4%  dMDD -6.9% / -5.4% / -14.1%  vol 6.6% / 5.4% / 6.7%  CER 6.8%  turnover 0.97
+Static 50% stocks      ret 8.0% / 7.2% / 10.0%  dMDD -15.5% / -7.4% / -16.5%  vol 9.5% / 5.8% / 9.6%  CER 7.7%  turnover 0.22
+Static 40% stocks      ret 7.6% / 6.4% / 8.2%  dMDD -12.2% / -5.5% / -13.5%
+Mean stock share 40/40/40%, live CER 8.47% vs static 40% 7.32%
+All-weather annual return over static 40% (%p): +1.20 / +0.80 / +1.30
+Live longest stretch below a peak 493 days, month-end MDD -10.6%
+Spans over the -12% budget: ['live']  tests 1/2/3: XOX  adopted: False
+
+== 2. March 2020: fall and recovery (daily path)
+All-weather + cash 15  peak 2020-02-21 -> low 2020-03-23 -14.1%, recovered 2020-06-05 (52 days)
+Same + vol target      peak 2020-02-21 -> low 2020-03-23 -14.1%, recovered 2021-03-26 (255 days)
+Static 50% stocks      peak 2020-02-19 -> low 2020-03-23 -16.5%, recovered 2020-07-15 (79 days)
+
+== 3. After-tax annual return and end value by account (KRW 10 million lump sum)
+pretax             7.28% / 9.50%  end KRW 18.59M, tax KRW 0.00M
+general            6.31% / 8.30%  end KRW 17.25M, tax KRW 1.15M
+us_direct          6.76% / 8.81%  end KRW 17.81M, tax KRW 0.65M
+ISA                6.94% / 8.93%  end KRW 17.94M, tax KRW 0.65M
+pension_credit132  7.88% / 9.64%  end KRW 18.76M, tax KRW 1.02M
+pension_credit165  8.32% / 9.90%  end KRW 19.06M, tax KRW 1.02M
+pension_no_credit  6.92% / 9.09%  end KRW 18.12M, tax KRW 0.47M
+
+== 4. Fees and all-in cost (spec/fees_1114b.json, % a year)
+TIGERUS500   20%  fee 0.0068  all-in 0.098
+TIGERDIV     10%  fee 0.0100  all-in 0.109
+K200TR       10%  fee 0.0500  all-in 0.099
+KTB10        20%  fee 0.0500  all-in 0.083
+UST30H       10%  fee 0.0500  all-in 0.134
+GOLDKRX      10%  fee 0.1900  all-in 0.425
+REITKR        5%  fee 0.0800  all-in 0.139
+CD91         10%  fee 0.0300  all-in 0.051
+KTB3          5%  fee 0.1500  all-in 0.175
+Total: fee 0.056% a year, all-in 0.134% a year

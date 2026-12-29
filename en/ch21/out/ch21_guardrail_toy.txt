@@ -1,0 +1,16 @@
+Synthetic path: geometric mean 5.62% a year, first 3 years -22.3%
+
+[Bad order (falls first)]
+  Fixed real: ruined in year 21, low   0.0
+    real spending 5.00 to 5.00, 30-year total  105.0, cuts 0, raises 0
+  Guardrail : real end   44.1, low  44.1
+    real spending 2.66 to 5.00, 30-year total   94.6, cuts 6, raises 0
+
+[Same returns reversed (falls last)]
+  Fixed real: real end   30.5, low  30.5
+    real spending 5.00 to 5.00, 30-year total  150.0, cuts 0, raises 0
+  Guardrail : real end   44.9, low  44.9
+    real spending 3.65 to 5.00, 30-year total  136.4, cuts 3, raises 0
+
+Bad order with guardrail, real spending by year (first 12):
+  5.00 4.50 4.05 3.65 3.65 3.28 3.28 3.28 3.28 3.28 3.28 3.28

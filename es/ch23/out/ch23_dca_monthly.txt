@@ -1,0 +1,9 @@
+[TIGERUS500, 12 meses] datos 2020-09 a 2026-10: escalonada arriba en 16% de 63 meses de inicio
+  KRW mediana: de golpe 14,344,796, escal. 13,243,182 | pct 10: de golpe 12,151,715, escal. 11,848,301 | peor: de golpe 10,064,146, escal. 10,821,403
+  Meses de inicio en que ganó la escalonada: 2021-11, 2021-12, 2022-01, 2022-02, 2022-04, 2022-05, 2022-08, 2022-09, 2022-11, 2025-01
+[TIGERUS500, 36 meses] datos 2020-09 a 2026-10: escalonada arriba en 0% de 39 meses de inicio
+  KRW mediana: de golpe 18,964,847, escal. 15,974,743 | pct 10: de golpe 17,384,918, escal. 14,430,247 | peor: de golpe 16,910,704, escal. 13,264,680
+[KODEX200, 12 meses] datos 2020-02 a 2026-10: escalonada arriba en 37% de 70 meses de inicio
+  KRW mediana: de golpe 13,090,760, escal. 12,594,783 | pct 10: de golpe 10,062,034, escal. 10,692,983 | peor: de golpe 8,440,664, escal. 9,471,540
+
+Control con node (TIGERUS500, 12 meses): 63 inicios, proporción ganada 0.1587 / Python 0.1587, mayor brecha de cuantiles 0.00e+00

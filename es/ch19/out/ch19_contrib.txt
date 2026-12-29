@@ -1,0 +1,38 @@
+[Aporte anual (pp)]
+                              acc largos medios   infl    oro    mat   efec   suma    NAV
+  diseño  Receta A           9.30   0.83      —      —   0.99      —   0.23  11.34  10.62
+  diseño  Variante           9.30   0.45   0.19   0.27   0.49   0.10   0.23  11.03  10.26
+  diseño  Variante sin sat   9.39   0.56   0.24   0.34   0.62   0.12      —  11.28  10.29
+  reserva Receta A          11.56   0.46      —      —   0.53      —   0.06  12.61  12.33
+  reserva Variante          11.56   0.25   0.09   0.13   0.27  -0.01   0.06  12.34  12.01
+  reserva Variante sin sat  10.10   0.31   0.11   0.16   0.33  -0.01      —  11.00  10.74
+  en vivo Receta A          14.54   0.02      —      —   1.37      —   0.14  16.06  16.22
+  en vivo Variante          14.54   0.01   0.07   0.15   0.68   0.37   0.14  15.96  16.10
+  en vivo Variante sin sat  14.60   0.01   0.08   0.19   0.86   0.46      —  16.19  16.51
+
+[Aporte en el episodio de caída máxima (pp)]
+                              acc largos medios   infl    oro    mat   efec   suma    NAV
+  diseño  Receta A         -17.87   0.06      —      —   1.67      —   0.53 -15.61 -15.79
+  diseño  Variante         -17.86   0.04   0.14   0.97   0.83  -1.32   0.53 -16.67 -16.74
+  diseño  Variante sin sat -21.97   0.05   0.18   1.24   1.05  -1.67      — -21.11 -21.15
+  reserva Receta A         -16.03   0.40      —      —   0.49      —   0.03 -15.12 -14.42
+  reserva Variante         -16.05   0.21   0.03  -0.00   0.25  -0.56   0.03 -16.10 -15.26
+  reserva Variante sin sat -14.49   0.26   0.04  -0.00   0.30  -0.70      — -14.58 -13.84
+  en vivo Receta A         -21.27   0.30      —      —  -1.41      —   0.00 -22.39 -20.68
+  en vivo Variante         -21.64  -0.13  -0.00   0.18   0.06  -1.03   0.02 -22.55 -20.96
+  en vivo Variante sin sat -23.81  -0.17  -0.00   0.24   0.08  -1.31      — -24.97 -23.19
+
+Episodio de caída máxima (máximo → mínimo)
+  Receta A          diseño 2008-05-15→2008-11-20  reserva 2018-09-20→2018-12-24  en vivo 2026-06-22→2026-10-26
+  Variante          diseño 2008-05-15→2008-11-20  reserva 2018-09-20→2018-12-24  en vivo 2020-02-19→2020-03-23
+  Variante sin sat  diseño 2008-05-15→2008-11-20  reserva 2018-09-20→2018-12-24  en vivo 2020-02-19→2020-03-23
+
+Rendimiento anual después de impuestos (%, KRW 10 millones de una vez, todo retirado al final)
+                                     antes    general   EEUU_dir        ISA   pens13.2   pens16.5   sin_créd
+  2015~2019    Receta A              12.50      10.75      11.86      11.74      12.74      13.11      11.94
+  2015~2019    Variante              12.16      10.45      11.57      11.43      12.43      12.80      11.62
+  2015~2019    Variante sin sat      10.91       9.51      10.02      10.28      11.26      11.65      10.42
+  2020~2026.10 Receta A              16.19      14.40      15.22      15.21      15.98      16.16      15.58
+  2020~2026.10 Variante              16.07      14.30      15.12      15.10      15.87      16.05      15.47
+  2020~2026.10 Variante sin sat      16.51      14.87      15.08      15.51      16.28      16.46      15.89
+Receta A, cuenta gravable por debajo de antes de impuestos (pp): {'2015~2019': 1.75, '2020~2026.10': 1.79}

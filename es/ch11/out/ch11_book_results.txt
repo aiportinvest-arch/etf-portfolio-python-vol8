@@ -1,0 +1,36 @@
+== 1. Tres tramos (KRW, tras costos, antes de impuestos, trayectoria diaria)
+Receta B          rend. 9.8% / 10.6% / 14.3%  caída -14.3% / -12.3% / -20.4%  CER 10.2%  rotación 0.66  sobre tope ['live']
+B + doble señal   rend. 10.1% / 10.6% / 13.8%  caída -12.3% / -12.3% / -20.4%  CER 10.2%  rotación 0.76  sobre tope ['live']
+Estático 70%      rend. 8.8% / 8.9% / 13.7%  caída -21.9% / -11.0% / -22.3%  CER 9.1%  rotación 0.22  sobre tope ['design', 'live']
+Volatilidad anual de B 15.98% / 9.99% / 11.02%, pérdida media en el 5% de peores días en vivo -1.61% (estático 70% -2.00%)
+CER en la reserva 9.67% frente a estático con igual parte en acciones 8.32%, reducción media en crisis 19.6%, captura al alza 1.20x
+Criterios 1/2/3: XOO  adoptado (pass): False
+v2_pick.json: {'A': 'AREV-O0-SR20', 'B': None, 'C': None, 'D': None}
+
+== 2. A y B con la misma vara (rend. anual sobre estático con igual parte en acciones, pp)
+A: reserva +2.96  vivo +1.81  (parte media en acciones: reserva 76%, vivo 74%)
+B: reserva +1.55  vivo +0.48  (parte media en acciones: reserva 72%, vivo 71%)
+
+== 3. El exceso de marzo de 2020, la recuperación y la medida de fin de mes
+Receta B          -20.4% (-2.4pp vs tope)  recuperado 2020-08-03 (92 días)  caída de fin de mes en vivo -12.2%  2026-06-22->10-26 -13.8%
+B + doble señal   -20.4% (-2.4pp vs tope)  recuperado 2020-08-26 (109 días)  caída de fin de mes en vivo -12.2%  2026-06-22->10-26 -13.8%
+Estático 70%      -22.3% (-4.3pp vs tope)  recuperado 2020-07-29 (89 días)  caída de fin de mes en vivo -13.7%  2026-06-22->10-26 -15.4%
+
+== 4. Rendimiento anual después de impuestos por cuenta (KRW 10 millones de una vez)
+pretax             10.75% / 14.31%  bajo antes de imp. 0.00 / 0.00pp  final KRW 24.94M, impuesto KRW 0.00M
+general            9.25% / 12.66%  bajo antes de imp. 1.50 / 1.64pp  final KRW 22.59M, impuesto KRW 1.94M
+us_direct          10.17% / 13.24%  bajo antes de imp. 0.58 / 1.07pp  final KRW 23.39M, impuesto KRW 1.36M
+ISA                10.13% / 13.43%  bajo antes de imp. 0.62 / 0.88pp  final KRW 23.65M, impuesto KRW 1.28M
+pension_credit132  11.11% / 14.18%  bajo antes de imp. -0.36 / 0.12pp  final KRW 24.75M, impuesto KRW 1.37M
+pension_credit165  11.50% / 14.38%  bajo antes de imp. -0.75 / -0.08pp  final KRW 25.05M, impuesto KRW 1.37M
+pension_no_credit  10.26% / 13.75%  bajo antes de imp. 0.49 / 0.56pp  final KRW 24.11M, impuesto KRW 0.82M
+
+== 5. Cuotas y costo total (spec/fees_1114b.json, % al año)
+TIGERUS500   30%  cuota 0.0068  total 0.098  parte 0.0020 / 0.0292
+MSCIDM       10%  cuota 0.3000  total 0.370  parte 0.0300 / 0.0370
+K200TR       10%  cuota 0.0500  total 0.099  parte 0.0050 / 0.0099
+TIGERDIV     10%  cuota 0.0100  total 0.109  parte 0.0010 / 0.0109
+KODEXNQ100   15%  cuota 0.0062  total 0.157  parte 0.0009 / 0.0236
+KTB10        15%  cuota 0.0500  total 0.083  parte 0.0075 / 0.0124
+GOLDKRX      10%  cuota 0.1900  total 0.425  parte 0.0190 / 0.0425
+Total: cuota 0.065% al año (parte de MSCIDM 46%), costo total 0.166% al año (parte de GOLDKRX+MSCIDM 48%)

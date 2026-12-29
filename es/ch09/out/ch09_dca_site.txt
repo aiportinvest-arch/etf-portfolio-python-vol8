@@ -1,0 +1,37 @@
+
+TIGERUS500: 2020-09~2026-10 (74 meses), total KRW 12,000,000
+  plazo  inicios  gana escalon.  única mediana  escal. mediana  única p10     escal. p10
+   6 m       69        22%        13,142,354   12,814,145   11,680,930   11,571,658
+  12 m       63        16%        14,344,796   13,243,182   12,151,715   11,848,301
+  24 m       51         6%        16,799,224   14,365,817   13,781,809   12,611,419
+
+KODEX200: 2020-02~2026-10 (81 meses), total KRW 12,000,000
+  plazo  inicios  gana escalon.  única mediana  escal. mediana  única p10     escal. p10
+   6 m       76        39%        12,753,608   12,531,600   10,546,369   10,991,172
+  12 m       70        37%        13,090,760   12,594,783   10,062,034   10,692,983
+  24 m       58        31%        12,992,008   12,471,516    9,448,332   10,460,173
+
+KODEXGOLD: 2020-02~2026-10 (81 meses), total KRW 12,000,000
+  plazo  inicios  gana escalon.  única mediana  escal. mediana  única p10     escal. p10
+   6 m       76        32%        12,637,795   12,278,638   10,728,068   11,252,647
+  12 m       70        27%        13,057,592   12,590,899   11,318,166   11,339,077
+  24 m       58        26%        14,125,140   13,634,470   11,600,171   11,788,987
+
+KTB10: 2020-02~2026-10 (81 meses), total KRW 12,000,000
+  plazo  inicios  gana escalon.  única mediana  escal. mediana  única p10     escal. p10
+   6 m       76        64%        11,901,988   11,935,357   11,201,376   11,495,089
+  12 m       70        61%        11,589,973   11,894,698   10,776,791   11,248,547
+  24 m       58        59%        11,354,692   11,708,877   10,497,927   11,055,933
+
+TIGERUS500, 12 meses: meses de inicio en que ganó la compra escalonada
+  2021-11  única 1.033x  escalonada 1.040x
+  2021-12  única 0.951x  escalonada 0.978x
+  2022-01  única 0.839x  escalonada 0.902x
+  2022-02  única 0.939x  escalonada 0.943x
+  2022-04  única 0.940x  escalonada 1.010x
+  2022-05  única 1.025x  escalonada 1.061x
+  2022-08  única 1.090x  escalonada 1.095x
+  2022-09  única 1.109x  escalonada 1.116x
+  2022-11  única 1.008x  escalonada 1.028x
+  2025-01  única 1.130x  escalonada 1.134x
+Escalonada - única (múltiplo): mín. -0.261, mediana -0.102, máx. +0.071

@@ -1,0 +1,19 @@
+Universo 28 ETF, referencia KODEX200, 1 año = 252 días de negociación, ventanas [5, 10, 21, 63, 126, 252], mínimo de filas 100
+same_session verdadero: 12 / falso: 16
+Marca de historial corto (meta.short_history): {'KODEXSEC2X': 114, 'KODEXHYNIX2X': 114}
+
+Liquidez al 2026-11-11, 28 activos, conteo por nivel: {'A': 2, 'B': 4, 'C': 7, 'D': 15}
+  Umbral del nivel A: mediana de 30 días del monto negociado USD 1,000,000,000 = KRW 13,000 x 100 millones o más
+  Umbral del nivel B: mediana de 30 días del monto negociado USD 100,000,000 = KRW 1,300 x 100 millones o más
+  Umbral del nivel C: mediana de 30 días del monto negociado USD 10,000,000 = KRW 130 x 100 millones o más
+
+Activos cuyo percentil y lugar no coinciden: ninguno
+5 primeros por monto negociado: [('KODEX200', 'A', 100.0), ('TIGER200', 'A', 96.3), ('TIGERNQ100', 'B', 92.6), ('TIGERUS500', 'B', 88.9), ('KODEXNQ100', 'B', 85.2)]
+5 mayores percentiles de impacto en precio (más alto = el precio se mueve más por monto negociado): [('REITUSH', 100.0), ('UST10', 96.3), ('MSCIDM', 92.6), ('KTB30', 88.9), ('KODEXGOLD', 85.2)]
+Campos de número de operaciones y proporción compradora, todos vacíos: True
+
+Archivo de seguimiento, 28 activos, por motivo: {'error de seguimiento calculado': 12, 'overseas_index_fx_time': 16}
+  KODEX200    misma sesión True  prima media -0.13% abs. media 0.17%  error de seguim.(252) 0.891  ajustado por rezago -
+  KTB3        misma sesión True  prima media +0.00% abs. media 0.04%  error de seguim.(252) 1.304  ajustado por rezago -
+  TIGERUS500  misma sesión False prima media +0.05% abs. media 0.30%  error de seguim.(252) -  ajustado por rezago 12.275
+  KODEXGOLD   misma sesión False prima media +0.06% abs. media 0.45%  error de seguim.(252) -  ajustado por rezago 18.863

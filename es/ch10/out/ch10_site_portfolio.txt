@@ -1,0 +1,25 @@
+Datos al: 2026-11-11
+
+== Preajuste A (satélite encendido)
+nombre      peso vol. 1 año   riesgo peor sem.
+TIGERUS500   35%      13.7%      15%    -11.8%
+KODEXNQ100   15%      19.5%      11%     -8.5%
+K200TR       20%      61.2%      50%    -17.2%
+KTB10        12%       7.2%       1%     -4.0%
+GOLDKRX       8%      30.9%       5%    -13.4%
+TIGERSEMI    10%      44.9%      18%    -14.8%
+volatilidad del portafolio 22.2%, estrés -11.87% (sobre KRW 100 millones: -11,871,700 KRW)
+K200TR + TIGERSEMI: peso 30%, parte del riesgo 68%
+
+== Mes apagado (satélite 20 -> CD91)
+nombre      peso vol. 1 año   riesgo peor sem.
+TIGERUS500   35%      13.7%      30%    -11.8%
+KODEXNQ100   15%      19.5%      20%     -8.5%
+K200TR       10%      61.2%      39%    -17.2%
+KTB10        12%       7.2%       2%     -4.0%
+GOLDKRX       8%      30.9%      10%    -13.4%
+CD91         20%       0.2%       0%     -0.1%
+volatilidad del portafolio 12.9%, estrés -8.68% (sobre KRW 100 millones: -8,679,700 KRW)
+K200TR + TIGERSEMI: peso 10%, parte del riesgo 39%
+
+== frente al motor node: volatilidad 22.1844%, mayor diferencia 5.6e-17
