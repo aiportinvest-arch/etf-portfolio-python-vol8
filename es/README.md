@@ -1,4 +1,4 @@
-# Código de *Carteras de ETF: dimensione solo hasta donde llega la evidencia* (Python, 8)
+# Código de *Carteras de ETF: dimensione solo hasta donde llega la evidencia* (Python, 7)
 
 Autor: Jason Lee. Los scripts de experimentos y su salida guardada, una carpeta por capítulo.
 

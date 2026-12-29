@@ -1,4 +1,4 @@
-# Code for *ETF Portfolios: Size Them Only as Far as the Evidence Goes* (Python, 8)
+# Code for *ETF Portfolios: Size Them Only as Far as the Evidence Goes* (Python, 7)
 
 Author: Jason Lee. The experiment scripts and their saved output, one folder per chapter.
 
